@@ -319,10 +319,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=277810",
     "news": {
-      "title": "일주일 새 30% 뛴 레인보우로보틱스…'삼전 효과' 끝이 아니다[종목현...",
-      "office": "뉴스1",
+      "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주...",
+      "office": "매일경제",
       "date": "20261128",
-      "url": "https://n.news.naver.com/mnews/article/421/0009315042"
+      "url": "https://n.news.naver.com/mnews/article/009/0005770290"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/277810/news"
   },
@@ -347,10 +347,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=108490",
     "news": {
-      "title": "AI 매도세 진정, ‘증안펀드’ 기대감에 4900선 회복… ‘팔자’ 외국...",
-      "office": "주간동아",
-      "date": "20261127",
-      "url": "https://n.news.naver.com/mnews/article/037/0000039227"
+      "title": "3분기 적자에도 \"내년 매출 두 배 뛴다\"더니…목표가 41만 원 나왔다 ...",
+      "office": "한국경제TV",
+      "date": "20261128",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274300"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/108490/news"
   },
@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자·SK하이닉스 급락에 매수 고민…전문가 \"아직 바닥 확인 안 ...",
-      "office": "뉴시스",
+      "title": "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈...",
+      "office": "프레시안",
       "date": "20261128",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350575"
+      "url": "https://n.news.naver.com/mnews/article/002/0002468035"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -781,10 +781,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=389500",
     "news": {
-      "title": "에스비비테크, '로보월드' 참가…초소형·경량화 감속기 선보여",
-      "office": "뉴시스",
-      "date": "20261104",
-      "url": "https://n.news.naver.com/mnews/article/003/0014299685"
+      "title": "3분기 적자에도 \"내년 매출 두 배 뛴다\"더니…목표가 41만 원 나왔다 ...",
+      "office": "한국경제TV",
+      "date": "20261128",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274300"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/389500/news"
   },
@@ -1481,10 +1481,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=259960",
     "news": {
-      "title": "크래프톤 5민랩, 신작 ‘세계허구관리연맹’ 첫 테스트 참가자 모집[...",
-      "office": "서울경제",
+      "title": "크래프톤, 독자 개발 30B급 LLM ‘라온-1 미니’ 정식 버전 공개",
+      "office": "OSEN",
       "date": "20261128",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687140"
+      "url": "https://n.news.naver.com/mnews/article/109/0005646448"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/259960/news"
   },
@@ -1817,10 +1817,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=047810",
     "news": {
-      "title": "KAI, '2026 항공우주논문상' 개최…미래 항공우주산업 이끌 인재 발굴",
-      "office": "디지털데일리",
-      "date": "20261127",
-      "url": "https://n.news.naver.com/mnews/article/138/0002250191"
+      "title": "AI가 시험 치르고 기밀까지 노린다…기업 채용도 검증 딜레마",
+      "office": "한경비즈니스",
+      "date": "20261128",
+      "url": "https://n.news.naver.com/mnews/article/050/0000113893"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/047810/news"
   },
@@ -1929,10 +1929,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=012450",
     "news": {
-      "title": "[무등의 아침] 공영민 “고흥 ‘우주 발사체 국가 산단’ 최종 승인…...",
-      "office": "KBS",
-      "date": "20261127",
-      "url": "https://n.news.naver.com/mnews/article/056/0012302581"
+      "title": "AI가 시험 치르고 기밀까지 노린다…기업 채용도 검증 딜레마",
+      "office": "한경비즈니스",
+      "date": "20261128",
+      "url": "https://n.news.naver.com/mnews/article/050/0000113893"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/012450/news"
   },
@@ -2139,10 +2139,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=010120",
     "news": {
-      "title": "GS, 동해 1.2GW AI 데이터센터 첫 삽…허태수 회장 \"AI 산업 명소로\"",
-      "office": "뉴스1",
+      "title": "GS, 동해 AI 데이터센터 착공…최대 120조원 규모",
+      "office": "한국경제TV",
       "date": "20261128",
-      "url": "https://n.news.naver.com/mnews/article/421/0009315196"
+      "url": "https://n.news.naver.com/mnews/article/215/0001274301"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/010120/news"
   },
@@ -2237,10 +2237,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "삼성전자·SK하이닉스 급락에 매수 고민…전문가 \"아직 바닥 확인 안 ...",
-      "office": "뉴시스",
+      "title": "한성숙 총리, 삼성·SK하이닉스에 청년 채용 확대 요청",
+      "office": "kbc광주방송",
       "date": "20261128",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350575"
+      "url": "https://n.news.naver.com/mnews/article/660/0000122431"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
