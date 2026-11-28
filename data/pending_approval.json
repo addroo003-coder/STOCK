@@ -16551,7 +16551,7 @@
     "source_count": 1,
     "id": "006400-실적-171c69d2-20261127",
     "first_seen": "2026-11-27",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-28",
     "status": "일반",
     "stale": false
   },
@@ -16808,9 +16808,14 @@
         "press": "잡포스트",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15dU5zcXUwNEZhZXZlc2ZjUkFkUmltQ1JoQjktZzB2Q0c4cS1TZVltQzFVSDcyUEstZW5jdHd5VDJicUNwUXFadXVVeVRISVFvRXBxOEk2dXJqWExwaDdyLV9LX2JHSmFIZldvU29sbGVhQdIBckFVX3lxTE15dU5zcXUwNEZhZXZlc2ZjUkFkUmltQ1JoQjktZzB2Q0c4cS1TZVltQzFVSDcyUEstZW5jdHd5VDJicUNwUXFadXVVeVRISVFvRXBxOEk2dXJqWExwaDdyLV9LX2JHSmFIZldvU29sbGVhQQ?oc=5",
         "pub_date": "Sat, 28 Nov 2026 00:36:00 GMT"
+      },
+      {
+        "press": "뉴스1",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PRUtDVkRaa21UTkRaaTVQMWVhR1gwQ0liTWh2TkY1Qm1GdjNPemxTcmplZnpMNHI4SFlLbzM2LWJmTUVmQVVvWG92YkxhZWRvaTVWQmRiRnFtZjlmNEUw?oc=5",
+        "pub_date": "Fri, 27 Nov 2026 00:28:45 GMT"
       }
     ],
-    "source_count": 14,
+    "source_count": 15,
     "id": "090430-기타-2610abe4-20261127",
     "first_seen": "2026-11-27",
     "last_updated": "2026-11-28",
@@ -18926,9 +18931,19 @@
         "press": "M이코노미뉴스",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13YW1pUmZUaVJlWnJyLWFSVzZLQWI2Q3oyakhJOGw0YjR5aGFQSXFTT0VSMy1tRnZjWFBuWkkySEVITW5MSDA3RExadklpNDBpVl9BNGQ2cHVnbWxDNS05ZnlGekJUTWM?oc=5",
         "pub_date": "Sat, 28 Nov 2026 08:42:43 GMT"
+      },
+      {
+        "press": "경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3R5Y05NOVh1Y1R3RkkxbU9obFpfS3ZES2w4ekc4OWgzUndKNkthRjZDeTJZT2xwR2RWVDlBVGhYVnNZZ0s2cC1SWmowem5LN3NlU19OZ0pVMXltbWRfaHhVSUQ4TXl3OHh6NlFNaUVxei1FTVhBRTN2Rkl5ZkJURjNJWFJoZGdvYVZneDFLOTJKTXZlc1JrLWdkZEJneEpwT2YtSWhzdVh0QdIBX0FVX3lxTE1CcE1xTnVXclltNlJRY3dXZUVPSzlIajgyVERxWmkzTlNKeXhkOFRHcHFUUmJ4XzdnNWZnb0lXQnljWDlLV2NWUGxLN1lDV21ORWdfaDg3VEpRWDBycWtj?oc=5",
+        "pub_date": "Sat, 28 Nov 2026 09:02:00 GMT"
+      },
+      {
+        "press": "KBC광주방송",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9adUZsLXhORDhaV2lQOHAxT3ByMlBTemtRUlFXcjlLNm5KcF9KWmdQbDFvUVZieV9CX0J1ZXdlWWFjdHhkb3JDRnZ2MUZsT21CWldwOHA3Vm40ek9HYmF2TzdkRlNEa3BzOU92MWtzYTFkd2tQYU1jRVdscw?oc=5",
+        "pub_date": "Sat, 28 Nov 2026 13:43:18 GMT"
       }
     ],
-    "source_count": 4,
+    "source_count": 6,
     "id": "000660-기타-aca05359-20261128",
     "first_seen": "2026-11-28",
     "last_updated": "2026-11-28",
