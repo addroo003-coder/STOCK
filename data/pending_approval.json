@@ -17329,9 +17329,14 @@
         "press": "핀포인트뉴스",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JeXlDZGhqYV9YeGtvSWNqbklERDFORG56clREXzhKNWs5N1ppZWR3Qy1qSjN4dDhuSFZhNTg2RFRoQXRMQU1mZmlqd0t6azVmaGI1VWpfb0JaeWJUSXd1aXFha3hqcU1UeXlTX3R0djROTkXSAXdBVV95cUxOSHlLRE4yMlNEaWRGNUFvMU9URFFaQjd1VUlTdmQzVG9BRlM0dkVzUWs1blFIMUtLV3hDcVZWelJxQS1XNXBiYlduVV9EOUh6Z3NWdjAtT2l2WHdvZFduZ0lQMzRHVk50WHhOeXdWTmRXYklnZU1wcw?oc=5",
         "pub_date": "Sun, 29 Nov 2026 07:37:28 GMT"
+      },
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IeUtETjIyU0RpZEY1QW8xT1REUVpCN3VVSVN2ZDNUb0FGUzR2RXNRazVuUUgxS0tXeENxVlZ6UnFBLVc1cGJiV25VX0Q5SHpnc1Z2MC1PaXZYd29kV25nSVAzNEdWTnRYeE55d1ZOZFdiSWdlTXBz0gF3QVVfeXFMTkh5S0ROMjJTRGlkRjVBbzFPVERRWkI3dVVJU3ZkM1RvQUZTNHZFc1FrNW5RSDFLS1d4Q3FWVnpScUEtVzVwYmJXblVfRDlIemdzVnYwLU9pdlh3b2RXbmdJUDM0R1ZOdFh4Tnl3Vk5kV2JJZ2VNcHM?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 07:45:18 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "007660-수주-d209b4bc-20261129",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
@@ -17598,9 +17603,14 @@
         "press": "CBC뉴스",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kVmRIMm1kYkVaUGNQZnFQNF9acFFRc3BtY1NRbzlDckdOaVRwbmdFaldMMlpRYXZlbzFDMXNuU2ZLNVcxUGJVYXptblBuci1FRy03LTVyNkhQRGNfSUJsVFIyb0JHVEE?oc=5",
         "pub_date": "Sun, 29 Nov 2026 15:00:00 GMT"
+      },
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VTGRZRWhPYTdhcXdsNkQyWUxFdlFfRHFxUE00VkpZNEQ0OVdpVGFjMGQwWjM2M1VzQUxsR0trNlBlYTA2QnNCaTlzTFdxRHZXQmZSRU9PeUNudi10QkhVU0ZndTVXTnND?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 15:00:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "277810-기타-a0e32f4b-20261129",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
@@ -17818,6 +17828,218 @@
     ],
     "source_count": 1,
     "id": "293490-기타-a931919a-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "삼성전자서비스, 다음 달부터 '현금 없는 서비스센터' 확대 - 글로벌이코노믹",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeGFHZUM1Q0tCOW1rRWZ2U3hGakFKMmo1b213dDdpb1BDMHBFOWgtTVNzWXFZSDZkT1p2dFFIUUVjcEZaVHJCU2dFRjFDRnV1M3N3QmVDNWpWRG15UFJHUVFFM0QtczYzamxaRDNiSkQxbXhIYTZfSm1oYWJVUnM3b08yYTZEdw?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:21:15 GMT"
+      },
+      {
+        "press": "한국정경신문",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNaEpnRkRCckFycWFtYXVodUptd1ppMGJuZTlVcjZjT2t5SEdyd2R5OTZiOXlIQXpfQmNhUDNhLVBJMXlVMThxVm5NMTBwcmM3cEE?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:10:53 GMT"
+      },
+      {
+        "press": "아시아경제",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zMTJCNXdRVTUyUTN1QnBaTklyRnZxcVE0NnBTWHBwZHI0cV9xdG1hREtWb0pvOFE1RkJUalp5aDRWc21FSk80ci1RZUtmN3VPck03THNTdDY5TktUNDBpaTl3cDMxUS1xcUN6R203a29JWjVn?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:00:00 GMT"
+      },
+      {
+        "press": "www.ebn.co.kr",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zR1FmRk1EcF96VWVjZU1Cal9RVUZsaTMzVXNnc29rT2RfTDNPS1hNcEwwMU1jbFpPY3dvNE9sWGFUeG1nRnR0OHJVeDRUc0RIWDNiMnFDTUY4OVB6SUxpcVRHSzNiSVVV?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:11:13 GMT"
+      },
+      {
+        "press": "아주경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95LVdDb280X1NDU09YdFRTM21DMDNNVEk1RnAySGVsSXNNYXdPVDdybzZHc3VCTElKSU1tckR5TzlmaHd5NHVOdWNFeC00cWxtUjhHUzVweFczQdIBWEFVX3lxTE5nX3V3VFJ0R1prSmkwUjhIYUJnOXBlSURqTXhqZlVqVmJqZkc3aGstZ3lPRTBLU3BLazZLVGNXdXlVMjF5WjNlcXE5QVlMZE9Hb2xNU1NDeU0?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:14:16 GMT"
+      }
+    ],
+    "source_count": 5,
+    "id": "005930-기타-c67decce-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자서비스, 12월부터 ‘현금 없는 서비스센터’ 전국 모든 거점 확대 - 헤럴드경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "헤럴드경제",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWU43VHoySmlLX0ttbFJuSHlHY1FKRzB1MXMyV0k2N2txVnpORU55bzA5emlUWVg0Qjc4ZnhrUkpMMkZBbHZmbXJCNHdUMTFqTmU4aTNB?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-8b852bcc-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자서비스, '현금 없는 서비스센터' 전국으로 확대…12월 1일부터 시행 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5va0s3MzlHUTQyTnd3UkFNRlVXLWoxeGx1ckd0bUZ6MFZjTzNaeDdZQ19sR0dxS3cyWGZGdnB0ME1NV1U2d1cwanZrOEQ2VmMwaXZscTJkZEdGUTJycVZSTWFiS2poTWdKVy01STFsQngtcEHSAXdBVV95cUxNUFpYMXJjUXp2ZGJ1N1QteDlhYUdTaHJtQ2g3NEVzYm1ocGNtdkxJOVNnQUtQdnR6WUJkaDhyZjhyeUZ2ZWFPVng5bUZYVkZLaXpFYjZETnUzT2UxOWc1ZkN1cm9kOWc1Yy1qdTcxRy1MYUN0RXl5NA?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:15:47 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-a4f48222-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "주성엔지니어링",
+    "stock_code": "036930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "주성엔지니어링 주가 최근 5거래일간 변동성 확대 - 톱스타뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "톱스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5U1NEalMyLXlvMTFHc3Y1Z2F1bWhiTE9VNXl6WHM0QUdPT2VjZllpcmFaNGtvY0N5cG1WN3VZbUtEbXk5TDBXM21UVjhsMEdQWENwdDlYT2JYOTI5TXNWX0NZWWhSWG1ZU2VWSFc2M2FmZw?oc=5",
+        "pub_date": "Sat, 28 Nov 2026 02:35:15 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "036930-기타-ae88c8ed-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "솔브레인",
+    "stock_code": "357780",
+    "sector": "AI 반도체",
+    "category": "실적",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "대신證 솔브레인, 단기 실적 둔화에도 美 신공장·유리기판 성장 기대…목표가는 하향 - 아주경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "아주경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rSlEyOTN1bFBYVkcyTlVBU2NSNFlQRVdxWHRoNFkyelZjcTNCS2hUX3pESzZORm5PM05jSmpkUXp5US1ka1VsZW5KbndkRjR0Ry14TjNxNTNlUdIBWEFVX3lxTFBmNlRoM0ZkQzQ2bmdscEJ4TmpBcUp4YTV4a2pDQkV3aWJIM2w1bHU0QTNkWlhUV2MzQkc2M3NwLVdwa2R1MnktWUMzeHRaVGxRTUdjS1NSaWY?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 22:57:30 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "357780-실적-972ce387-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에코프로비엠",
+    "stock_code": "247540",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[공시셀렉트] 엔켐, 최대주주 변경 수반 주식담보 차입금 줄어…에코프로비엠은 인니 투자계획 전환 外 - 디지털투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aUlppNjlIWFNBZzB5QVdWSDM0NEg2VGxYck9LR2hBYURfWGI5STNQRjVhMFV1d0lQb2xaRmtWLXU0dHRlMWEtOHlZVXM4WkNhQnRBSERxWFhqeUIyVmZkdFdhcGVjVTcwWk9GVW9BaVRJSWcyQjctRzlWRQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:06:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "247540-기타-54897ea6-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "엔켐",
+    "stock_code": "348370",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[공시셀렉트] 엔켐, 최대주주 변경 수반 주식담보 차입금 줄어…에코프로비엠은 인니 투자계획 전환 外 - 디지털투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aUlppNjlIWFNBZzB5QVdWSDM0NEg2VGxYck9LR2hBYURfWGI5STNQRjVhMFV1d0lQb2xaRmtWLXU0dHRlMWEtOHlZVXM4WkNhQnRBSERxWFhqeUIyVmZkdFdhcGVjVTcwWk9GVW9BaVRJSWcyQjctRzlWRQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:06:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "348370-기타-54897ea6-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에이치브이엠",
+    "stock_code": "295310",
+    "sector": "우주항공",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "iM증권 “에이치브이엠, 두 달간 우주 분야 533억 수주…내년 사상 최대 실적” - 팝콘뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "팝콘뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhQ1ExV0EyVEJXMEJhOHdjaDRKZFZFcWRnbGlocjU3RkZDQnZYQjVJbm5kcTM5cGV3QWlPckxxbm9jWFR2LVN3YkpmbG80QjVlQnV4Qk92aWV6NzFMa0J1ZUhYcC14eTg1X1hjYWN5c9IBckFVX3lxTE5yZjdQUFF6WkJzOUs3R3dTWHpGS0h4Y1dWY3E1dTV4ck4yVmM5NURsQVJMWmZrRXlfa0xsdEJucjVPRVA1Yi1QTjhnR29UalMxZWVMNlpUVGNxY0U1aWItQlJBX0FvQjBfRkppY3NvWXNpUQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 23:08:16 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "295310-실적-aea9da62-20261129",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
     "status": "일반",
