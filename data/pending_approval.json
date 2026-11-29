@@ -498,7 +498,7 @@
     "source_count": 1,
     "id": "006400-실적-4980-20260831",
     "first_seen": "2026-08-31",
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-11-29",
     "status": "일반",
     "stale": false
   },
@@ -14572,9 +14572,14 @@
         "press": "한경매거진",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QeG1JUGxXeUNwelpqdF8xenNqSnFBRmkxSHprUDFEWGVGRFU4b00tT2Q0a1Z2cTlZeXMxdFhSeGYyelhNZ3huZEZTX0s5S3BoTUhKbWQ4TXhqYi15cnhvZXFHQWhlUFZMSC1Eeg?oc=5",
         "pub_date": "Fri, 27 Nov 2026 20:45:00 GMT"
+      },
+      {
+        "press": "KIPOST",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xS09qbWZ3U29mcFNDWkMxQjhLT2tXV2w4OW5UaXFUb3p0R01LUDU0bjdWM1NQbXJKZ0NTX1hpZV95UnVzZk1pck83ajROQUhxRnJpaG9jakNXT3pSRXBzcDQ4eEplMFUwbXdqbdIBbEFVX3lxTE8xS09qbWZ3U29mcFNDWkMxQjhLT2tXV2w4OW5UaXFUb3p0R01LUDU0bjdWM1NQbXJKZ0NTX1hpZV95UnVzZk1pck83ajROQUhxRnJpaG9jakNXT3pSRXBzcDQ4eEplMFUwbXdqbQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 06:41:04 GMT"
       }
     ],
-    "source_count": 21,
+    "source_count": 22,
     "id": "006400-수주-57d76943-20261127",
     "first_seen": "2026-11-27",
     "last_updated": "2026-11-29",
@@ -17295,9 +17300,14 @@
         "press": "핀포인트뉴스",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JeXlDZGhqYV9YeGtvSWNqbklERDFORG56clREXzhKNWs5N1ppZWR3Qy1qSjN4dDhuSFZhNTg2RFRoQXRMQU1mZmlqd0t6azVmaGI1VWpfb0JaeWJUSXd1aXFha3hqcU1UeXlTX3R0djROTkXSAXdBVV95cUxOSHlLRE4yMlNEaWRGNUFvMU9URFFaQjd1VUlTdmQzVG9BRlM0dkVzUWs1blFIMUtLV3hDcVZWelJxQS1XNXBiYlduVV9EOUh6Z3NWdjAtT2l2WHdvZFduZ0lQMzRHVk50WHhOeXdWTmRXYklnZU1wcw?oc=5",
         "pub_date": "Sun, 29 Nov 2026 07:37:28 GMT"
+      },
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IeUtETjIyU0RpZEY1QW8xT1REUVpCN3VVSVN2ZDNUb0FGUzR2RXNRazVuUUgxS0tXeENxVlZ6UnFBLVc1cGJiV25VX0Q5SHpnc1Z2MC1PaXZYd29kV25nSVAzNEdWTnRYeE55d1ZOZFdiSWdlTXBz0gF3QVVfeXFMTkh5S0ROMjJTRGlkRjVBbzFPVERRWkI3dVVJU3ZkM1RvQUZTNHZFc1FrNW5RSDFLS1d4Q3FWVnpScUEtVzVwYmJXblVfRDlIemdzVnYwLU9pdlh3b2RXbmdJUDM0R1ZOdFh4Tnl3Vk5kV2JJZ2VNcHM?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 07:45:18 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "009150-수주-d209b4bc-20261129",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
@@ -17343,9 +17353,14 @@
         "press": "핀포인트뉴스",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JeXlDZGhqYV9YeGtvSWNqbklERDFORG56clREXzhKNWs5N1ppZWR3Qy1qSjN4dDhuSFZhNTg2RFRoQXRMQU1mZmlqd0t6azVmaGI1VWpfb0JaeWJUSXd1aXFha3hqcU1UeXlTX3R0djROTkXSAXdBVV95cUxOSHlLRE4yMlNEaWRGNUFvMU9URFFaQjd1VUlTdmQzVG9BRlM0dkVzUWs1blFIMUtLV3hDcVZWelJxQS1XNXBiYlduVV9EOUh6Z3NWdjAtT2l2WHdvZFduZ0lQMzRHVk50WHhOeXdWTmRXYklnZU1wcw?oc=5",
         "pub_date": "Sun, 29 Nov 2026 07:37:28 GMT"
+      },
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IeUtETjIyU0RpZEY1QW8xT1REUVpCN3VVSVN2ZDNUb0FGUzR2RXNRazVuUUgxS0tXeENxVlZ6UnFBLVc1cGJiV25VX0Q5SHpnc1Z2MC1PaXZYd29kV25nSVAzNEdWTnRYeE55d1ZOZFdiSWdlTXBz0gF3QVVfeXFMTkh5S0ROMjJTRGlkRjVBbzFPVERRWkI3dVVJU3ZkM1RvQUZTNHZFc1FrNW5RSDFLS1d4Q3FWVnpScUEtVzVwYmJXblVfRDlIemdzVnYwLU9pdlh3b2RXbmdJUDM0R1ZOdFh4Tnl3Vk5kV2JJZ2VNcHM?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 07:45:18 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "353200-수주-d209b4bc-20261129",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
@@ -17491,6 +17506,318 @@
     ],
     "source_count": 1,
     "id": "006400-기타-22720bcc-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "stock_code": "267260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "AI 데이터센터 전력망 투자 확대…LS ELECTRIC·HD현대일렉트릭 노려라 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55U1Y5LWRHcE10UFlfZ0lPM29aTHBZU0s3bVRxMThWOUtXRXlFYWpTYW5KQVhNWlg2Wjk3U0JYTzJRM0pfWTF0RUNfdUxDRDA1VnRRQWhhUHU1RVVoNURxMlpqRk1LN0hicmhPay1XNHBnNGPSAXdBVV95cUxNUElLLXZzUW5XVzgySThZQ3lzbkNlOHRpZ3lUZ2Nzc0Z4V296S3JqTTN3cTRHLTliM3I1YUNMYVJmM0FmUnRQN0picUZIUGtlcmdLRTFQWUV5clFwTU1SamM1UjFnYjQ2dE9yNnc3SjZRM3dxcnZMaw?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:55:58 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "267260-기타-e75b11bb-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS ELECTRIC",
+    "stock_code": "010120",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "AI 데이터센터 전력망 투자 확대…LS ELECTRIC·HD현대일렉트릭 노려라 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QSUstdnNRbldXODJJOFlDeXNuQ2U4dGlneVRnY3NzRnhXb3pLcmpNM3dxNEctOWIzcjVhQ0xhUmYzQWZSdFA3SmJxRkhQa2VyZ0tFMVBZRXlyUXBNTVJqYzVSMWdiNDZ0T3I2dzdKNlEzd3Fydkxr0gF3QVVfeXFMTVBJSy12c1FuV1c4Mkk4WUN5c25DZTh0aWd5VGdjc3NGeFdvektyak0zd3E0Ry05YjNyNWFDTGFSZjNBZlJ0UDdKYnFGSFBrZXJnS0UxUFlFeXJRcE1NUmpjNVIxZ2I0NnRPcjZ3N0o2UTN3cXJ2TGs?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:59:33 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "010120-기타-e75b11bb-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "AI 데이터센터 전력망 투자 확대…LS ELECTRIC·HD현대일렉트릭 노려라 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QSUstdnNRbldXODJJOFlDeXNuQ2U4dGlneVRnY3NzRnhXb3pLcmpNM3dxNEctOWIzcjVhQ0xhUmYzQWZSdFA3SmJxRkhQa2VyZ0tFMVBZRXlyUXBNTVJqYzVSMWdiNDZ0T3I2dzdKNlEzd3Fydkxr0gF3QVVfeXFMTVBJSy12c1FuV1c4Mkk4WUN5c25DZTh0aWd5VGdjc3NGeFdvektyak0zd3E0Ry05YjNyNWFDTGFSZjNBZlJ0UDdKYnFGSFBrZXJnS0UxUFlFeXJRcE1NUmpjNVIxZ2I0NnRPcjZ3N0o2UTN3cXJ2TGs?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:59:33 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006260-기타-e75b11bb-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "레인보우로보틱스",
+    "stock_code": "277810",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "레인보우로보틱스, 13.7% 급등…53만1000원 마감 휴머노이드 시장 확대 기대 속 로봇주 동반 상승 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kVmRIMm1kYkVaUGNQZnFQNF9acFFRc3BtY1NRbzlDckdOaVRwbmdFaldMMlpRYXZlbzFDMXNuU2ZLNVcxUGJVYXptblBuci1FRy03LTVyNkhQRGNfSUJsVFIyb0JHVEE?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 15:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "277810-기타-a0e32f4b-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "로보티즈",
+    "stock_code": "108490",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "로봇주 동반 상승……증권가, 로봇 수요 확대 기대 언급,로보티즈 7.84% 올라 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZVlHQnZZSk9mdVo5M01jMUpFSlAxTnlDdzBIT1V2dnBscUFLeVd5RWRvYkUtbWlVdlBodmJ3X3RIYkh6UFRqUVhadi1ST0VDQzV5WUVDdERlcGZTa2t5RktxWTZlMjVl?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 15:13:05 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "108490-기타-17a7541b-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "현대건설",
+    "stock_code": "000720",
+    "sector": "원전·SMR",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "현대건설 시공 송도 힐스테이트, 오피스텔 전환에도 1769억대 소송…수분양자 443명 계약 취소 요구 - 뉴스필드",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스필드",
+        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNeF8zMXhNZmVSYmpsMkloMFNjWmZHZy1aaWh1SVh6OEdjakhtZko5aklYdExQTzJzTVR6NTFTakxSQTVvMVZia3JwNXRqMFN5NF83SXpxemNtR00yNHNHeFNLc0hxekFxOEZsb2VpN212cVh1YXNEZGp2TjdBa2t0N0tWN0toVjhJbld6WTBGTHpsVXpGaDRSbldsRmZ3emNyTzhqQXpJcDQ0ZjJuT3NBSko0S056MnIyTzNkbHhRcm9JbW43OWpxXy1jVGdzNkRHVi1CMVVsamVUVFhMUm9hdTk4WGxVNGN0SW1uNlJUOWh3Mk9qR3d1TGdXVU1DamNWa2JVWVJBeXIzcW9Hb1E5XzlJTmNKRUk1aFl0UmJDNC1zNHhzUkk4NGtqdDlLd243YkQtbzVOUlc0MzZybUdBZHRLX0w?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 09:44:46 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000720-리스크-724c1a28-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "이노스페이스",
+    "stock_code": "462350",
+    "sector": "우주항공",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "이노스페이스, 브라질서 ‘세빛’ 재발사…민간 우주사업 확대 시험대 - 제민일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "제민일보",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPTTE2aW45d29nNzFxY0lfMGkxdkhuZjl5MENJbEN6T2d6WTRKTTFzemNaSi1CXzNvdXh4N2pCMUgwdHJaN0FacjljRXhGV0ViV3JGRWk3NTVHM1NsN09uWUlFYWRTQQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:22:16 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "462350-기타-49aae475-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "알테오젠",
+    "stock_code": "196170",
+    "sector": "바이오",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "알테오젠, 3분기 영업익 789억원 ‘역대 최대’…매출 첫 1000억원 돌파 - 쿠키뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "쿠키뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85bkY1NUxJVmhSVWpnQS1ldHBEczNTNmhKNFM5Z0VyQ043NVlTUE9FQlUycEN6X3JWX25kcFpRUE51MUJjMEFWRlFiWFM2Y3cxeFdZOTQ2MllFbzluM1QzTjJVRQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 01:15:33 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "196170-실적-7d0c54ff-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성SDI, 미국 ESS 시장 공급 확대…환경경영·미래 과학인재 육성 강화 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HeHNkcmE0SW84UGREZ2hWckVBOTdUanBRZkVLLWxJQjN3UlBsa3E0XzZXV3hNV2J0M0RjSW1YYVFVNm5WVGxWeUJQNXNxS0pYeXUzQ3BFUGlvUm9QanFjNlZaMmhzemZxT0RXWXdSNGNGQQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 09:22:35 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-기타-9d867ef3-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "넷마블",
+    "stock_code": "251270",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "코웨이 지배력 키운 넷마블… 사업 확대·글로벌 성장 뒷받침 - 아시아투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "아시아투데이",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51dThxUW8tNzhjMkw1Umg4dkZOX2o2V0JwNWtUV1pHNUpWWUpUUktuRktxTUY5XzJQRUItMm51TTlHaTgyVnNTT3dMX2Vqb2ZwVVBPM0JxdnNEeHI2NGRzT01KMTlOVExmcG1LZ1h3?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:17:23 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "251270-기타-58d7c94b-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "넷마블",
+    "stock_code": "251270",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[핫게임] 넥슨·엔씨, 파레이돌리아·아스트라에 오라티오 체험 프로그램…넷마블·컴투스홀딩스·카카오게임즈, 신규 캐릭터·성장 및 전투 콘텐츠 확대 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4YWtIVlB5MmFFd0UyRmtwVWZqeTJDOXAxaWtVWWlZbUxTV043QkUyS0N0T1hYcGFsWFB3U0RLUG5RRVYxMjYxX2RuX1dpT3RvYi05MDJ2dm42TlBWaHRDRW1fUTA2TUNDMENGZm1jV3JGUQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:26:05 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "251270-기타-a931919a-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "컴투스",
+    "stock_code": "078340",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[핫게임] 넥슨·엔씨, 파레이돌리아·아스트라에 오라티오 체험 프로그램…넷마블·컴투스홀딩스·카카오게임즈, 신규 캐릭터·성장 및 전투 콘텐츠 확대 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4YWtIVlB5MmFFd0UyRmtwVWZqeTJDOXAxaWtVWWlZbUxTV043QkUyS0N0T1hYcGFsWFB3U0RLUG5RRVYxMjYxX2RuX1dpT3RvYi05MDJ2dm42TlBWaHRDRW1fUTA2TUNDMENGZm1jV3JGUQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:26:05 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "078340-기타-a931919a-20261129",
+    "first_seen": "2026-11-29",
+    "last_updated": "2026-11-29",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "카카오게임즈",
+    "stock_code": "293490",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[핫게임] 넥슨·엔씨, 파레이돌리아·아스트라에 오라티오 체험 프로그램…넷마블·컴투스홀딩스·카카오게임즈, 신규 캐릭터·성장 및 전투 콘텐츠 확대 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4YWtIVlB5MmFFd0UyRmtwVWZqeTJDOXAxaWtVWWlZbUxTV043QkUyS0N0T1hYcGFsWFB3U0RLUG5RRVYxMjYxX2RuX1dpT3RvYi05MDJ2dm42TlBWaHRDRW1fUTA2TUNDMENGZm1jV3JGUQ?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 08:26:05 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "293490-기타-a931919a-20261129",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
     "status": "일반",
