@@ -7,6 +7,58 @@
     "confidence": "확정",
     "category": "기타",
     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261202000059",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261202000050",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261202000003",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261201000441",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
     "rcept_no": "20261201000371",
     "rcept_dt": "20261201",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
@@ -681,12 +733,38 @@
     "sector": "AI 반도체",
     "source_type": "dart",
     "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261202000093",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000093",
+    "is_correction": false
+  },
+  {
+    "company": "한미반도체",
+    "stock_code": "042700",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
     "category": "증설",
     "title": "[기재정정]신규시설투자등(자율공시)              ",
     "rcept_no": "20261130800418",
     "rcept_dt": "20261130",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800418",
     "is_correction": true
+  },
+  {
+    "company": "하나마이크론",
+    "stock_code": "067310",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261202000175",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000175",
+    "is_correction": false
   },
   {
     "company": "두산테스나",
@@ -699,6 +777,19 @@
     "rcept_no": "20261130000632",
     "rcept_dt": "20261130",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000632",
+    "is_correction": false
+  },
+  {
+    "company": "오픈엣지테크놀로지",
+    "stock_code": "394280",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기업설명회(IR)개최              ",
+    "rcept_no": "20261201900872",
+    "rcept_dt": "20261201",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900872",
     "is_correction": false
   },
   {
@@ -817,6 +908,19 @@
     "rcept_dt": "20261130",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001611",
     "is_correction": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "[기재정정]기타경영사항(자율공시)(자회사의 주요경영사항)              ",
+    "rcept_no": "20261201800854",
+    "rcept_dt": "20261201",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800854",
+    "is_correction": true
   },
   {
     "company": "가온전선",
@@ -949,6 +1053,32 @@
     "is_correction": true
   },
   {
+    "company": "씨메스",
+    "stock_code": "475400",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "주요사항보고서(유상증자결정)",
+    "rcept_no": "20261201000424",
+    "rcept_dt": "20261201",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000424",
+    "is_correction": false
+  },
+  {
+    "company": "씨메스",
+    "stock_code": "475400",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "주요사항보고서(전환사채권발행결정)",
+    "rcept_no": "20261201000430",
+    "rcept_dt": "20261201",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000430",
+    "is_correction": false
+  },
+  {
     "company": "로보스타",
     "stock_code": "090360",
     "sector": "피지컬 AI·로봇",
@@ -985,6 +1115,19 @@
     "rcept_no": "20261130001667",
     "rcept_dt": "20261130",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001667",
+    "is_correction": false
+  },
+  {
+    "company": "큐렉소",
+    "stock_code": "060280",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기업설명회(IR)개최              ",
+    "rcept_no": "20261202900065",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900065",
     "is_correction": false
   },
   {
@@ -1025,6 +1168,19 @@
     "rcept_dt": "20261130",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330",
     "is_correction": true
+  },
+  {
+    "company": "한전기술",
+    "stock_code": "052690",
+    "sector": "원전·SMR",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기술",
+    "title": "가족친화인증ㆍ유효기간연장ㆍ인증취소(자율공시)              ",
+    "rcept_no": "20261202800178",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800178",
+    "is_correction": false
   },
   {
     "company": "한전기술",
@@ -1482,6 +1638,32 @@
     "is_correction": false
   },
   {
+    "company": "엘앤에프",
+    "stock_code": "066970",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "주요사항보고서(전환사채권발행결정)",
+    "rcept_no": "20261201000440",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+    "is_correction": false
+  },
+  {
+    "company": "엘앤에프",
+    "stock_code": "066970",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "자기교환사채만기전취득결정              ",
+    "rcept_no": "20261201800887",
+    "rcept_dt": "20261201",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887",
+    "is_correction": false
+  },
+  {
     "company": "엔켐",
     "stock_code": "348370",
     "sector": "이차전지·ESS",
@@ -1604,6 +1786,19 @@
     "sector": "이차전지·ESS",
     "source_type": "dart",
     "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261202900222",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900222",
+    "is_correction": false
+  },
+  {
+    "company": "서진시스템",
+    "stock_code": "178320",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
     "category": "기타",
     "title": "[기재정정]타인에대한채무보증결정              ",
     "rcept_no": "20261130901095",
@@ -1677,6 +1872,19 @@
     "is_correction": false
   },
   {
+    "company": "샘씨엔에스",
+    "stock_code": "252990",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기업설명회(IR)개최              ",
+    "rcept_no": "20261202900124",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900124",
+    "is_correction": false
+  },
+  {
     "company": "디아이",
     "stock_code": "003160",
     "sector": "AI 반도체",
@@ -1713,6 +1921,19 @@
     "rcept_no": "20261201900298",
     "rcept_dt": "20261201",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900298",
+    "is_correction": false
+  },
+  {
+    "company": "성호전자",
+    "stock_code": "043260",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261201900855",
+    "rcept_dt": "20261201",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900855",
     "is_correction": false
   },
   {
@@ -1869,6 +2090,19 @@
     "rcept_no": "20261130000180",
     "rcept_dt": "20261130",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000180",
+    "is_correction": false
+  },
+  {
+    "company": "크래프톤",
+    "stock_code": "259960",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "특수관계인에대한출자",
+    "rcept_no": "20261202000173",
+    "rcept_dt": "20261202",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000173",
     "is_correction": false
   },
   {
