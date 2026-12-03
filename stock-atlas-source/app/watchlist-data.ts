@@ -14,6 +14,16 @@ export type WatchlistItem = {
 
 export const watchlist: WatchlistItem[] = [
   {
+    "name": "삼성전자",
+    "stockCode": "005930",
+    "sector": "AI 반도체",
+    "headline": "우리는 우선주로 공략",
+    "body": "삼성전자 우선주 \n신규편입\n피에스케이홀딩스 1차\n테스 1차\n삼성중공업 1차\n로보티즈 단기\n\n고영, 일진전기 전량매도",
+    "direction": "긍정",
+    "url": null,
+    "updatedAt": "2026-12-03"
+  },
+  {
     "name": "일진전기",
     "stockCode": "103590",
     "sector": "전기·전력",
@@ -22,15 +32,5 @@ export const watchlist: WatchlistItem[] = [
     "direction": "긍정",
     "url": null,
     "updatedAt": "2026-12-01"
-  },
-  {
-    "name": "에스피지",
-    "stockCode": "058610",
-    "sector": "피지컬 AI·로봇",
-    "headline": "전량청산 완료",
-    "body": "삼성전자우\n일진전기\n제주반도체\n이수스페셜티케미칼\n비나텍\n고영",
-    "direction": "긍정",
-    "url": null,
-    "updatedAt": "2026-11-30"
   }
 ];
