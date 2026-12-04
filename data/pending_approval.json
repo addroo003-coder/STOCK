@@ -1546,35 +1546,6 @@
     "stale": false
   },
   {
-    "company": "하이즈항공",
-    "stock_code": "221840",
-    "sector": "우주항공",
-    "category": "수주",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "하이즈항공, 흑자 전환에 밸류업 시동…방산·우주 수주 확대 - 블로터",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "블로터",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSHRYRS1pYjZxcVBYalVOMlZVYkRIYUQyakI5RnU4eGhjcWR0dFFXN2VzckVBeF81OXZleXlscG9OT3dXdjFFczkxNl8xeW5uZUFydVBmQTFCWVVvX0t4OGZmUE1MTFI3MWFjUNIBbEFVX3lxTFBrSHRYRS1pYjZxcVBYalVOMlZVYkRIYUQyakI5RnU4eGhjcWR0dFFXN2VzckVBeF81OXZleXlscG9OT3dXdjFFczkxNl8xeW5uZUFydVBmQTFCWVVvX0t4OGZmUE1MTFI3MWFjUA?oc=5",
-        "pub_date": "Wed, 28 Oct 2026 05:57:18 GMT"
-      },
-      {
-        "press": "블로터",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUd2RoLWduWGp6RDNlSWJQVDhsYTF2Wldia2ZSUmhSWXpWLW9JeThhclBQTVlDajdIcUNaTEFfTlBaMTExVVlGU0ctYVotd2JGYUJCeS1mRHFyZkp2dWlNUW44YUJiVi1n0gFsQVVfeXFMUGtIdFhFLWliNnFxUFhqVU4yVlViREhhRDJqQjlGdTh4aGNxZHR0UVc3ZXNyRUF4XzU5dmV5eWxwb05Pd1d2MUVzOTE2XzF5bm5lQXJ1UGZBMUJZVW9fS3g4ZmZQTUxMUjcxYWNQ?oc=5",
-        "pub_date": "Wed, 28 Oct 2026 05:46:29 GMT"
-      }
-    ],
-    "source_count": 2,
-    "id": "221840-수주-63374-20261028",
-    "first_seen": "2026-10-28",
-    "last_updated": "2026-10-30",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "올릭스",
     "stock_code": "226950",
     "sector": "바이오",
@@ -15344,7 +15315,7 @@
     "source_count": 2,
     "id": "006400-기타-f27762de-20261203",
     "first_seen": "2026-12-03",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "status": "일반",
     "stale": false
   },
@@ -18185,9 +18156,39 @@
         "press": "연합뉴스TV",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRUpDOFBlN1JvLUdVaXVNWWxFUkpNNW1uaDZTLXM5Y1BWekd6Y0k3RWFjLTgwc3VHS21wVE1xbWo3em1GUVFkX3gtV0NMaXVOTEczdGhFX3RUcEc5WC1GdzlmUnlYeTQ?oc=5",
         "pub_date": "Fri, 04 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "press": "문화일보",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JZ0JLVjQ5N3hJYmlQUkdocjJiSHV4andzcDlFQkdzcmdSeTdxT0pxZVpUX1Z4YTFwRXpOT2xIbExsZ01SRHpFZklGRGREWUst?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 22:26:47 GMT"
+      },
+      {
+        "press": "경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ja0Q3WHFzWlJyMENoQllXOGhBeWg1WjJiOWk2N3BqWk16ZzdYMlp0TWI5T3JVZl84OGlxb1BnWFNPUWxLeFhWb0ZSc1dzOHFHZjVCWmV3amhEQdIBX0FVX3lxTE03Z3Z0OWtrbkFYNVVCVjhsSEc3em9pQndzNmk3TE1ENm0tLU9uUmFianZCaDNlN0F6bExWZ0dObjk3a2xqQXhQSW5BbXVMNzBoU2R2NnVEbjVTd2RFVmI4?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:05:00 GMT"
+      },
+      {
+        "press": "포커스온경제",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxeENYTjJPRzhIWGg4R1hzU2QzbHN1Q2Z2R3VQU1lnVHNrM1h0d0c1ZGpHWVI4ZV9HVnhqdW9wRWlOamUxNXZrUnd4M2tBSlZBRllFSzJVV2x6SXRMMFkw?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 22:42:52 GMT"
+      },
+      {
+        "press": "여성신문",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzbWxPUFVRbnRybDlzZy10ZHppd05zTmx2UlpRaFJXWU1PNU5pT2Mtcy01X0lyZTZyOG56V3lyYjBPWk5oUjJIbUJfQ3lBYTV3SlgxQWU1SkpDZ3Y2elRtRVNXOXFxVmE2dmw0VW1idmdOWW_SAXNBVV95cUxQc21sT1BVUW50cmw5c2ctdGR6aXdOc05sdlJaUWhSV1lNTzVOaU9jLXMtNV9JcmU2cjhueld5cmIwT1pOaFIySG1CX0N5QWE1d0pYMUFlNUpKQ2d2NnpUbUVTVzlxcVZhNnZsNFVtYnZnTllv?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 21:22:09 GMT"
+      },
+      {
+        "press": "MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 13:44:54 GMT"
+      },
+      {
+        "press": "천지일보",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XSm56ZGlSNDJYYjhNejFjZWt0bkJQUUxpZlc5WnFpOFQ4SHRrYnZEY0lHd3cwOHd4VjlaMHhQOC16MF9WN0F1aUFOVEJnV1FYRUlIUTlmNlNHZlBGOXB4c3RrZXhRODk4NFE?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 21:28:52 GMT"
       }
     ],
-    "source_count": 6,
+    "source_count": 12,
     "id": "000660-기타-113fdbe3-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -18200,7 +18201,7 @@
     "sector": "AI 반도체",
     "category": "기타",
     "direction": "부정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "\"SK하이닉스, 미 뉴욕주 450억 달러 낸드 공장 계획 철회\" - MBC 뉴스",
     "source_type": "news",
@@ -18209,9 +18210,19 @@
         "press": "MBC 뉴스",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
         "pub_date": "Fri, 04 Dec 2026 13:44:54 GMT"
+      },
+      {
+        "press": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RTzdnME1mbndyUWcyLWY5aU1HYjBSSGNka3poM2V4TW9VQmx2NVNfOEdSbUk3Nnc2RWNQOXRQd0huenpTdUpnUnNtYUxuMXpIdVFRdUZpRXVyMGtH?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 16:26:00 GMT"
+      },
+      {
+        "press": "YTN",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HVmRWTXVDeENwSnRSMzFXQ2tQSy1leXM0QU5OZ2YtWk1kSk94andtMkxHSmtGaWZoLVBkTU5WZHJvWUpLUDNERUplbGw3c3Z4MnVjZG1vTlZEWGZ5VWc?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 16:35:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 3,
     "id": "000660-기타-4a2d764d-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -18238,9 +18249,14 @@
         "press": "KB Think",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nXzc3UnpHemVkV3ZoRDJNSlhqNkZSS0NEREtaMkRpNjNhZHQ0a0xnQkc4cjI3ZDJHMFVqcmJBY0dJeldZS2hkZHZqZnR2WGZ4ZFJwNUJLTlF5eElSeTg0M1NxRnJjNk1ESnVaVzluRnJIQQ?oc=5",
         "pub_date": "Fri, 04 Dec 2026 14:38:04 GMT"
+      },
+      {
+        "press": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pZFMyVUk4bDBIeGQ5NG9mRnhwcndOSVZ3Y29nX0plZkx6alBEZmtUXzhRQURMT3lyd2dibkYxcHhvSGZrZWo1a0FMWnB4VjBFMW9uLXEwS0NJaG52WW1xLXZiZkhOMnJnSUUxUnp3MGZqSGxO?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 16:45:34 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "000660-기타-8b5b08ab-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -18301,7 +18317,7 @@
     "sector": "AI 반도체",
     "category": "기타",
     "direction": "부정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회 - 매일경제",
     "source_type": "news",
@@ -18310,9 +18326,14 @@
         "press": "매일경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUndwTmpmWFRXZXJ5STY3WTZmNHVTcWVNUUF6RmZoMUk4NTBRVzNfOWp4NzRXQnQydDNMY0lYMktEYnlucVAyYTJhX3NJbThpUUE?oc=5",
         "pub_date": "Fri, 04 Dec 2026 13:40:11 GMT"
+      },
+      {
+        "press": "중앙일보",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTWkyLXZJSVNqdXpabVcwZ3BwVG5vMWhrdC13SkRfRnZzWHFoV0dwWkNaQ3ZhNTUyRnRBYUwxaWZuQWpzdTduVVkzNTE5NUpPUV9iSURn?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 16:23:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "000660-기타-993aedba-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -18325,7 +18346,7 @@
     "sector": "AI 반도체",
     "category": "기타",
     "direction": "부정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "\"SK하이닉스, 60조 미국 공장 계획 철회\" - JTBC",
     "source_type": "news",
@@ -18334,9 +18355,14 @@
         "press": "JTBC",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fa3NETUp4NXlkZW5QU1RyTG16OTJkdUNrYWNNWDd4V0trb0Zicm44V0NZZVQ1ZFU5LXptalhOVWdtS2FuSFc0dndvVzBvWHJqVmIyRQ?oc=5",
         "pub_date": "Fri, 04 Dec 2026 14:50:21 GMT"
+      },
+      {
+        "press": "주간조선",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MTmNvMjF5QnhtVktDRVN1LV9FOEpOcFNYWXc4X1ZvLXZ6MGpHNFMxT0F4QkY4cEQ5UTlMNUUzQldxTXBCNjljdGpZVjFHSHdhRXpZd2ItdmZ3NWhrYTRKRHhqellCb0txVnZN?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:47:39 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "000660-기타-25e1d67b-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -18554,6 +18580,126 @@
     ],
     "source_count": 1,
     "id": "090430-실적-0bd32445-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스 60조 美 낸드 투자 철회 보도 - 경북매일",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "경북매일",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Zkl5WmhVV3h4S191RlFpXzNyT3VGWm8yY1JmSnp2Q215aE5xV3lKWDE0YWtsQkgwRnY0UEJBcFpRNV9Vcl9LUm9nYW9ZTWE2M2lVZ1ZoZ1pidw?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 21:13:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-da31cff5-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "현대건설",
+    "stock_code": "000720",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "'압구정 현대' 시대 열린다…현대건설, 5.5조 압구정3구역 계약 체결 - 뉴스티앤티",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스티앤티",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PLUpJUGtMY0hFX1plR1ZxWW5QRk8xWGtUV1lCNG5zbnZrb0pzN3NBajY1MU52UVRaa0tnb0JPWlNVMmpzRWhpRVloT1lPZ2pwTnN2MkU3LXNIUHppQlZZaTc4QnN5WTFmcHc?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 09:58:54 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000720-기타-2e6281ae-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK이노베이션",
+    "stock_code": "096770",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "딥핑소스, SK에코플랜트·SK이노베이션과 산업안전 AI 실증… 피지컬 AI 사업 확대 - 스타트업엔(StartupN)",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "스타트업엔(StartupN)",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tY200aktzWUltaWF0bHZFT3JpWjNfVFVKNThRMlVNXzhZbEQwdjd4TWJfOUhDdDBadlVmRHdlWFFSNDk3c2ZMR0JmSmRnX3ZjMUdyd3BMdWJyR0RoLWJrRkZaYmtFWFdxSVhEc9IBbEFVX3lxTE5tY200aktzWUltaWF0bHZFT3JpWjNfVFVKNThRMlVNXzhZbEQwdjd4TWJfOUhDdDBadlVmRHdlWFFSNDk3c2ZMR0JmSmRnX3ZjMUdyd3BMdWJyR0RoLWJrRkZaYmtFWFdxSVhEcw?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 10:15:16 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "096770-기타-b9798d95-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "엘앤에프",
+    "stock_code": "066970",
+    "sector": "이차전지·ESS",
+    "category": "기술",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[CEO 신년사 검증 ④엘앤에프] 허제홍 대표, LFP 양산 약속 지켰다…1116억 흑자, 재고평가 환입 빼면 95억 적자 - 뉴스워커 인사이트",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스워커 인사이트",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sTlVvZTFWQ0E5VEI5MWdCeklUTmRybXk4NWlPMVNndDR3LXZZbDdaQ3NkWnhJQUk5Y1hVMUNwLVFVMFAybTROX3pfb0FRMUVsM05LcjdxRHRQbUJOZ0R3NS1RY1kxbXNqaTJHbF9DY2FZYnBp?oc=5",
+        "pub_date": "Thu, 03 Dec 2026 01:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "066970-기술-6874406b-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "크래프톤",
+    "stock_code": "259960",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "크래프톤, PC·콘솔 아우르는 멀티 플랫폼 전략···신작·기존작 출시 확대 - 스마트비즈",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "스마트비즈",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VaVBzYU9xaXVxSVRuUndxTUdXVERqSTRiZEZ2Y2JrU3BLN192MzNsY3BSaEZtQ0hxNEYzU1M5eEpyMnZ5VWd3ZjdwdXZEYTlfVHhpWl9RckRPeXI4VDFkbEhXVUxxX194bjZIYg?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 07:51:42 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "259960-기타-2e975e4b-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
     "status": "일반",
