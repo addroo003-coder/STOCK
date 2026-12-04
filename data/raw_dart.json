@@ -6,6 +6,19 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261204000637",
+    "rcept_dt": "20261204",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
     "rcept_no": "20261204000176",
     "rcept_dt": "20261204",
@@ -153,6 +166,19 @@
     "rcept_no": "20261203000402",
     "rcept_dt": "20261203",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+    "is_correction": false
+  },
+  {
+    "company": "HPSP",
+    "stock_code": "403870",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261204000579",
+    "rcept_dt": "20261204",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000579",
     "is_correction": false
   },
   {
@@ -577,6 +603,19 @@
     "sector": "전기·전력",
     "source_type": "dart",
     "confidence": "확정",
+    "category": "기타",
+    "title": "타법인주식및출자증권취득결정(자회사의 주요경영사항)              ",
+    "rcept_no": "20261204800728",
+    "rcept_dt": "20261204",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800728",
+    "is_correction": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
     "category": "수주",
     "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
     "rcept_no": "20261204800666",
@@ -608,6 +647,19 @@
     "rcept_no": "20261202000353",
     "rcept_dt": "20261202",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000353",
+    "is_correction": false
+  },
+  {
+    "company": "로보티즈",
+    "stock_code": "108490",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261204000656",
+    "rcept_dt": "20261204",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656",
     "is_correction": false
   },
   {

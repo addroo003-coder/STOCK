@@ -11249,12 +11249,22 @@
         "press": "데이터투자",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpUzM2Vl9ZSjhjazJKU21EeVFHbVl2U2JjSThjdmhVQzMtRkk0UFA1YU5wQXBpRWJKY0Y4LS1WdXhhdjlZNjZDSGFtdmpBVm13d0pXVlR1RXNkeHVROWg5MTAyendnem9GcTBhV044cGZtMlE?oc=5",
         "pub_date": "Mon, 30 Nov 2026 05:17:41 GMT"
+      },
+      {
+        "press": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWTdEaVhnQ3h2a0tzQzVLNW81TEpLMGFBWnFLd05yWlB6eHYtUlRzeTNHY1BwUVVxSW4tZ0RiNkEzb3g0V0xlQUdLc0hqZktFbVQ5dDBzQWc4Q0pqNURaSGJTZWVrQkJkWjNHUUREcWpHRFF6QkNDT0l6Yw?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 07:53:12 GMT"
+      },
+      {
+        "press": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZlVyam5IcnBPekVxa2NJd0UwUzdxTllRQndFZXQyQ0JGejVyZ1YtdFljOVo1QmdacHBtZjB5Y3pOOTZtNUdaSUgyVmpxUjJ0N1Z6T3hoODl1V2ZYbE5TRWFRMExXTUttVG9BdjF4cklyczFIVEduNFJUcw?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 07:53:10 GMT"
       }
     ],
-    "source_count": 3,
+    "source_count": 5,
     "id": "348370-기타-e5355fe2-20261130",
     "first_seen": "2026-11-30",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-04",
     "status": "일반",
     "stale": false
   },
@@ -15051,12 +15061,17 @@
         "press": "뉴스투데이",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uVUE1UW1DbjN5OU1GdkliR1hZcHI4c2phU0pSLWpGZ0hnWjdzUlpScUFZWk1OWXB2SW1PSldCWS0yVGZkX0dZcGdIdUJ2THFPb1hlNU13WDBSXy0yakE?oc=5",
         "pub_date": "Thu, 03 Dec 2026 01:18:00 GMT"
+      },
+      {
+        "press": "뉴스투데이",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0QkVMT0pTdXg1ZS1TWTlyRHY3RVBVZkJ6dTE2OW5vMDl4TUtrLUo2WHJ0ZXVRU2ZoTDZ5S20zcENqVGd6eE9kc2xuS2JUdzR0MTl4T29lYnpFV2M?oc=5",
+        "pub_date": "Thu, 03 Dec 2026 01:18:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "046120-기타-c866845d-20261203",
     "first_seen": "2026-12-03",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "status": "일반",
     "stale": false
   },
@@ -15622,12 +15637,17 @@
         "press": "디지털투데이",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VRi0yWlhqMkhFZjlfdm9GNzhxdXRqNkFranBWU0NHeWFuaVdCUDhKSzhLMzEyYzl2bTRycURaN2gtbmQ1QjJPOUxISmR5bEh2LWFpOF84bVRudkIyM3l4NGxYMnVWcDF5ZWVwbmhDN2Rwcm5WamxYSUFpUQ?oc=5",
         "pub_date": "Wed, 02 Dec 2026 05:11:03 GMT"
+      },
+      {
+        "press": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXVTF4ZlJ5N2g1cWJBYklWMWl4RWd1aFZ2ZUt6cFZ4R3ZWd25Rd3U3WHJvYlE3M2ZhdnllNmlRNWpRaDBib1BEekp3TmJQOWVmZXZhSHh0TExkX2VSUmg3RjJyRTFYc2pMQTYybVc3ZHMyUE01bUZ2bmtmRQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 07:53:11 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "041510-기타-91ee53f9-20261203",
     "first_seen": "2026-12-03",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "status": "일반",
     "stale": false
   },
@@ -16011,9 +16031,14 @@
         "press": "파이낸스투데이",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YejBvVXJucERGc2VZaG4teVFxXzlsQjFaUkJNZEQ2YVRJaEZONzExUG40dHprcXhPVVE5ck56QjZqMHZqYS1yQVo3dG5lb25KalBiZTZrYjRzakI2aTRQMlNSN2kwWG8tLVNibQ?oc=5",
         "pub_date": "Thu, 03 Dec 2026 07:21:54 GMT"
+      },
+      {
+        "press": "파이낸스투데이",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UR3VTLUJZWEZjdXU3Mmhld2kta05NMFhKUjRwdzBjQzVMcFNqWjJJb2NjNWJieV84eGh2dTViQXRuZmdDdVJWZ0ZhVnNzbVk3N1o4cnVpSDBMOXpuNC14ejUtVVNjZDkxSFlz?oc=5",
+        "pub_date": "Thu, 03 Dec 2026 07:21:54 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "032820-기타-d17eb2a8-20261203",
     "first_seen": "2026-12-03",
     "last_updated": "2026-12-04",
@@ -16284,9 +16309,14 @@
         "press": "프라임경제",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YWUlsclA0S1FzdkYwRFBkRzYtNEJKOHNNaGhSQ2lkRVV4aExzSGV0ZWlMTnE3MGY2U1J3X2ljdjlIUERlbVdRVEhNVzRGLW91RGF6VUZWMmtsRUlxNmJBQ3FNT25kM1VRUldTeA?oc=5",
         "pub_date": "Thu, 03 Dec 2026 23:41:27 GMT"
+      },
+      {
+        "press": "프라임경제",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lYk12MHVHNVdtXzlDbEY1NjhUVVphT2VtazdxUzZtczh6eWxTTjFJbllYLXJrY1FWcHBjUXl4X18waWc4NzAyU3NxODVmVU1qUGxycnhnWVAwRGRUMUpGRkl6ZEI?oc=5",
+        "pub_date": "Thu, 03 Dec 2026 23:41:27 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "095610-실적-f59a05de-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -16656,9 +16686,24 @@
         "press": "비즈니스플러스",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JNy1SSnNqc2NOZnNmMERBRzNyYnNzT25TMmg4cU9Yc1RUUnBZSWx4aXQ0MmJRSFZGY0VuNEZfTDV5aEtrYUdBb2FheXg3ZFg2ZjJObllYei1TRzh1dVdhMktyZko3dWp2N1ZQN0tQbw?oc=5",
         "pub_date": "Fri, 04 Dec 2026 05:20:06 GMT"
+      },
+      {
+        "press": "팍스경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95MmZobmJ0US1kOVZ0ejltTlNDeWlzRnJiZDE0dXJKMVBaTjlENkFBOGIwR0ViX2N6RmhUZGZJY3NkcTNvTmhaYjJ3WEJHZVFxYlczYlc2VGZaTkpQZS00LTV5ZXFiWXpF?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 08:26:06 GMT"
+      },
+      {
+        "press": "백세시대",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jOXBKbkpOZ1RnTlNoQmFraHNTeFFaQWdjYk9iTDBDQnhtQmtScTZzVzhWWDhPazFCMkV6TmNpWEctYU5xYklWR1ZYdmZfb21zNVRjQ0ZHSHhIUXJTT1l5c1J6SUtkaGhVZE9n?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 05:31:21 GMT"
+      },
+      {
+        "press": "리드경제",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwREdOOXdGS3VIZUNRS2t1WllleVRJeDlUaWRjaTZSV1p6MGRVaktjeDhiX2ZyZnFCd2ExWnl4TDNOcUdXOVIxblZtcDZGcEVsTHlORFFBcEllRDBGRE5PWjA4ckFyOExpWjVobnlXeF8?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 05:47:32 GMT"
       }
     ],
-    "source_count": 12,
+    "source_count": 15,
     "id": "319400-기타-11d290cd-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -16729,9 +16774,14 @@
         "press": "이코노미스트",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16YzZSbDV1Z0I3aEYyVEY3SWg1OHRpOEUwYUtVSjZqME4zRWg3WU1ERnhkNGJROUtPQlNmMGswaHhSNDBlcjNwdnNaZjdZU2VIRU5RWTcwU3JOaDczNzFaSktR?oc=5",
         "pub_date": "Fri, 04 Dec 2026 05:21:00 GMT"
+      },
+      {
+        "press": "뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqT0J3elB6N2M2THJRaTdlaXRzbVdkT3ExLWJMdEFld0prcG9RN2dWd0JtT3dwb2NXaW5ubGN3dVkybXVHVi1Ma2I3Y2YxZmFQejFwMGo1X3NuY185cFh5YUxTUUNCb2JKalhMSElZRVZhZF84X2x4b9IBeEFVX3lxTFBqT0J3elB6N2M2THJRaTdlaXRzbVdkT3ExLWJMdEFld0prcG9RN2dWd0JtT3dwb2NXaW5ubGN3dVkybXVHVi1Ma2I3Y2YxZmFQejFwMGo1X3NuY185cFh5YUxTUUNCb2JKalhMSElZRVZhZF84X2x4bw?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 07:35:27 GMT"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "id": "000720-기타-cf361f20-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -16744,7 +16794,7 @@
     "sector": "원전·SMR",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대 - 머니투데이",
     "source_type": "news",
@@ -16753,9 +16803,14 @@
         "press": "머니투데이",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmFKb0pMSVZ0YTNsSmd0ZzNQZnpDZGFMN0k4SjBtbVE2bTBUTDdodkgyQVJQSC1HTzdkZ0hULWdjU2h5blMtSTBuZ3dYQzU2RERjTjZnYXNOdzdLV083b3E4Nkk2bEs5YVHSAW9BVV95cUxPSWN2OFNoZjl2TTVGSkRCVHl3UWU3Qy1TWXhYODhnTFp5elUzaksxblQ2QmVuQURkOF9wV0Nra3Mzem5XUU9uZUFsbzVtZkx2cU1EbW81WXFPelJTS2EwV2IxR3Ztbm1QLXF3QWtmSVU?oc=5",
         "pub_date": "Fri, 04 Dec 2026 06:14:34 GMT"
+      },
+      {
+        "press": "땅집고",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nVUlrdTJsYmdxWU1mQXVDZzVkdXlCTHV4dkI0dEdsMzlXZENWUXdyMF9tZUFtQzJYMDhmQlVvbTR0UVZGWUFFQk5rLXhkaEpubUtIbTBELTQ3X1FaTlFLSFVvUDJsUmpZVF9SOGpfYzVfa1d5d1pUZENmazkydW_SAXNBVV95cUxOWDlmSHRnVjFnLWtRY0dMQk5DUUl5eGFaU1JsSkRjeHlWb1IweldacU9OVjcyZy1ZZGJFRmZWV3dOOXJxRmNKbktyQmNRQ1BxNy1fUVlsbUVKRVpNUVRYeElRb185dVhKemVLTFBMbWpjQk9j?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 07:19:15 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "000720-기타-820aae27-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -17125,9 +17180,14 @@
         "press": "Chosunbiz",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTlNbUVQWkFySzNlZ2hCVmFOS0VYbldnVjVmZ0JDV0dpWmRmdnd0SkdXbVNGVGllanZ3RUFDOHFBejMyZnZBSHdLNXQ1OVpxU0t1SmxIXzIzQ3BIWmEtOWtjOFpSdjRzOTBvS0t5anFTN2JiMVRyNnpvWkc0ZWt3WlY3R2pJWjZQZThZS0ZPQURQZjFlNGdyMnlJSGTSAZwBQVVfeXFMTmk5TW1FUFpBckszZWdoQlZhTktFWG5XZ1Y1ZmdCQ1dHaVpkZnZ3dEpHV21TRlRpZWp2d0VBQzhxQXozMmZ2QUh3SzV0NTlacVNLdUpsSF8yM0NwSFphLTlrYzhaUnY0czkwb0tLeWpxUzdiYjFUcjZ6b1pHNGVrd1pWN0dqSVo2UGU4WUtGT0FEUGYxZTRncjJ5SUhk?oc=5",
         "pub_date": "Thu, 03 Dec 2026 23:34:00 GMT"
+      },
+      {
+        "press": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGVwWEd6RWJ1Y0Z5LU1PYmxkWHQxaG9Sd0hRSkdvWmJma0Q4NTU0TnNwY2lMV1AyYzZiSmJkZnNKUkZRNk9pQW8yajFUcmlyckZrLVoxUEhCYUQyZHZEelVGTm5EdjY3ZlFsRWlzdnNadkpfT0JiMmZRU0doaXBpWVdZOVhIODcz0gGcAUFVX3lxTE5pOU1tRVBaQXJLM2VnaEJWYU5LRVhuV2dWNWZnQkNXR2laZGZ2d3RKR1dtU0ZUaWVqdndFQUM4cUF6MzJmdkFId0s1dDU5WnFTS3VKbEhfMjNDcEhaYS05a2M4WlJ2NHM5MG9LS3lqcVM3YmIxVHI2em9aRzRla3daVjdHaklaNlBlOFlLRk9BRFBmMWU0Z3IyeUlIZA?oc=5",
+        "pub_date": "Thu, 03 Dec 2026 23:34:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "068270-실적-e74c24b7-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -17332,7 +17392,7 @@
     "sector": "이차전지·ESS",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "한기평, 엔켐 신용등급 'CCC' 강등…채무불이행 위험 확대 - 뉴시스",
     "source_type": "news",
@@ -17341,9 +17401,14 @@
         "press": "뉴시스",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hZW9pS0p0ZHNEazBaZml3LUo1aXAyWklVVUVDNHpsVzhBN2d5dzRUcG9STmJqZTZmN2UyT21XLWVGRExHaHVFYkVIdjlYZURzYW1Dd3p1ZVo5X01fdHFwUNIBeEFVX3lxTE9DTGtsSDRROWxmcGdQUUNFUjZtQ0MzV2NBSE1XcDFMdHJhRTNiN3dVa1RxYVZZdzBIYzhJMlRNa1U4cEhldi1TUzlwVG5kTUJaVmFEaUpUam15NERLaVhhWDdRQUdkdFRha0N2QW9iMzNOYl93aUd6Tg?oc=5",
         "pub_date": "Fri, 04 Dec 2026 01:56:45 GMT"
+      },
+      {
+        "press": "메디컬투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OeGRMbDdKOTYwNk5jYTB0bExMb2F1Q0FhMHNwaUxHNWVhb2xKa1Z6TmJwZzhOeHFTeU9ySV9ma2Yta2RvOUV5cnZnX3hqRFRpNzBNS2JHdVhKdExtX21kZnNkbHVUMTR4U2hxTQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 08:15:55 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "348370-기타-62d1c01f-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -17744,9 +17809,14 @@
         "press": "민주신문",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kUWNMVV9MMHBaenQ3dHhUcnhIMExLMFIyLVNlWTBLXzFLQXlMaXBvR2JsdXhqRzdwR0FKSzJtUURxSFlvdHNXeVplNHNQc1FWazdNVjh2Y2tfQkx2eG5DUnYtNVRlajjSAWtBVV95cUxNUEV2QU1ndnhwYzk3bTQ3ZGY1OGhkNExWakJUZ2RwRGQxbHNycG9WR0cyUkt3ODRHN2hvWUtYMm9TYVVhbnFjc1dwM20zeHhmWmZLNWowS3F5NVpST2E1aF9oU19YSlJRallkNA?oc=5",
         "pub_date": "Fri, 04 Dec 2026 01:21:17 GMT"
+      },
+      {
+        "press": "민주신문",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QRXZBTWd2eHBjOTdtNDdkZjU4aGQ0TFZqQlRnZHBEZDFsc3Jwb1ZHRzJSS3c4NEc3aG9ZS1gyb1NhVWFucWNzV3AzbTN4eGZaZks1ajBLcXk1WlJPYTVoX2hTX1hKUlFqWWQ00gFrQVVfeXFMTVBFdkFNZ3Z4cGM5N200N2RmNThoZDRMVmpCVGdkcERkMWxzcnBvVkdHMlJLdzg0Rzdob1lLWDJvU2FVYW5xY3NXcDNtM3h4ZlpmSzVqMEtxeTVaUk9hNWhfaFNfWEpSUWpZZDQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 01:59:08 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "267260-기타-8c66b53a-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -17864,9 +17934,14 @@
         "press": "스트레이트뉴스",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tTkFJdG9QdVB1cFgxT3RZRnJibUxhcG1Ed1FIODNGRkVrYlEzWEpHR2duT1R0QUZNaURUQUVncWJqekV0ZHQtbGpUWWpXdGJJX3dPSXFiUy1tVVc1cFFDTzcyRnk5cllBT0wxeG1uSnRnMGfSAXdBVV95cUxQUHNNY1N4bU1xT1I3RlhaeXRqVy1pZXZBRGJkakh2QThNakIwZ01xVktFNVV0cW5MSDlnbmNKVkVPT0Y2SWl2RE5CVlhXN1BkekNwV3NrVEV5SjBJTzNFU1VGYWM2eWdIR1ZybkZab0MzYjlNUkY3MA?oc=5",
         "pub_date": "Fri, 04 Dec 2026 06:21:47 GMT"
+      },
+      {
+        "press": "스트레이트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQc01jU3htTXFPUjdGWFp5dGpXLWlldkFEYmRqSHZBOE1qQjBnTXFWS0U1VXRxbkxIOWduY0pWRU9PRjZJaXZETkJWWFc3UGR6Q3BXc2tURXlKMElPM0VTVUZhYzZ5Z0hHVnJuRlpvQzNiOU1SRjcw0gF3QVVfeXFMUFBzTWNTeG1NcU9SN0ZYWnl0alctaWV2QURiZGpIdkE4TWpCMGdNcVZLRTVVdHFuTEg5Z25jSlZFT09GNklpdkROQlZYVzdQZHpDcFdza1RFeUowSU8zRVNVRmFjNnlnSEdWcm5GWm9DM2I5TVJGNzA?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 06:27:03 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "319400-기타-6854211d-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
@@ -18065,6 +18140,420 @@
     ],
     "source_count": 1,
     "id": "041510-기타-01dd47fd-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "[속보] \"SK하이닉스, 美 450억달러 '낸드 공장 계획' 철회\" - 한국경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMX01LZGZnSmRuZFR1a2JSYktnV0ZiTXF5TEtCUVFTc2pnamNJTk8zQUZXWkpIU21jUWduMDl0N1U2MlhRSTNhQWd1bEg4YWpyYkZaaWZJOE9pQQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 13:33:09 GMT"
+      },
+      {
+        "press": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DX3RKLXRVX3Y5b0pRRFNaOGpiVmhFancweHprVFk3czkxNEhRN0Q3bmtWTV9PeWV0RF95UmhUaXNETVdlRnBvYTd2blVMQXBuOFRQc3VoT0FpRUVyQ1U1Ng?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 13:26:28 GMT"
+      },
+      {
+        "press": "조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcG56bnF0cUxIOUM0VEVfUWI3cHNTNnNBTzhpTkhwVkxNNHpCbGgxRWVlMFpndHlIOXQ0cDIzSnJuMzcza0xidmgtSXlZblRISGlXRUlpN091WUVJR3FDWExtRG9PMEJFZDhMaVREbUhZX1NQMmROOWsyak44UG1FNG1tdGYwSThu?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:09:11 GMT"
+      },
+      {
+        "press": "경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03Z3Z0OWtrbkFYNVVCVjhsSEc3em9pQndzNmk3TE1ENm0tLU9uUmFianZCaDNlN0F6bExWZ0dObjk3a2xqQXhQSW5BbXVMNzBoU2R2NnVEbjVTd2RFVmI40gFfQVVfeXFMTTdndnQ5a2tuQVg1VUJWOGxIRzd6b2lCd3M2aTdMTUQ2bS0tT25SYWJqdkJoM2U3QXpsTFZnR05uOTdrbGpBeFBJbkFtdUw3MGhTZHY2dURuNVN3ZEVWYjg?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:05:00 GMT"
+      },
+      {
+        "press": "티제이비",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iejhfVVMzQ2Q4VllwM3VzRF9pQ2hmX01Gc0lnTkl4TmxCWjFfX1ExTUJKMWhja0lCY0JhS0lDU1J1VkZPc0diNnNCNHhGWHZvbmdrT29UWk9EMXRU?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 15:22:26 GMT"
+      },
+      {
+        "press": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRUpDOFBlN1JvLUdVaXVNWWxFUkpNNW1uaDZTLXM5Y1BWekd6Y0k3RWFjLTgwc3VHS21wVE1xbWo3em1GUVFkX3gtV0NMaXVOTEczdGhFX3RUcEc5WC1GdzlmUnlYeTQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:00:00 GMT"
+      }
+    ],
+    "source_count": 6,
+    "id": "000660-기타-113fdbe3-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "\"SK하이닉스, 미 뉴욕주 450억 달러 낸드 공장 계획 철회\" - MBC 뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 13:44:54 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-4a2d764d-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\" - 연합뉴스TV",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1RTlUQ3NBTnd0MkRYTjFwR1BVOXBnRThBUGY5Skt6NWFCTTE2amF1NVdyMlBZSXhLTFRmV0xadEZJd29DRmxRVXU5ZWU5cnpmTW84YzZCaGJiei1SYmJsWjMxWVUtdWc?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 15:07:00 GMT"
+      },
+      {
+        "press": "KB Think",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nXzc3UnpHemVkV3ZoRDJNSlhqNkZSS0NEREtaMkRpNjNhZHQ0a0xnQkc4cjI3ZDJHMFVqcmJBY0dJeldZS2hkZHZqZnR2WGZ4ZFJwNUJLTlF5eElSeTg0M1NxRnJjNk1ESnVaVzluRnJIQQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:38:04 GMT"
+      }
+    ],
+    "source_count": 2,
+    "id": "000660-기타-8b5b08ab-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스 자회사 솔리다임, 뉴욕 450억 달러 반도체 공장 계획 철회 - Investing.com 한국어",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jU3ROcmxFWWxudXBSRVQ5Y1JObF9rcFRtbGJ3d1ZlTE1IY09jbG5KcmlrR0c3ZTVVSnBJMEFuaV84REtQcE10ZGh5Wm5oMXNZZlVqWXlURWNzY1hKTUhvWWNfQm0xM1ExSS1Qd2NIVF8?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 13:10:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-78893979-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스 솔리다임, 美 뉴욕주 59.4조 원 규모 낸드 공장 건설 계획 철회 - https://www.sisaworld.kr/",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "https://www.sisaworld.kr/",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83VU9yclFuYlBCV3hFaHUtWmRPaGx1VlhhQkNkQU5LSS1XSkt4RlZobkdjRXNtdjVkWWZUdTVqTzRYUlVzXzhyNXo4ajlqTXZCOE1jakl4bUJwVnFzXzhtZzk4eHY5Yjl4d0E?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:53:29 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-59aa8274-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회 - 매일경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUndwTmpmWFRXZXJ5STY3WTZmNHVTcWVNUUF6RmZoMUk4NTBRVzNfOWp4NzRXQnQydDNMY0lYMktEYnlucVAyYTJhX3NJbThpUUE?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 13:40:11 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-993aedba-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "\"SK하이닉스, 60조 미국 공장 계획 철회\" - JTBC",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "JTBC",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fa3NETUp4NXlkZW5QU1RyTG16OTJkdUNrYWNNWDd4V0trb0Zicm44V0NZZVQ1ZFU5LXptalhOVWdtS2FuSFc0dndvVzBvWHJqVmIyRQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 14:50:21 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-25e1d67b-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "HPSP",
+    "stock_code": "403870",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "HPSP 최대주주 측 지분율 20.53%…보유 주식 16,894,550주 - 파이낸스투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "파이낸스투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCN2hlWDBFbGlETXJuZE51NXRxcVIyRkJxSXljc2doRDd3bDFxRXJSMVphNk9ZSEZqaDRBNkdBdExZNnNrQ3JnRC13OEgwdlVCdHVuSDBYdGNxYjVySXFHNllCdGFzblRaR01OeQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 08:01:41 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "403870-기타-120d5dec-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "효성중공업",
+    "stock_code": "298040",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "효성중공업 조현준 미국 생산역량 확대 판단 빛 본다 : 현지 생산 변압기 세액공제 '초당적' 발의에 송전망 건설까지 빨라진다 - 허프포스트코리아",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "허프포스트코리아",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWEltWTNjUkpaQXY1SDRXdXp1M0FvUlJlYnlpRGpUVkNpRFpsRm8xUXlaRmVsbzJMY0M0cWJac1hxLWlXbndmZmlKSmlJQm9IWnhMNVB4SQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 08:16:38 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "298040-기타-72af0328-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한전기술",
+    "stock_code": "052690",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[오늘의 주요 공시·4일] 한전기술, 반에크 보유 지분율 감소 - 세이프머니",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "세이프머니",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YR0xNYkJITzJ1QzdXWmhrTHo0X1ozSWlzWWs5RnQ2Ukl5aEVuRjBHT1E1YXlxdG5LM2tiVmVleWRQaXl6Z0M5Qk1wM0FLX2xhZXpVNmFhZTJWdmRramwtUWZzTWRyN29ZcHZkMTBR?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 08:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "052690-기타-5ffc087e-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한전KPS",
+    "stock_code": "051600",
+    "sector": "원전·SMR",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "한전KPS, 인적자원개발대회 종합대상 - 한스경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "한스경제",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wd2ZBR01vNGsxM09oVkJrbWYyVG1LZTBDOTF4d3lMTnAyd2tDa2w5WFUycVh3d2xmeHQwcXJYbWRVNXduOFlINXdVTU1zUDZvM29JejFwbnpORFN1bzU1V1dtMk9ZNS12TXln0gFvQVVfeXFMUGMybXB5ZFJxV1dVS1QyQWx5WkxxWFR1TFVOck1lY3hSMEF3QzFONkVLX3lYMkhPbFpyYWtrbXIxVHAxTnBycFRlRUg3dzJaV1F0NDBRYWdDZS1XWUVvd2FIYjd6SHpNcTQxWnJMRGhF?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 09:28:40 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "051600-리스크-f163e114-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "HK이노엔",
+    "stock_code": "195940",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "HK이노엔 의료기기 사업 보폭 확대, 진단검사에서 혈당관리까지 - 의약뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "의약뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CdFNPYk4ySDhwWmw1NEdUZnhvR1NfdUQ3b1A4ak5wdERWdHVDeC1rODlONHFUQl9pQ2VtalA2R1BQeUEtc3Y1aWdSNVozdkNNM21aWHBWeWl5YnNKQmJSMWNHWndDR0E?oc=5",
+        "pub_date": "Thu, 03 Dec 2026 21:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "195940-기타-0ddf06de-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LG에너지솔루션",
+    "stock_code": "373220",
+    "sector": "이차전지·ESS",
+    "category": "기술",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LG에너지솔루션 이어 파나소닉도 EVE 겨냥…튤립, 배터리 특허 수익화 활동 확대 - IPDaily",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "IPDaily",
+        "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOREJzM0pfcnZaRUczTFhhbGN5T3FWczVwcndBU0lmOVdnVGxNcVh6eW9uSGU1Z2FOV3VvMVU4M0k4VXRtbnpGaHFidkpMbW55cnJnVExjTkJnalhXVWF2ZnJYWTJ2YUZERWhSWkdaMTUyUlJLN2dSQnJBWEJDSnowRjZUUUdSRFB1MWxDejBmVTI2ZUx1OUNjZXc3OXFkQWg4MnM1ejEwZ0FpMkF2R2JMdm1fUGhwb0tiM1Z4WFg2SUJZczNrcFVremtyQU1hZGJ6bHpCOHJ6SEtjX09qamtwdVZURHBmRnlBN1BtNVh0NmxLeWNPYWE0NHNSdW5HaGpuRkg0V0VaQzA1XzFjYnZqRVdhYkl2dWZjQXJ6VFBya01zY3V5QnVQUWJ1eXRIcnkxb2pTNWVEZDFFOGplX3RJUWUtUXRuVGhoTXBISk1ReV9lTU1uVGxkZnZDVTZPZnpV?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 09:29:59 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "373220-기술-e66a6fd4-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "엘앤에프",
+    "stock_code": "066970",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "엘앤에프, 해외 CB 발행 2억불로 확대…‘주주가치 희석’ 반발 넘어설까 - CEO스코어데일리",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CEO스코어데일리",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YWllX0h5eDl2NmJCdE8yWWdtLUpXRUFGcm1TRUFqanRrcWVpUkJKY19SSVdVbDVYMTVUMjRKNWlhdDJiVWp6aGRTZFYzTWsxYXAtMENtanFsOGg2ZUFab0JvQTIybFU3?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 08:22:14 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "066970-기타-55f75b07-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "RF머트리얼즈",
+    "stock_code": "327260",
+    "sector": "AI 반도체",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[속보] RF머트리얼즈, 132억 규모 미국 공급계약 체결…지난해 매출액의 20.68% - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ud3JSY3RnUGJzZERGMUlwR3pJT1hYZmV6bnlWUjRUV0dxWDhTZjZpVXBiQkl0VjdvQWNLazZpMzNpX2VoQ3JFbXRwU2VvT3Z0TnhReWgzRV9mdEpEOG9QM2ZvVQ?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 03:57:17 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "327260-실적-56253beb-20261204",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "아모레퍼시픽",
+    "stock_code": "090430",
+    "sector": "화장품·엔터",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "서경배 아모레퍼시픽 회장, 실적 개선 속 차녀 지분 확대…승계 구도 변화 관심 - https://www.ppss.kr/",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "https://www.ppss.kr/",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kamNqOVVFYnNOSU9HM0lhXzZOeFJrZjJIeVlTdm1UMEhpekkzamw5WHhWRDJfSjVKUTZuLVdmWHR5Zm9NYllhbFNTQVlENzZzbTNaTHZ0dndDeVRfalBvVWhBR0E?oc=5",
+        "pub_date": "Fri, 04 Dec 2026 06:28:46 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "090430-실적-0bd32445-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
     "status": "일반",
