@@ -18,10 +18,10 @@ export const watchlist: WatchlistItem[] = [
     "stockCode": "005930",
     "sector": "AI 반도체",
     "headline": "우리는 우선주로 공략",
-    "body": "삼성전자 우선주 \n신규편입\n피에스케이홀딩스 1차\n테스 1차\n삼성중공업 1차\n로보티즈 단기\n\n고영, 일진전기 전량매도",
+    "body": "삼성전자우 1차\n와이씨 1차\n피에스케이홀딩스 1차\n삼성중공업 1차",
     "direction": "긍정",
     "url": null,
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "name": "일진전기",
