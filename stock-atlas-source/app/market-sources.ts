@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
-      "office": "서울경제",
+      "title": "넥슨·삼성전자, 게임 안 켜도 채팅·일정 확인… ‘플레이커넥트’ ...",
+      "office": "OSEN",
       "date": "20261204",
-      "url": "https://n.news.naver.com/mnews/article/011/0004689571"
+      "url": "https://n.news.naver.com/mnews/article/109/0005649309"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -1187,10 +1187,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=189300",
     "news": {
-      "title": "인텔리안테크, 수출 2억달러 달성...저궤도 위성 안테나가 견인",
-      "office": "지디넷코리아",
+      "title": "인텔리안테크, '2억불 수출의 탑' 수상…4년 만에 수출 2배 성장",
+      "office": "전자신문",
       "date": "20261204",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448343"
+      "url": "https://n.news.naver.com/mnews/article/030/0003493448"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/189300/news"
   },
@@ -2097,10 +2097,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "4대 그룹 사장단 인사, '경영 연속성'에 초점 맞춘 이유는",
-      "office": "이코노미스트",
+      "title": "공장 증설보다 기술동맹…LG 전장 사업전략 바뀐다",
+      "office": "서울경제",
       "date": "20261204",
-      "url": "https://n.news.naver.com/mnews/article/243/0000106733"
+      "url": "https://n.news.naver.com/mnews/article/011/0004689588"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -2223,10 +2223,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=096770",
     "news": {
-      "title": "딥핑소스, SK에코플·SK이노와 'AI 안전 솔루션' 실증 추진",
-      "office": "머니투데이",
+      "title": "이석희 인텔 파운드리 부사장 “초대형 AI칩 패키징에 3사 HBM 모두 활...",
+      "office": "서울경제",
       "date": "20261204",
-      "url": "https://n.news.naver.com/mnews/article/008/0005450928"
+      "url": "https://n.news.naver.com/mnews/article/011/0004689601"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/096770/news"
   },
@@ -2237,10 +2237,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
+      "title": "SK하이닉스, 용인 방류수 ‘고삼호 우회’ 추진",
       "office": "서울경제",
       "date": "20261204",
-      "url": "https://n.news.naver.com/mnews/article/011/0004689571"
+      "url": "https://n.news.naver.com/mnews/article/011/0004689586"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
