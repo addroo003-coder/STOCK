@@ -2185,30 +2185,6 @@
     "stale": false
   },
   {
-    "company": "아스트",
-    "stock_code": "067390",
-    "sector": "우주항공",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "아스트, 최대주주 측 1575억원 CB 전환청구 - 뉴스핌",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYVVhua2k4OExLNDc0Wk8wdVZNdXZMeXUwcUFpcEhQMnBJZXE1aS14VFRIVmh6NTdrNFVrX2VuTDZLX2d3a1hYRUIzWnRSX1dJbXNUQU1BOVJyRXhl?oc=5",
-        "pub_date": "Mon, 23 Nov 2026 01:28:00 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "067390-기타-dd93c018-20261123",
-    "first_seen": "2026-11-23",
-    "last_updated": "2026-11-24",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "성일하이텍",
     "stock_code": "365340",
     "sector": "이차전지·ESS",
@@ -15948,7 +15924,7 @@
     "source_count": 1,
     "id": "326030-기타-f3eceb2b-20261204",
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "status": "일반",
     "stale": false
   },
@@ -17608,9 +17584,14 @@
         "press": "디지털투데이",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWDNxLU8tYTVwS1JJbkoyYVRoZk4wdjltMWE2WWxfZkg1M2hGa1l4d1FwWDhMLTNMWXp6SmtsUGd3a3lMYXNJbzRyc1FPdTU3c0xRMTc0SkE1V0NIT2VTcXU5WVlqV05NVENyelRtclN6dk0?oc=5",
         "pub_date": "Sat, 05 Dec 2026 11:49:45 GMT"
+      },
+      {
+        "press": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSzRqVGltc1M1eThxdHZ4UnktMndqUllTekdsLXFfU3BxSkxVOTdMSG5DMTN5aVpkbHZQVDNCNHJqVXdYUXBuV3NxeFV3ellSVkhxZVhycDFReUZLLUhBNGxIdkV2cHhIRTY0eVpHeHc1QklQWW45bUxqd05VQm9WLTdyYkrSAZgBQVVfeXFMTXh5LWhrTS0yUlpzejZLeWtidGVoVHNCeGtQTXIxb2cxOTNBR254X2U1TUZCbmptLUxaenRKOFN0SHVXeTQzVlQ5cnFVYnFZZFpnTHoxbEFXNHlNSm03U2FyN3ByaTZhVHNTZmNDMkNhTnVTeVdTdktkdkxDbXFzWkUzMktydEhIRUNZNmFOYUFCbTZOdC1kVVQ?oc=5",
+        "pub_date": "Sat, 05 Dec 2026 02:42:00 GMT"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "id": "005930-기타-fbaa9e89-20261205",
     "first_seen": "2026-12-05",
     "last_updated": "2026-12-05",
@@ -18020,6 +18001,78 @@
     ],
     "source_count": 1,
     "id": "066970-기타-c4f4217f-20261205",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업 - 주간조선",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "주간조선",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX2pRa0tzSENoXzgyOEsxRXVNT0JpZ0JBUHlMLXFDLVFQZU9CV1dLUXF3dHB1aXZfdXNuU0QxTUppbXBhOTNpWThlRlhhQ1VEVEpSMlduNzVoUWNPSlk5eXZqREhBSFN4ZDU4?oc=5",
+        "pub_date": "Sat, 05 Dec 2026 13:38:11 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-e0db0417-20261205",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스, 美 60조 낸드 공장 철회 보도에 “투자 계획 확정한 적 없어” - 대한경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "대한경제",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hWkozX2JoZXpTX2JfVE1uZWhIRHdWZ3FVVXlSU0hQZXpJSGl2TXBycFA3RXJLdHl6VzJkUG5oWno5NjIwelhfV3J6Z21MaGxIVVRBbVA5aWxPV2JPei02WEpsS25uRldVTWlXQ0gyRDNiam8?oc=5",
+        "pub_date": "Sat, 05 Dec 2026 00:06:23 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-c17cd97b-20261205",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "효성중공업",
+    "stock_code": "298040",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "효성중공업이 독일 지멘스와 글로벌 전략적 파트너십 협약을 체결했다. (오른쪽부터) 우태희 효성중공업 대표이사, 김정관 산업통상부 장관, 스테판 루앙호프 독일 연방경제에너지부 정무차관, 정하중 한국지멘스 대표이사. 효성중공업 제공 - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi1g5BVV95cUxQQV9RZ2RqblJ6UEhoNmk5blhRS3hwd3N5NWtNNW9nZ3dFM2twN1NXdW5ORG5yVGlDNndZMWF4U1B2SFplLUFROUZfczk0U21WUDRGODF4ZWpTY2E3NUV6aEVWR3RvV193cjRwYjRDUF9wMERSeUlkaUx0LUYycHVYcGlHUnBKemtYZjQwSzdZZ1AzYk5XX0ZvVVZGYXhFRFN6LXFkekFlSFdBbUxrWFlVX21MeWNPeGtQemxHUjdndmVQdGR5Zy02dlRJakhLQTE3Qmwxb2QzZ09WN1VDZ1llTXNQWkFlLXAtYVlud3g5aFZaSjlnd2VvZ2dCTU5oWGV4aXR0Z0VPbV9mZ2hrNkF4blExelhMNEVVbDF5Z0RVVVk0Wk9uUEF5X29ScXBfSWtna2Zjd3hoRFRNbFR2dDFvUW10eEl5MlVINE5hNWZERC1zVVFZcmRoaEdZUTdCanB5TW5HU2hoczgyVlI1V0gxVXJmTUhJdVRfZV9MdnlpbkJ4UnpUVEhvZzhldDVFdW5DeU5VYlBOVUtEZEJNeUJYRHQ3akNuRGRUblhkTzVMbzNsRlUwMTBWVEhOWUU4OTZWajgtRjRUOTl2cmZ2YWN6UEt0bF82MktYOXBjN1JmdDFFYWtwOFNGNDB5QmFRMnlEVVFVclBaOGQxQlB6NmVSS1ZGRTZEQ3pUNG9EZkktbUJ4anFrT0N1eDZPLVFlckZlSHJ0NkpwXzJLcnhPdlNJNDBrRzE3SmJyRUJjYllsZkx5enFnWENQZHRZQ0t0bXQ2NTk1bWtJSDd1eTFNNXE1bnpBOWN0dS1pXzBSbVpoWkI4WVJvSDVRUDJFbE13MmhsNnNJcUlkZGNReU5QLUR6QWlLWjFZRTFPRFNHcGtRbHlWRVZGOFZmZlJ4MGVPd0Z3QXpsR2FCSmdkYkFuYTdYSDNWbmhZb2QwRlJmY0xpb2lyRW5ORlFwMFVKaVRPOC1CcTZFMGU4QmtVekRnNTZPdjJObEdKUnhkQlVhd0VhQTBwTVFHYnlBZnZxLTJxLWd4SVN5VUZNdVMza0J4Y1dWd1BSdWZqVW83RV9TTFp2RmhjYlBBX2Q5RXM1WEVMdWNSSTJyWEhsT0dLeW1keUZaWDdxTURSclJENFNUdG1uNkZPck9zRkpvRDlhWFl4ZENjV3BocWtaNF8xMVo5T0JWSGVISVp0b2I2N3Z6SmxqbDVBYXo4M01mVHc5ZGFGQlhlbjJYVVBRbTdMWV9oX2s4XzFBRUxMbjgtc2ZrMjktWTlvazQ5WWtDeWhRUnN0ZnhfWTMxNzNvV19NTThXVEM0Z1ZxaU5ueEkybTdYNFlYY3VITkRsN2I5aUtmUXZwUlBJY3hUY25Kb3RibVE3dHNoaW9vRmFjTHI2bVBrRkpWSzdaaFhQak1rd21Ca1JWT2JrbzEtYTNzUjMzWGFqNVVRcVQzVlBVTGZpZXU2b185al9CaW9GVGFKR2dReG43T1N4X1RGYURrTHNvcjc0U2ZWUzVMbU1vdEtHQ1paZm1SRk1UaGEzZkoyYU5zbXN0OEdXdkdQTFRXdGNQQ2NVM18xXzVIM0ExUkdkbVVEMkgwTGFWSFJSSVFaVElTX05wa1pfaWpGd190QTlsYUVQTGk1VFZpbTYtNHVjSGozM0RHNUs5Nnp0V0lXRE1GVThVUlh5TWRZTEp3Z2stU3NXRjlWS1lvVndCSTl1RGtSZ0dDYjh5dDRKalpsR2pka1ducF9VMkVKdHlPWXBOMTF2Q2F5RlZ5aWR3MEo0d2JqWWRGQ0pvQXRSRWZnVFlCX2RYaE9uTGg5Z0o5Q3QyX2hQQ3NyWDhlaXZFdVJvZzN1V2J0QjQ3TG1xMmZRYzdNcEMzcENLM04wV3BLQ1p6NXotWjlEb2N2VGFnRDRQTEYtRXQxMllTOHQ3S01ka3FEcm16VTRoU1pSWTh6a0p2dllqbVNxLVJHVkxZSkV1TWZyc3RLalVSalpzbzFYRXNCYVZ6YXItdldYY2doZHlsMEE5RkNjVzltNHoyMGdBQlRzUEIzaDE2T2hSU3dSZEt6UjE1eXdvQlJZZHk3SWtqNkRreHdUZVpJRWJRdkVpdHUxY3FYdzFzdnVnVWJ1UGdaWmVOQzV2ektraVBjaU9ocFVXRXg1TWRsTlRhaU9kX3d2UDQ5VmJJdnVDZjVYTUFMOVJadERKMnQ0Rk9SaUJlNjZPVzZKS196dHlKOUdmdE1iLTdRbVN0ZVZEMmtaNG12bHVBUU0wSGY2SVBIMkpCWldBM3IzenAwZmFIOWM2anlzNGxXNEEzM2FiandUX2pLeDFJNEpsQm1GQU9fTzljLVJwRE1iejdfZ3h4SXpuTHNZMm0tS3BJWnJjWFkyd2pmeDJaSUdrVFRlLV9Ed0Vrdnk0ZUZOR2o1YVF2Q2FDRkJ3ZU5MbVVkSE1rSE1aVzhjaXpuU0EtclVmNXNBT1IzMlZicFF4R0JqcDlvemtiRUFHZGJMRXRMV3Q2cFE?oc=5",
+        "pub_date": "Sat, 05 Dec 2026 18:05:27 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "298040-기타-390c44c1-20261205",
     "first_seen": "2026-12-05",
     "last_updated": "2026-12-05",
     "status": "일반",
