@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가...",
-      "office": "전자신문",
-      "date": "20261205",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493584"
+      "title": "\"삼성전자 주가, 단기 반등 후 내년 봄 다시 하락할 수도\"…김영익 교...",
+      "office": "뉴시스",
+      "date": "20261206",
+      "url": "https://n.news.naver.com/mnews/article/003/0014365569"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -1467,10 +1467,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=182360",
     "news": {
-      "title": "한한령 풀리면 K엔터가 직접 수혜 볼까…\"中 한류 팬 1억 명, 세계 1위...",
-      "office": "파이낸셜뉴스",
-      "date": "20261120",
-      "url": "https://n.news.naver.com/mnews/article/014/0005607417"
+      "title": "'920억 빌딩' 비·김태희, 왜 4년짜리 전셋집 택했나",
+      "office": "뉴시스",
+      "date": "20261206",
+      "url": "https://n.news.naver.com/mnews/article/003/0014365547"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/182360/news"
   },
@@ -1747,10 +1747,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=166090",
     "news": {
-      "title": "유안타증권 \"하나머티리얼즈, 내년 최대 실적 전망…목표가↑\"",
-      "office": "연합뉴스",
-      "date": "20261022",
-      "url": "https://n.news.naver.com/mnews/article/001/0016392890"
+      "title": "디와이피엔에프-하나머티리얼즈, 실리콘 음극재 양산공장 EPC 계약 체...",
+      "office": "동아일보",
+      "date": "20261027",
+      "url": "https://n.news.naver.com/mnews/article/020/0003757916"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/166090/news"
   },
@@ -2083,10 +2083,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=035900",
     "news": {
-      "title": "아이돌에 꽂힌 줄 알았는데…K팝에 빠졌던 고수들 눈 돌린 곳 [배성수...",
-      "office": "한국경제",
-      "date": "20261205",
-      "url": "https://n.news.naver.com/mnews/article/015/0005362266"
+      "title": "'920억 빌딩' 비·김태희, 왜 4년짜리 전셋집 택했나",
+      "office": "뉴시스",
+      "date": "20261206",
+      "url": "https://n.news.naver.com/mnews/article/003/0014365547"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/035900/news"
   },
