@@ -2995,30 +2995,6 @@
     "stale": false
   },
   {
-    "company": "피에스케이",
-    "stock_code": "319660",
-    "sector": "AI 반도체",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "미래에셋증권 초고수, 피에스케이홀딩스 순매수 확대 - Traders Union",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNazVfdUNjQzQtSjNVM2xWa0lXczhzeGNIdmhNVW9ESlNaOEQ0RWVHdnpaaE96M2M3UldmNjhlQXRuZHFsb1g4LXMwcGRqSWR6Y3pZd2NQZ0lFN3dMRzc4akcydFU4SlZBTHBXZzBaQmJLU044dmhwNnJvSHJmRWVjT2gzclVvQURmRHhMRg?oc=5",
-        "pub_date": "Thu, 26 Nov 2026 03:09:26 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "319660-기타-3de6540a-20261126",
-    "first_seen": "2026-11-26",
-    "last_updated": "2026-11-28",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "펩트론",
     "stock_code": "087010",
     "sector": "바이오",
@@ -14090,9 +14066,14 @@
         "press": "BBS 불교방송",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vcS0zQnluZThlQ3FmdVdhdlAyNk9kM3pBZlZDOHVSNFljX3gzYnFPR21xRE9DUklveEM4RUZnX3JWWHRaaENPd2I1S1dIQlpqNmpvQnFjZlp6TXFPRXVCeGJ5QzN5cmZudmxV?oc=5",
         "pub_date": "Sat, 05 Dec 2026 02:19:43 GMT"
+      },
+      {
+        "press": "서울경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVYWRHOXl4OWZmSkhRVEdzM21wYm9LOXpsYzN4UlBMaWduZ2IzRVlQUnZxRFF3SjdZWHJUQWVidWxubDVPOUJYem9OMkpOMDhXaXZQdGQ0ZzNHY1FuWG92YnRUQ1M?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 14:54:30 GMT"
       }
     ],
-    "source_count": 13,
+    "source_count": 14,
     "id": "000720-기타-467e3411-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-06",
@@ -15124,7 +15105,7 @@
     "sector": "피지컬 AI·로봇",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "현대무벡스, 글로벌 시장 확대 가속 - 한국해운신문",
     "source_type": "news",
@@ -15133,12 +15114,17 @@
         "press": "한국해운신문",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qeGowWDdDcE9vcWdoUERNdjNLbTBnNDBnc1NFRF9NdW9KMVJHcWlWVXdJeTRNTGI5RGxvV1Myd0tGLXlIOUVjVlZlVWxuekl3RGc5WEYtVEFhSldfcURscC13Wmw0T1BRY1ZhUUxyM2JXblk?oc=5",
         "pub_date": "Fri, 04 Dec 2026 06:51:31 GMT"
+      },
+      {
+        "press": "뉴뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UV0lISk9DZldzaGVSUXhudzQ2Y3hXQzktNzRRbXRSSTRsQklIck1CenNLa1ZsUWZlWGYyeWw3bVdMVmZNTDkwYTE1Z3lnYzRvdWtuWW50Y19vSkFPdEUxMTBKTFY2Zw?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 15:43:33 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "319400-기타-2494273f-20261204",
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
     "status": "일반",
     "stale": false
   },
@@ -15350,9 +15336,14 @@
         "press": "증권플러스",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kT1RNTmFBQkQzMEFFVFR2c2F2aTdnYjNwSnJJUmJVelcxZ3c0by1CTWIwZExURUxqQlkwSDlLczN0U1pPaXYtMGxZR2x3cVNHMU42M3dRNA?oc=5",
         "pub_date": "Sat, 05 Dec 2026 11:58:00 GMT"
+      },
+      {
+        "press": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TeFlMSDZoendFSEF4ZEVvc1ZjZ0I5S3JocnpJbzNSNzhaNU82R3dvdWpPdEdwbWVpTFNKcHRQUDFfOWlaTVduZjA5cEZRbUwwZHpWWHBR?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 08:02:31 GMT"
       }
     ],
-    "source_count": 5,
+    "source_count": 6,
     "id": "192820-기타-e896737b-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-06",
@@ -15493,9 +15484,14 @@
         "press": "시사주간",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwVXFUZnFZMjBMYU1KYUNBMDE1RllqZGx5Z1VEUkpKSkc1ekJueXhSejVKNUVnSXJGdnE5eWdtd2FQVVlXcUV4bmVONEZKNGlIbG1zYm1yU1owUHJ4dGpoWWZoNkRqZw?oc=5",
         "pub_date": "Sun, 06 Dec 2026 01:30:00 GMT"
+      },
+      {
+        "press": "시사주간",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vMmhPTW9BdmlydUlEVHZJeU9IZFd4NGFWeFNlYUpWQ3JUOUkydUxsSy05Q3FobEFOVXlsTTV6SnAycXh1czR5WE5MclNrbkszMnNiTEpMWVI0LWhLZDg1VlFYT3Q1bVk?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 01:30:00 GMT"
       }
     ],
-    "source_count": 20,
+    "source_count": 21,
     "id": "000660-기타-113fdbe3-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-06",
@@ -16992,6 +16988,198 @@
     ],
     "source_count": 1,
     "id": "178320-기타-52a1af5c-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LS일렉트릭, 콜옵션 행사로 LS파워솔루션 지분 확대 - 비건뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "비건뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hUGRlSjZBakFmbUVXN0hUTW5zZlBXRHlicEFSbU1ZeXJCN054V3dnQXV6ZjFaeWJUaWd4UjlXMG81WERzNDNDRmJ6VVFnTUhkUHdESnpPZ2FIb2ZuOXNENnBxUi00dw?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 12:51:37 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006260-기타-2f43c353-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "두산에너빌리티",
+    "stock_code": "034020",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "한미 원전 협력 확대 조짐 미국에 총 8기의 대형 원전 단계적 건설…두산에너빌리티·한전기술·우리기술·한전KPS 시선 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TcnFwS1ZoYV9saHFJS2lxWnViUlpvSmtVS3RlX3FMMFZqa1Z1VFRnSlFXbU1xWURhNllzd255UjJvczhfVjBlT09rUHItdy00OVJkS0Z5TzVRV1pLZUMzV0hOOA?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 10:54:01 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "034020-기타-b8d7df34-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한전기술",
+    "stock_code": "052690",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "한미 원전 협력 확대 조짐 미국에 총 8기의 대형 원전 단계적 건설…두산에너빌리티·한전기술·우리기술·한전KPS 시선 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TcnFwS1ZoYV9saHFJS2lxWnViUlpvSmtVS3RlX3FMMFZqa1Z1VFRnSlFXbU1xWURhNllzd255UjJvczhfVjBlT09rUHItdy00OVJkS0Z5TzVRV1pLZUMzV0hOOA?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 10:54:01 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "052690-기타-b8d7df34-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한전KPS",
+    "stock_code": "051600",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "한미 원전 협력 확대 조짐 미국에 총 8기의 대형 원전 단계적 건설…두산에너빌리티·한전기술·우리기술·한전KPS 시선 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TcnFwS1ZoYV9saHFJS2lxWnViUlpvSmtVS3RlX3FMMFZqa1Z1VFRnSlFXbU1xWURhNllzd255UjJvczhfVjBlT09rUHItdy00OVJkS0Z5TzVRV1pLZUMzV0hOOA?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 10:54:01 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "051600-기타-b8d7df34-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한국콜마",
+    "stock_code": "161890",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "키움證 \"한국콜마, 3분기 해외 부진 - 이투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "이투데이",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZTdOVEwtRG1aRHAwUUxJcHFrRXZEYVh0Q1l4Z2QxTDdNbk90SDFTekZMWmFSdkkyUzR5NTU1SFBjMWtOMGtzN2N6dm90SERfNktNdklzVEd6WHdOWG56elpwQkdiT0hE?oc=5",
+        "pub_date": "Sat, 05 Dec 2026 14:10:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "161890-기타-97879123-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "코스맥스",
+    "stock_code": "192820",
+    "sector": "화장품·엔터",
+    "category": "증설",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "코스맥스, 내년 글로벌 캐파 40억 개 확대 - 어패럴뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "어패럴뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDNnVWdnM4ejJUXzU5RGVnYi15cE1WN085RC1wamhpSmJFTHRRTEp2OFdoNWVVNmY1NmJVb1ljal9YSTNpT1loUzlFbHdJU0Ftd1hnZ05aZkNLNFo2TGhKTDNkSGM0cEl4cDh3eE1rMzViR1hFbXc?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 15:09:07 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "192820-증설-daeca36e-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "하이브",
+    "stock_code": "352820",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "르세라핌 김가람, 하이브 전속 계약 해지 \"앓던 이 뺐다…\" - JTBC",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "JTBC",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YYmdBeEdaRDU1bFZ6cElSd0ZobDNoX3E0b3I2SXR5el84ajdtSnZoa3lWTmw0VkRNV245dGx2c2NqekJMTmtzRW5fQXl2Uk5nSzVQVg?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 02:41:35 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "352820-기타-b9c1f9a6-20261206",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에스엠",
+    "stock_code": "041510",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[종목 브리핑] 신진에스엠 최대주주 측 보유주식 3만9644주 증가 - 비건뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "비건뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ob0M1VHBiamt6UGZkUEtwWnZwcE15dkc4NFNBdF8weDFIYlBRUTYwSWU1V1RtT3FiY0h6S0dRSGc5bFl5Q0JxMjRCYlItR2t4ekJyQUtSekpheTUyZFVZRVA5ZXNZdw?oc=5",
+        "pub_date": "Sun, 06 Dec 2026 17:19:34 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "041510-기타-529e17a1-20261206",
     "first_seen": "2026-12-06",
     "last_updated": "2026-12-06",
     "status": "일반",
