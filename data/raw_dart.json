@@ -6,6 +6,19 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "최대주주등소유주식변동신고서              ",
+    "rcept_no": "20261209800598",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "타법인주식및출자증권취득결정              ",
     "rcept_no": "20261209800008",
     "rcept_dt": "20261209",
@@ -84,10 +97,49 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261209000475",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
+    "is_correction": true
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261209000448",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448",
+    "is_correction": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
     "rcept_no": "20261208800566",
     "rcept_dt": "20261208",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
+    "is_correction": false
+  },
+  {
+    "company": "주성엔지니어링",
+    "stock_code": "036930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261209900708",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900708",
     "is_correction": false
   },
   {
@@ -153,6 +205,19 @@
     "rcept_no": "20261207000257",
     "rcept_dt": "20261207",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000257",
+    "is_correction": false
+  },
+  {
+    "company": "에이디테크놀로지",
+    "stock_code": "200710",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261209900546",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900546",
     "is_correction": false
   },
   {
@@ -260,6 +325,19 @@
     "is_correction": false
   },
   {
+    "company": "두산로보틱스",
+    "stock_code": "454910",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "[기재정정]특수관계인과의내부거래",
+    "rcept_no": "20261209000479",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000479",
+    "is_correction": true
+  },
+  {
     "company": "하이젠알앤엠",
     "stock_code": "160190",
     "sector": "피지컬 AI·로봇",
@@ -283,6 +361,19 @@
     "rcept_no": "20261209900135",
     "rcept_dt": "20261209",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900135",
+    "is_correction": false
+  },
+  {
+    "company": "에스오에스랩",
+    "stock_code": "464080",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(약식)",
+    "rcept_no": "20261209000522",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000522",
     "is_correction": false
   },
   {
@@ -429,6 +520,19 @@
     "is_correction": true
   },
   {
+    "company": "한화에어로스페이스",
+    "stock_code": "012450",
+    "sector": "우주항공",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "풍문또는보도에대한해명(미확정)              ",
+    "rcept_no": "20261209800548",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800548",
+    "is_correction": false
+  },
+  {
     "company": "LIG넥스원",
     "stock_code": "079550",
     "sector": "우주항공",
@@ -504,6 +608,19 @@
     "rcept_no": "20261209900325",
     "rcept_dt": "20261209",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900325",
+    "is_correction": false
+  },
+  {
+    "company": "AP위성",
+    "stock_code": "211270",
+    "sector": "우주항공",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261209900630",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900630",
     "is_correction": false
   },
   {
@@ -721,6 +838,32 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "주요사항보고서(회생절차개시신청)",
+    "rcept_no": "20261209000483",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000483",
+    "is_correction": false
+  },
+  {
+    "company": "엔켐",
+    "stock_code": "348370",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주권매매거래정지              (회생절차개시신청)",
+    "rcept_no": "20261209900703",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900703",
+    "is_correction": false
+  },
+  {
+    "company": "엔켐",
+    "stock_code": "348370",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "[기재정정]주요사항보고서(타법인주식및출자증권양도결정)",
     "rcept_no": "20261207000320",
     "rcept_dt": "20261207",
@@ -752,6 +895,19 @@
     "rcept_dt": "20261207",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900645",
     "is_correction": true
+  },
+  {
+    "company": "더블유씨피",
+    "stock_code": "393890",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261209000514",
+    "rcept_dt": "20261209",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000514",
+    "is_correction": false
   },
   {
     "company": "더블유씨피",
