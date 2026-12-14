@@ -104,6 +104,19 @@
     "is_correction": false
   },
   {
+    "company": "지엔씨에너지",
+    "stock_code": "119850",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261214901091",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901091",
+    "is_correction": false
+  },
+  {
     "company": "한중엔시에스",
     "stock_code": "107640",
     "sector": "전기·전력",
@@ -167,6 +180,19 @@
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800624",
     "is_correction": false
+  },
+  {
+    "company": "한전산업",
+    "stock_code": "130660",
+    "sector": "원전·SMR",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+    "rcept_no": "20261214801066",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214801066",
+    "is_correction": true
   },
   {
     "company": "한전산업",
@@ -299,6 +325,19 @@
     "is_correction": false
   },
   {
+    "company": "큐로셀",
+    "stock_code": "372320",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261214900932",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900932",
+    "is_correction": false
+  },
+  {
     "company": "엘앤에프",
     "stock_code": "066970",
     "sector": "이차전지·ESS",
@@ -409,6 +448,19 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261214000421",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000421",
+    "is_correction": false
+  },
+  {
+    "company": "성호전자",
+    "stock_code": "043260",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "주주명부폐쇄기간또는기준일설정              ",
     "rcept_no": "20261214900424",
     "rcept_dt": "20261214",
@@ -440,6 +492,19 @@
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900934",
     "is_correction": true
+  },
+  {
+    "company": "이수스페셜티케미컬",
+    "stock_code": "457190",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "최대주주등소유주식변동신고서              ",
+    "rcept_no": "20261214801103",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214801103",
+    "is_correction": false
   },
   {
     "company": "솔트룩스",
