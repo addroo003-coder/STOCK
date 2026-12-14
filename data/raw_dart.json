@@ -13,6 +13,58 @@
     "is_correction": false
   },
   {
+    "company": "유진테크",
+    "stock_code": "084370",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261214000339",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000339",
+    "is_correction": false
+  },
+  {
+    "company": "하나마이크론",
+    "stock_code": "067310",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261214900773",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900773",
+    "is_correction": false
+  },
+  {
+    "company": "하나마이크론",
+    "stock_code": "067310",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261214900688",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900688",
+    "is_correction": false
+  },
+  {
+    "company": "가온칩스",
+    "stock_code": "399720",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261214000331",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000331",
+    "is_correction": false
+  },
+  {
     "company": "제주반도체",
     "stock_code": "080220",
     "sector": "AI 반도체",
@@ -62,6 +114,19 @@
     "rcept_no": "20261214900321",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900321",
+    "is_correction": false
+  },
+  {
+    "company": "고영",
+    "stock_code": "098460",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261214900784",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900784",
     "is_correction": false
   },
   {
@@ -130,6 +195,19 @@
     "is_correction": false
   },
   {
+    "company": "한국항공우주",
+    "stock_code": "047810",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261214800841",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800841",
+    "is_correction": true
+  },
+  {
     "company": "LIG넥스원",
     "stock_code": "079550",
     "sector": "우주항공&통신장비",
@@ -140,6 +218,19 @@
     "rcept_no": "20261214800065",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800065",
+    "is_correction": false
+  },
+  {
+    "company": "이노스페이스",
+    "stock_code": "462350",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261214900866",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900866",
     "is_correction": false
   },
   {
@@ -180,6 +271,19 @@
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900578",
     "is_correction": true
+  },
+  {
+    "company": "HK이노엔",
+    "stock_code": "195940",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261214000349",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000349",
+    "is_correction": false
   },
   {
     "company": "엘앤에프",

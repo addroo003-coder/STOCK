@@ -361,14 +361,19 @@
         "press": "DART",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800180",
         "pub_date": "20261123"
+      },
+      {
+        "press": "DART",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800841",
+        "pub_date": "20261214"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "is_correction": true,
     "rcept_no": "20260831800858",
     "id": "047810-수주-4552-20260831",
     "first_seen": "2026-08-31",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-14",
     "status": "정정됨",
     "stale": false
   },
@@ -3686,7 +3691,7 @@
     "source_count": 4,
     "id": "319400-기타-2494273f-20261204",
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "status": "일반",
     "stale": false
   },
@@ -17785,7 +17790,7 @@
     "sector": "바이오",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "셀트리온, 충남 예산 공장 투자 규모 5000억원으로 확대…부지 계약 체결 - 충청뉴스",
     "source_type": "news",
@@ -17794,9 +17799,14 @@
         "press": "충청뉴스",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JU2R4TjVmdThPbEEyZVBBOUdVdHBMWHRydGt5ODdtSVA3MmxRd1E3clFOc29PNFN1eXJMTW9CZU4tOFo1dlc1WDlmb2Vkc3k5Z28tN1VtQ0c5YTItcWtLcW1pT3MwTGR3VDdMNw?oc=5",
         "pub_date": "Mon, 14 Dec 2026 06:53:45 GMT"
+      },
+      {
+        "press": "에너지경제신문",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01TnZvQUxSTElXZ2J2TnV4c1J5Y2hKTWlGNml4OEYyNjZwWkg5VVdlTHlzM2h2LTYzc2YyMEpiZUlxRkVpb0xESDk1LUI2R3oyUENTQnRBbkZPbjk4Y1hPT0J0WQ?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:59:47 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "068270-기타-b9f2cf68-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
@@ -17977,9 +17987,29 @@
         "press": "약업신문",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTnltX2l6clRpaDBteUx3bHZXRFB2a1c1WUc5TDZXSzhyU1ZsSUNKZlhJb2Z3UkVmX0tiMXJlS1R4R0U1ZUl4WThTeVg1WF80WUxXLVVFSXlnMjgtU05uMmRITFQ4QmdIZ3ZsVWMyUDJLR2JPOEphX2FKYmQzN0o4MG9STVppZjhfQUg4VTRZUkJaSGhIN3A2SEFMQ01SVGNZbFR6Z1dDN2U4Umk4Y2s2eVdqUV82d3RDRHlXSVJpSldUVVNOQk1CSXp0aWRXeG8wYk5Icy15bEpEYUNScmJFaFFCdkY?oc=5",
         "pub_date": "Sat, 12 Dec 2026 18:31:57 GMT"
+      },
+      {
+        "press": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Z05NSjRJLWtnSVVqckxWUnpnLUQyUHhYVVl0aG9PVzJfQVJUNy12UEVQMW0yX3JSTl9PeW5vNEtrQVpSUzMwTFEwOTJDUVdHNmx1WG04czl2LW_SAWBBVV95cUxQQVVhSzR6a1dudVpQR0F2VWZocFZqTTJkY3FDOGtLMWZ0OGo4U0M1ZzBGckUtSUIzQTdSUXg4ZmdoWlJoMHBzZU9YbVVBRkJDX2o4TjVpT0JvbU9qY21iR3U?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:54:52 GMT"
+      },
+      {
+        "press": "이투데이",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10dHpKNFVxNlVjV1UwRXhfeTR1QUJMX2pQYVdHMEFmUFJNeHUybE1yTm9UQ0QyS3dscEtVVEg5UGZINDE3MnNUMDBheUJMeDJTVl8zdA?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:53:00 GMT"
+      },
+      {
+        "press": "한스경제",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZGdOQ2xUek92Uy1NQWhtYUdydmRKUlY5ZG5KTWNzUFNIS253UmVyT1Y1a29BWjNpUGc2a3VScmQxNDJLRHBMZDRBTzBhQmtUUHVxcWVJTWlfN3B1R3RLSzhlbktCUnhpTk1fWdIBb0FVX3lxTFBxUXRrREFJdTBpV2FNTm80TDVBQjZHU1c2OTJfd0FfaGQtTVRyazhrR0pIUHVKRDVRdExOQ2FrdjFVQ00tZ2JEOHFuaGZHMHZOdzFGZndDc3RHLU9CVW1pbWFXTkkxVzhick9vMWlCYw?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:39:07 GMT"
+      },
+      {
+        "press": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xZWxmSEhvMnpCM0Fnb0tSOTRRY3g3X1JkQlgzeF9vZFdXQ3FYTFlkc0syVUZJRkpLRlNNdVJMT1hXVVA0Si1sOGVPdw?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:08:53 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 6,
     "id": "226950-바이오-ed5ae755-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
@@ -18403,9 +18433,19 @@
         "press": "굿모닝경제",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aRjNDTXRzYnN4SThERkZGYmtqajdRUHpEZzF5QUtMS2pkTUdZb2JNU2c4TkR3bHVzYWN6c3hPTDBHcTRtZzdueHpSNXVvUjJxTUxWd0l5cS03dlFQTmxpU0liWnkzWDJ2cjRoeg?oc=5",
         "pub_date": "Mon, 14 Dec 2026 01:22:54 GMT"
+      },
+      {
+        "press": "동아일보",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sd053SXhGRkNEcTN2eVh4bUZHcUlHMG91cmRZM213cy1nYlRGSlVXV250c0ZUYW1DOGZtZ1FvRXRCdUZNU3d1R1NQQnljZDdkOUExYThnRnVoTjRXODd6QzRpczZDeXd3bHdBbHM5ZEk1UFpBVnfSAWZBVV95cUxOSHB5R05nTzhFWXp6blpfN0NPclZmYmpBcEFLSUNya3FPTG11b3JjRFpiUTRPc3N6M19KdGVxSnU1b19oeHhnRUV3MTVPMGZjYnFtU1lpVFFEWGlzV25Uai1OeWNQcXc?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:45:00 GMT"
+      },
+      {
+        "press": "데이터뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrbmEySEU0b1dkNGx6MU9OZkVrTl82dmVMYzVYSnNiVjVPQ2pBUFpHLVBJdklrZ09zSW5UNGlFQXNKd3JocmE4VndjV2lWdEUzdkwzdFFaWmVVSV93aWhF?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 00:53:37 GMT"
       }
     ],
-    "source_count": 13,
+    "source_count": 15,
     "id": "096770-기타-ecd1a5fe-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
@@ -18676,6 +18716,227 @@
     ],
     "source_count": 1,
     "id": "053800-기타-3cb7e337-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[ETF 특징주] SK하이닉스 홍콩 ETF 폭등 후 폭락, AI 광기의 경고 - 뉴스핌",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9neWNsbktZaEtqQzJheTJnalhhZ3lkUEFQbVdkbW40S2JFVklfUVA1SGVMRjFFTnZMOEFMVzBwamVaVGY1MUpuOWhxaXhtZUZvM3lPVXhLTUxUUEVH?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:07:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-a9bc2b30-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유진테크",
+    "stock_code": "084370",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "유진테크 정인용 이사, 보유주식 2,000주 장내매도… 1,557주로 감소 - 파이낸스투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "파이낸스투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOGNEOGloUDl5UlBXdGUxNFp6LWtiUUlOYWhxUVBqT1VMUklUb21qRkVDYmRubEdYZFA0QTRWY0FHS2w0WWF4WTBTVXVRN2F0T0VrTXNKQTRKSzYtMDZtcUNwQmxrVWh0UnI1VQ?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:26:40 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "084370-기타-73443a49-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "이수페타시스",
+    "stock_code": "007660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "이수페타시스 | AI 가속기용 다중적층 기판 확대, 2027년 생산능력이 성장의 관건 - 네이버 프리미엄콘텐츠",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONURWRGpYN3BlbHpROTk5Z2VsS21FdkVUSGV2aUg5em9tWUpnZ2VjOV9KVndjNmVjVkVqcXpvSDlnLVFMTUdRTFprYktoVzhrRGh3VGlCb2VodldXZUM2TWkwc1VKOXJnQ2paeDF6TkdoaHdSeWJCdTBlbEpucmxjRURlVW9fVlZp?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:20:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "007660-기타-4f0eb95e-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "셀트리온의 허쥬마SC, 유럽의약품청 CHMP로부터 제형 추가 승인 권고 의견 획득 - 기호일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xNl9Belk5OW80b3VjZ25KRjU1azZVb3pHb3FWTU1fcVptSk9Zb01xbmQ0QWh5aGR0NDNNdGRSYkk5Uzh3bnFNYkplS2hsUVk0Q0tGcmFIY0R6SlM3Z2xGcGNTZU4wVThPWFFhUnFvUQ?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:50:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-09e41002-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "셀트리온 유방암 치료제 ‘허쥬마’ 피하주사 제형, 유럽서 승인 권고 - 인더스트리뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "인더스트리뉴스",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ONDBERUdRRDRGMGxrM3ZBejRlSnI1V0lXbzJ2RHhEbDhkcmhTVTNZUGhyeldGZGJ3V2daVXo4NFJoTEJJVm1BSVlVNko5UU1wWlVsZmRGZXFQaDFpM1BibV9iLW1OeGdQcjJSX0ZSVG0tQQ?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 05:25:04 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-5fb93dc1-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "셀트리온 충남공장 신설 투자 확대 - 금강일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "금강일보",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RNmRCZmxqU3Y1TzJ3TktXdjM3SWRLV1ZFV2Y1ZkhzSkZ1ZzcwNU1DSzM1RnVpNU1oNUVoaXYwdkYwVDZpbmUtVUhZU243cEdHTmtDWFFpcmVIbkEtcU4xZVdSTUNJQXZQUGc?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:14:37 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-715cd59a-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에이비엘바이오",
+    "stock_code": "298380",
+    "sector": "바이오",
+    "category": "바이오",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "에이비엘바이오, 유방암 신약 병용 임상서 환자 8명 중 7명 종양 감소 - Chosunbiz",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeElCV0lpS1BJNGNjMGYyYm1FcjFHYzdteWJtaXBCRG5QOHFiSWpVX2ZiM2hKSTV2R1FWQVRJLUk1WjlDek4wSUs5elV6RnM4c242ZlNGSWItSTNmZC1yeGx0YVZDdlM4LWg1ZFBGc2tOXzJ4Y1BuNnBpam8xanM5LVZOVmp3Qm_SAZsBQVVfeXFMTjNBTFgxeTlHVWZVRzZZeENsQWhJUEFpMHkzVmpXMVRDdWJ3OUlqRzRnd1FiY0FXSmpSbEtRd0V5VHRrQ0s4Q3FYVlhQRnkwSVQ0MDlIVUxHSlpZTVBSeXY1Ylo3cjRYZEJFRGNaZU51RlFxTDItTXpLY2pBeWIwVjAtS2xMYWl5aUJKTld2VXlkWVdaMmdsb3pmOGc?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 00:57:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "298380-바이오-f166c22d-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "올릭스",
+    "stock_code": "226950",
+    "sector": "바이오",
+    "category": "정책",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "올릭스, 'OLX301A' 뉴질랜드 임상 2a상 윤리·규제 승인 획득 - 머니투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GR1c5NGc1aE01ZjBDNGxkY2gyMUdYd2lMOFBsMVFVd1lsWks1YnhVdGFLamdyVUstSTMyUXNIZFVVTmplOFl0WUU5emlmbUpXNmFrUmppMGJERVdGbXB3a0tuRXBabW1GMVHSAW9BVV95cUxQaFZFRy10Z3Z4Y00zZWw4UVhkdUZNbnk0WlhmWTNxdzdfM3ktaHVQN0pURjJXLUVYRlR5LVc1Mzc4Vk5CZTk2WC1jaEtKcHEwcWlSZ2dXYzExNnpESGpraTVBTnpxbjVaVWNtQVg0Rjg?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:09:07 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "226950-정책-37e82f63-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "휴젤",
+    "stock_code": "145020",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "휴젤, ‘코리아더마’서 글로벌 의료진 협력 확대 - 뉴스투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스투데이",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SjhpbmRvc2dkOVdfaXNwcWJZZ3E0eHBxMWpyV2tUS2U5X2hMcjFlTW5rYk1TX0VsMkxKX0M5NDZKZVdHTGJZbXZfX1FTYlJKM01XSzRLSS1tcWVWU3c?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:33:00 GMT"
+      },
+      {
+        "press": "알파경제",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oRlVuLXd6OEhNek5EdlRLbFN0UFlnM3ZiMFVDVGdfNEFBWDdfRU5zdnNiSzMtU1VycVhmX1lMc21sc3FJS1Z5UU5KT1pBR3NGTWZTRWwwYU1zSkJ0aVZ3Y0stQWdPV2JHM2tDT2F3?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 01:59:10 GMT"
+      }
+    ],
+    "source_count": 2,
+    "id": "145020-기타-44a7e6fc-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
     "status": "일반",
