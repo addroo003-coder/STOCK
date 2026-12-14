@@ -755,7 +755,7 @@
       "name": "한화에어로스페이스",
       "stock_code": "012450",
       "corp_code": "00126566",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "체계종합·항공기",
       "aliases": [
         "한화에어로스페이스"
@@ -765,7 +765,7 @@
       "name": "한국항공우주",
       "stock_code": "047810",
       "corp_code": "00309503",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "체계종합·항공기",
       "aliases": [
         "한국항공우주"
@@ -775,7 +775,7 @@
       "name": "LIG넥스원",
       "stock_code": "079550",
       "corp_code": "00503668",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "체계종합·항공기",
       "aliases": [
         "LIG넥스원"
@@ -785,7 +785,7 @@
       "name": "쎄트렉아이",
       "stock_code": "099320",
       "corp_code": "00449254",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "체계종합·항공기",
       "aliases": [
         "쎄트렉아이"
@@ -795,7 +795,7 @@
       "name": "이노스페이스",
       "stock_code": "462350",
       "corp_code": "01700587",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "발사체·추진",
       "aliases": [
         "이노스페이스"
@@ -805,7 +805,7 @@
       "name": "켄코아에어로스페이스",
       "stock_code": "274090",
       "corp_code": "01158553",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "발사체·추진",
       "aliases": [
         "켄코아에어로스페이스"
@@ -815,7 +815,7 @@
       "name": "AP위성",
       "stock_code": "211270",
       "corp_code": "00874803",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "위성·통신·지상국",
       "aliases": [
         "AP위성"
@@ -825,7 +825,7 @@
       "name": "인텔리안테크",
       "stock_code": "189300",
       "corp_code": "00664181",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "위성·통신·지상국",
       "aliases": [
         "인텔리안테크"
@@ -835,7 +835,7 @@
       "name": "제노코",
       "stock_code": "361390",
       "corp_code": "01014718",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "위성·통신·지상국",
       "aliases": [
         "제노코"
@@ -845,7 +845,7 @@
       "name": "컨텍",
       "stock_code": "451760",
       "corp_code": "01685251",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "위성·통신·지상국",
       "aliases": [
         "컨텍"
@@ -855,7 +855,7 @@
       "name": "하이즈항공",
       "stock_code": "221840",
       "corp_code": "00688358",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "항공 부품·MRO",
       "aliases": [
         "하이즈항공"
@@ -865,7 +865,7 @@
       "name": "아스트",
       "stock_code": "067390",
       "corp_code": "00409681",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "항공 부품·MRO",
       "aliases": [
         "아스트"
@@ -875,7 +875,7 @@
       "name": "휴니드",
       "stock_code": "005870",
       "corp_code": "00111421",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "항공 부품·MRO",
       "aliases": [
         "휴니드"
@@ -885,7 +885,7 @@
       "name": "퍼스텍",
       "stock_code": "010820",
       "corp_code": "00148522",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "항공 부품·MRO",
       "aliases": [
         "퍼스텍"
@@ -1650,7 +1650,7 @@
       "name": "스피어",
       "stock_code": "347700",
       "corp_code": "01336762",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "특수합금·소재",
       "aliases": [
         "스피어"
@@ -1660,11 +1660,131 @@
       "name": "에이치브이엠",
       "stock_code": "295310",
       "corp_code": "01011368",
-      "sector": "우주항공",
+      "sector": "우주항공&통신장비",
       "sub_industry": "특수합금·소재",
       "aliases": [
         "에이치브이엠",
         "HVM"
+      ]
+    },
+    {
+      "name": "이수스페셜티케미컬",
+      "stock_code": "457190",
+      "corp_code": "",
+      "sector": "이차전지·ESS",
+      "sub_industry": "전고체",
+      "aliases": [
+        "이수스페셜티케미컬"
+      ]
+    },
+    {
+      "name": "와이씨",
+      "stock_code": "232140",
+      "corp_code": "",
+      "sector": "AI 반도체",
+      "sub_industry": "후공정·검사",
+      "aliases": [
+        "와이씨"
+      ]
+    },
+    {
+      "name": "케이엠더블유",
+      "stock_code": "032500",
+      "corp_code": "",
+      "sector": "우주항공&통신장비",
+      "sub_industry": "6G·통신장비",
+      "aliases": [
+        "케이엠더블유"
+      ]
+    },
+    {
+      "name": "쏠리드",
+      "stock_code": "050890",
+      "corp_code": "",
+      "sector": "우주항공&통신장비",
+      "sub_industry": "6G·통신장비",
+      "aliases": [
+        "쏠리드"
+      ]
+    },
+    {
+      "name": "LIG아큐버",
+      "stock_code": "073490",
+      "corp_code": "",
+      "sector": "우주항공&통신장비",
+      "sub_industry": "6G·통신장비",
+      "aliases": [
+        "LIG아큐버"
+      ]
+    },
+    {
+      "name": "안랩",
+      "stock_code": "053800",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "사이버보안 솔루션",
+      "aliases": [
+        "안랩"
+      ]
+    },
+    {
+      "name": "지니언스",
+      "stock_code": "263860",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "사이버보안 솔루션",
+      "aliases": [
+        "지니언스"
+      ]
+    },
+    {
+      "name": "샌즈랩",
+      "stock_code": "411080",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "사이버보안 솔루션",
+      "aliases": [
+        "샌즈랩"
+      ]
+    },
+    {
+      "name": "아이씨티케이",
+      "stock_code": "456010",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "양자암호·보안칩",
+      "aliases": [
+        "아이씨티케이"
+      ]
+    },
+    {
+      "name": "엑스게이트",
+      "stock_code": "356680",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "양자암호·보안칩",
+      "aliases": [
+        "엑스게이트"
+      ]
+    },
+    {
+      "name": "솔트룩스",
+      "stock_code": "304100",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "AI 소프트웨어",
+      "aliases": [
+        "솔트룩스"
+      ]
+    },
+    {
+      "name": "코난테크놀로지",
+      "stock_code": "402030",
+      "corp_code": "",
+      "sector": "보안·소프트웨어",
+      "sub_industry": "AI 소프트웨어",
+      "aliases": [
+        "코난테크놀로지"
       ]
     }
   ]
