@@ -117,6 +117,19 @@
     "is_correction": false
   },
   {
+    "company": "삼현",
+    "stock_code": "437730",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261214000383",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000383",
+    "is_correction": false
+  },
+  {
     "company": "고영",
     "stock_code": "098460",
     "sector": "피지컬 AI·로봇",
@@ -401,6 +414,32 @@
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900424",
     "is_correction": false
+  },
+  {
+    "company": "JYP Ent.",
+    "stock_code": "035900",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261214901003",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901003",
+    "is_correction": false
+  },
+  {
+    "company": "스피어",
+    "stock_code": "347700",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261214900934",
+    "rcept_dt": "20261214",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900934",
+    "is_correction": true
   },
   {
     "company": "솔트룩스",

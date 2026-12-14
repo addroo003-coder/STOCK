@@ -2874,14 +2874,19 @@
         "press": "DART",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900337",
         "pub_date": "20261209"
+      },
+      {
+        "press": "DART",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900934",
+        "pub_date": "20261214"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "is_correction": true,
     "rcept_no": "20261201900689",
     "id": "347700-수주-5bbd4a96-20261201",
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-14",
     "status": "정정됨",
     "stale": false
   },
@@ -17143,9 +17148,14 @@
         "press": "자본시장뉴스",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UZE11Vldzc3dLMnA1c3Y3aEhTTzJJOS01amNON0dSUnZJTEJRTkhCTWhyMHdmM2VRTmM0aGVkRjQ2ZG9DQWIyNFNDMHozSTliQXppMFdGNGxNTEt5X0t3ZFBoc1pQOUxj?oc=5",
         "pub_date": "Mon, 14 Dec 2026 05:20:00 GMT"
+      },
+      {
+        "press": "뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ETXRFbFZLZGQ1dTJrbWJsQVhBdXA1blVGaTBkZWMwajZRSXRtTVNqa1FUVExMN0NTcEJTMkxUTHNkWmV5WjF3MllBTzcyUEJLSkJPMm5UNFd1UW1MQTJKStIBeEFVX3lxTE8wOEUxNWk0UF9uMXdSaDJKRzBuSkU2WjQtZTZYdE5CR0s1R0pLeWlMUDRTcy15ZllkVk5nT1VvUkZzWk13Y0ZZczRzNDRicjVWVjlxbEhLWjZ3NnRUeDJ4b1ZwSUJRTG9aUk0wZ25pUklWczhFTFZPZA?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 05:04:29 GMT"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "id": "000660-기타-eeae109f-20261213",
     "first_seen": "2026-12-13",
     "last_updated": "2026-12-14",
@@ -17775,9 +17785,14 @@
         "press": "연합뉴스",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93R3ZxRDdlYS1tZVBpZ3B4aFJXZWdQVkF3RElqOC02WnQxdjhOTHZWMlFaQUYzUDZ5R1hzaVFVeW1nRVY5dTdRcGp0cVp3OVkzTV9VMXY0RlNTdFE?oc=5",
         "pub_date": "Mon, 14 Dec 2026 05:11:01 GMT"
+      },
+      {
+        "press": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93R3ZxRDdlYS1tZVBpZ3B4aFJXZWdQVkF3RElqOC02WnQxdjhOTHZWMlFaQUYzUDZ5R1hzaVFVeW1nRVY5dTdRcGp0cVp3OVkzTV9VMXY0RlNTdFHSAWBBVV95cUxPTkNyb0JVTldrdlNIN2Z3bXA1X3ltV0s4RjF5bF9YYzFfZDdMTF9xenl4cl8taGJaTE1kNGpXS0NILWdXbmEyc0JGbDdZa3hIdTc1bVhEdmZSUjdpa1dHNEg?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 05:11:01 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "068270-기타-4368dbb9-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
@@ -18205,9 +18220,14 @@
         "press": "인사이트코리아",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14aTk5V3I3SUlvZjFKY2xiWkNKaFVIdy1yMlVmUDZPOXhXdWc0ZlJaeVZrYWpjRUFzaThQRHF4NDBmSzlEdzNUcEVtT2ZmMW9zQTF3VU1FRGRJd1U1WG51dUFBd3hUTHlick9FS1YyTG13aElKNXVj0gF3QVVfeXFMTXhpOTlXcjdJSW9mMUpjbGJaQ0poVUh3LXIyVWZQNk85eFd1ZzRmUlp5VmthamNFQXNpOFBEcXg0MGZLOUR3M1RwRW1PZmYxb3NBMXdVTUVEZEl3VTVYbnV1QUF3eFRMeWJyT0VLVjJMbXdoSUo1dWM?oc=5",
         "pub_date": "Mon, 14 Dec 2026 03:18:48 GMT"
+      },
+      {
+        "press": "직썰",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3Z1Q3M0lUSkxmeHlYTlhUTzJ3MkdDdkZ3N2sxMFZzeS1laV9MUkJ0NkpRV1E1cUxsdng4UjVXRFhLLXBYS2Y1ZFRtY0NBcDZmaTVjblJJbktKRzFGb2JOQ2YyN0M4dmdu0gFsQVVfeXFMTVJDMDY0WWZzMlBhQWpKME5mUDVDM0stck9NXzBoSjNVLUJKYXRzUjJUN25YZHh1SHBfNG1ZNGVLWUkyN3RZYVBSMlpMLW1ic0xIcU5HSnN1TWNXQTZSUFkzSGZINTBqalF5aFJM?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 04:50:24 GMT"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "id": "145020-기타-1d782a42-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
@@ -18443,9 +18463,14 @@
         "press": "데이터뉴스",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrbmEySEU0b1dkNGx6MU9OZkVrTl82dmVMYzVYSnNiVjVPQ2pBUFpHLVBJdklrZ09zSW5UNGlFQXNKd3JocmE4VndjV2lWdEUzdkwzdFFaWmVVSV93aWhF?oc=5",
         "pub_date": "Mon, 14 Dec 2026 00:53:37 GMT"
+      },
+      {
+        "press": "아이뉴스24",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83Q0V3X2UyWllUMTJpb3pRVnRNVGRoV04xTXBYa1cyVWlHWUpKcnFGSVVGVVRrTm1GZjV0ckdoMFFnZi1YcGs4Wk9XSQ?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 04:47:17 GMT"
       }
     ],
-    "source_count": 15,
+    "source_count": 16,
     "id": "096770-기타-ecd1a5fe-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
@@ -18937,6 +18962,103 @@
     ],
     "source_count": 2,
     "id": "145020-기타-44a7e6fc-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "LS, 부탄 학생들에 스쿨버스 기증… 현지 사업 넘어 지역사회 상생 확대 - 에너지데일리",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "에너지데일리",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ld19hX2dzc3lXaUxSZ2lHTzBHUWRqbEMyTmc1MXNIRFRIbUgwZWUyYjZ2WWNELVVVTGlBdjFXblkza2hXNWN3VnNCMzVjbzd1V0JRRmhSTWZiR2JfNnRuQk91VjBoek9LQ2FrRHJCRng5Zw?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 00:36:19 GMT"
+      },
+      {
+        "press": "뉴스포스트",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wQVBrcllWTEtRMV9tckRoV3BYa3BHMk4zWlVfT2lrS3EwWjFNOTFzX0FMY2pMelp1eDMwbnpjU2s4RGlycEJLUXRFdTVFcUZLOVFjU29JeDF5NV84TnhRbG9hcW0wdDlk?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:50:43 GMT"
+      },
+      {
+        "press": "The PR 더피알",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBneXQxaEZnV2NOMlJDTVNCN0J6UDdiS21mdXhTSjd6eWk0QjAzd3pJMm5FUnAzaEQteGpiQlpHUURNYkVMT3JZTTFQY2pHNFU3U1U2UFhiekxYd1prMXA0Qnh3YmlqV3VvbFHSAW5BVV95cUxQNklDN0N4MGQ4Y0VqRVJHdVdLSFlwOTVwTGRRdkdKRkZITzNFaXJTOTJxYU9aQkpPYldDRmlzcHA2cnEyMW1admg1MmZmaGdoOWdQaUppYTVXWklwbmx1MG40aF81a1I2VHJlZW1yZw?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 05:07:09 GMT"
+      },
+      {
+        "press": "팝콘뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90MEJhVXRUMkNfY1RRQ2NJYlktcllORHVxQVduYlRDaG1lc3drVzY3MHZiNDNRVW9aV19ETUJJOGlVYnhZeDJsOEQyVTZxMF9KRW93YzNlT3NCTERVWnlsYkVzWTJIdjlDcnRjZDJrc9IBckFVX3lxTE1NcW02SFN6OGJLSGJVZ21IS2FxczJFRHdBMFc3SnZJWFlDeXVfTzdMaE9XN3lodWpRR04zeG9mMl85VzN2dUdyU1ZvUEdQRkdDODUwZU1Bcm1rNlVyYTY5VnYwenI5UGh4blpXNHUyV3dQZw?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:10:53 GMT"
+      },
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3Wlg3Qm1VdGhqU0NRNmoxbEZQSmxRaU1oaFNObU1nampMcEptQXVGcFFiWHdNXzJ3LTctblZUZFM4VWJsZTlyMnE2bU5NZw?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 01:42:15 GMT"
+      },
+      {
+        "press": "매일산업뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwa213b0VJR2RSMTRLRGE2TTNha0ZMWDlQMlRNczVlRDVFbFNtQWN2UHA0X1lUekxCcVBZbHJUU3RrVU5FT3N6VlVhOXNRQ19zRnZiU01fTG4wYnZ4LTYwajNaOA?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 04:38:08 GMT"
+      }
+    ],
+    "source_count": 6,
+    "id": "006260-기타-fac8e80d-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "충남도·예산군, 셀트리온 투자 5000억원으로 확대…내포 그린바이오 산업 기반 구축 - 농수축산신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "농수축산신문",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1dnk3ekNYWkpTbUhLdFQ2cGNEMlRHeVZxUFZLUXRRWFY4bGZFUmR3WVNhRHpNbjhrdm96ampKUS15b3Y0TEpNSTAtZFE0dmhRU2FWbFptblBnWDhQZWhLWXAtenpLNkJzTmFFeA?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 06:28:44 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-4561ae0e-20261214",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LIG아큐버",
+    "stock_code": "073490",
+    "sector": "우주항공&통신장비",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LIG아큐버 | 5G 단독망 투자 회복과 스페이스X 공급 확대, 2027년 실적 도약 기대 - 네이버 프리미엄콘텐츠",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWpNZUtGU3Z2ODctcVRjOXJydXB2NklleUtZZDloNWU3U2FMWC1zZEc5RFprUEtrNkRhbGJVN3h3ZTA5SVpZR1BVbjNsZlQ4MTllTHdta1ZSU1c3bDVucGtBVWFSTEU3dmdqc3p0b0lZU2xFSVExRkpBU2p1by1TLU5XOW90RFk3?oc=5",
+        "pub_date": "Mon, 14 Dec 2026 07:32:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "073490-실적-7431b6c4-20261214",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
     "status": "일반",
