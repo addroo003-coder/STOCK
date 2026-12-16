@@ -78,6 +78,19 @@
     "is_correction": false
   },
   {
+    "company": "피에스케이",
+    "stock_code": "319660",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900102",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900102",
+    "is_correction": false
+  },
+  {
     "company": "한미반도체",
     "stock_code": "042700",
     "sector": "AI 반도체",
@@ -122,6 +135,45 @@
     "sector": "AI 반도체",
     "source_type": "dart",
     "confidence": "확정",
+    "category": "리스크",
+    "title": "신탁계약해지결과보고서",
+    "rcept_no": "20261216000258",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000258",
+    "is_correction": false
+  },
+  {
+    "company": "테크윙",
+    "stock_code": "089030",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+    "rcept_no": "20261216000212",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000212",
+    "is_correction": false
+  },
+  {
+    "company": "테크윙",
+    "stock_code": "089030",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "신탁계약에의한취득상황보고서",
+    "rcept_no": "20261216000181",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000181",
+    "is_correction": false
+  },
+  {
+    "company": "테크윙",
+    "stock_code": "089030",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
     "category": "자본",
     "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
     "rcept_no": "20261215900230",
@@ -156,6 +208,32 @@
     "is_correction": false
   },
   {
+    "company": "두산테스나",
+    "stock_code": "131970",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900671",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900671",
+    "is_correction": false
+  },
+  {
+    "company": "네패스아크",
+    "stock_code": "330860",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900238",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900238",
+    "is_correction": false
+  },
+  {
     "company": "가온칩스",
     "stock_code": "399720",
     "sector": "AI 반도체",
@@ -182,6 +260,45 @@
     "is_correction": false
   },
   {
+    "company": "에이디테크놀로지",
+    "stock_code": "200710",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261216900449",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900449",
+    "is_correction": false
+  },
+  {
+    "company": "에이디테크놀로지",
+    "stock_code": "200710",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900445",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900445",
+    "is_correction": false
+  },
+  {
+    "company": "오픈엣지테크놀로지",
+    "stock_code": "394280",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900126",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900126",
+    "is_correction": false
+  },
+  {
     "company": "오픈엣지테크놀로지",
     "stock_code": "394280",
     "sector": "AI 반도체",
@@ -192,6 +309,19 @@
     "rcept_no": "20261215900917",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900917",
+    "is_correction": false
+  },
+  {
+    "company": "칩스앤미디어",
+    "stock_code": "094360",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900784",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900784",
     "is_correction": false
   },
   {
@@ -208,6 +338,45 @@
     "is_correction": false
   },
   {
+    "company": "솔브레인",
+    "stock_code": "357780",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901274",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901274",
+    "is_correction": false
+  },
+  {
+    "company": "동진쎄미켐",
+    "stock_code": "005290",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261216900805",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900805",
+    "is_correction": false
+  },
+  {
+    "company": "동진쎄미켐",
+    "stock_code": "005290",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900798",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900798",
+    "is_correction": false
+  },
+  {
     "company": "원익머트리얼즈",
     "stock_code": "104830",
     "sector": "AI 반도체",
@@ -218,6 +387,84 @@
     "rcept_no": "20261214900300",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900300",
+    "is_correction": false
+  },
+  {
+    "company": "티씨케이",
+    "stock_code": "064760",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+    "rcept_no": "20261216900850",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900850",
+    "is_correction": false
+  },
+  {
+    "company": "티씨케이",
+    "stock_code": "064760",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900831",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900831",
+    "is_correction": false
+  },
+  {
+    "company": "하나머티리얼즈",
+    "stock_code": "166090",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "리스크",
+    "title": "신탁계약해지결과보고서",
+    "rcept_no": "20261216000358",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000358",
+    "is_correction": false
+  },
+  {
+    "company": "하나머티리얼즈",
+    "stock_code": "166090",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+    "rcept_no": "20261216000346",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000346",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전기",
+    "stock_code": "009150",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800539",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800539",
+    "is_correction": false
+  },
+  {
+    "company": "대덕전자",
+    "stock_code": "353200",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+    "rcept_no": "20261216801553",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801553",
     "is_correction": false
   },
   {
@@ -286,6 +533,71 @@
     "is_correction": false
   },
   {
+    "company": "일진전기",
+    "stock_code": "103590",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(약식)",
+    "rcept_no": "20261216000373",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000373",
+    "is_correction": false
+  },
+  {
+    "company": "일진전기",
+    "stock_code": "103590",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800212",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800212",
+    "is_correction": false
+  },
+  {
+    "company": "산일전기",
+    "stock_code": "062040",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261216800515",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800515",
+    "is_correction": false
+  },
+  {
+    "company": "산일전기",
+    "stock_code": "062040",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800512",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800512",
+    "is_correction": false
+  },
+  {
+    "company": "대한전선",
+    "stock_code": "001440",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800188",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800188",
+    "is_correction": false
+  },
+  {
     "company": "가온전선",
     "stock_code": "000500",
     "sector": "전기·전력",
@@ -296,6 +608,45 @@
     "rcept_no": "20261215800200",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800200",
+    "is_correction": false
+  },
+  {
+    "company": "LS에코에너지",
+    "stock_code": "229640",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+    "rcept_no": "20261216801586",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801586",
+    "is_correction": true
+  },
+  {
+    "company": "LS에코에너지",
+    "stock_code": "229640",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+    "rcept_no": "20261216801592",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801592",
+    "is_correction": false
+  },
+  {
+    "company": "LS에코에너지",
+    "stock_code": "229640",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800644",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800644",
     "is_correction": false
   },
   {
@@ -338,6 +689,45 @@
     "is_correction": false
   },
   {
+    "company": "비에이치아이",
+    "stock_code": "083650",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(약식)",
+    "rcept_no": "20261216000377",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000377",
+    "is_correction": false
+  },
+  {
+    "company": "비에이치아이",
+    "stock_code": "083650",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900462",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900462",
+    "is_correction": false
+  },
+  {
+    "company": "두산에너빌리티",
+    "stock_code": "034020",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216801488",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801488",
+    "is_correction": false
+  },
+  {
     "company": "두산에너빌리티",
     "stock_code": "034020",
     "sector": "전기·전력",
@@ -351,6 +741,19 @@
     "is_correction": false
   },
   {
+    "company": "SNT에너지",
+    "stock_code": "100840",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800052",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800052",
+    "is_correction": false
+  },
+  {
     "company": "한중엔시에스",
     "stock_code": "107640",
     "sector": "전기·전력",
@@ -361,6 +764,45 @@
     "rcept_no": "20261214900321",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900321",
+    "is_correction": false
+  },
+  {
+    "company": "레인보우로보틱스",
+    "stock_code": "277810",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901102",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901102",
+    "is_correction": false
+  },
+  {
+    "company": "로보티즈",
+    "stock_code": "108490",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900194",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900194",
+    "is_correction": false
+  },
+  {
+    "company": "두산로보틱스",
+    "stock_code": "454910",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800432",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800432",
     "is_correction": false
   },
   {
@@ -416,6 +858,19 @@
     "is_correction": false
   },
   {
+    "company": "에스오에스랩",
+    "stock_code": "464080",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901583",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901583",
+    "is_correction": false
+  },
+  {
     "company": "삼현",
     "stock_code": "437730",
     "sector": "피지컬 AI·로봇",
@@ -426,6 +881,58 @@
     "rcept_no": "20261214000383",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000383",
+    "is_correction": false
+  },
+  {
+    "company": "로보스타",
+    "stock_code": "090360",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900049",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900049",
+    "is_correction": false
+  },
+  {
+    "company": "티로보틱스",
+    "stock_code": "117730",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261216000405",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000405",
+    "is_correction": false
+  },
+  {
+    "company": "티로보틱스",
+    "stock_code": "117730",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901117",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901117",
+    "is_correction": false
+  },
+  {
+    "company": "고영",
+    "stock_code": "098460",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(약식)",
+    "rcept_no": "20261216000442",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000442",
     "is_correction": false
   },
   {
@@ -452,6 +959,45 @@
     "rcept_no": "20261215900024",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900024",
+    "is_correction": false
+  },
+  {
+    "company": "미래컴퍼니",
+    "stock_code": "049950",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식소각결정              ",
+    "rcept_no": "20261216900493",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900493",
+    "is_correction": false
+  },
+  {
+    "company": "미래컴퍼니",
+    "stock_code": "049950",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261216900481",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900481",
+    "is_correction": false
+  },
+  {
+    "company": "미래컴퍼니",
+    "stock_code": "049950",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900477",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900477",
     "is_correction": false
   },
   {
@@ -520,6 +1066,19 @@
     "is_correction": false
   },
   {
+    "company": "한전기술",
+    "stock_code": "052690",
+    "sector": "원전·SMR",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800773",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800773",
+    "is_correction": false
+  },
+  {
     "company": "한전산업",
     "stock_code": "130660",
     "sector": "원전·SMR",
@@ -582,6 +1141,32 @@
     "rcept_no": "20261214900431",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900431",
+    "is_correction": false
+  },
+  {
+    "company": "비츠로테크",
+    "stock_code": "042370",
+    "sector": "원전·SMR",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261216900416",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900416",
+    "is_correction": false
+  },
+  {
+    "company": "비츠로테크",
+    "stock_code": "042370",
+    "sector": "원전·SMR",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900348",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900348",
     "is_correction": false
   },
   {
@@ -668,12 +1253,51 @@
     "sector": "우주항공&통신장비",
     "source_type": "dart",
     "confidence": "확정",
+    "category": "자본",
+    "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+    "rcept_no": "20261216801329",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801329",
+    "is_correction": false
+  },
+  {
+    "company": "한국항공우주",
+    "stock_code": "047810",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216801319",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801319",
+    "is_correction": false
+  },
+  {
+    "company": "한국항공우주",
+    "stock_code": "047810",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
     "category": "수주",
     "title": "[기재정정]단일판매ㆍ공급계약체결              ",
     "rcept_no": "20261214800841",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800841",
     "is_correction": true
+  },
+  {
+    "company": "LIG넥스원",
+    "stock_code": "079550",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261216800071",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800071",
+    "is_correction": false
   },
   {
     "company": "LIG넥스원",
@@ -702,6 +1326,19 @@
     "is_correction": false
   },
   {
+    "company": "AP위성",
+    "stock_code": "211270",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900220",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900220",
+    "is_correction": false
+  },
+  {
     "company": "하이즈항공",
     "stock_code": "221840",
     "sector": "우주항공&통신장비",
@@ -715,6 +1352,19 @@
     "is_correction": false
   },
   {
+    "company": "아스트",
+    "stock_code": "067390",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901164",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901164",
+    "is_correction": false
+  },
+  {
     "company": "휴니드",
     "stock_code": "005870",
     "sector": "우주항공&통신장비",
@@ -725,6 +1375,32 @@
     "rcept_no": "20261215800718",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800718",
+    "is_correction": false
+  },
+  {
+    "company": "삼성바이오로직스",
+    "stock_code": "207940",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261216801930",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801930",
+    "is_correction": true
+  },
+  {
+    "company": "삼성바이오로직스",
+    "stock_code": "207940",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216801469",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801469",
     "is_correction": false
   },
   {
@@ -780,6 +1456,32 @@
     "is_correction": false
   },
   {
+    "company": "에스티팜",
+    "stock_code": "237690",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900460",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900460",
+    "is_correction": false
+  },
+  {
+    "company": "알테오젠",
+    "stock_code": "196170",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "[기재정정]증권신고서(합병)",
+    "rcept_no": "20261216000271",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271",
+    "is_correction": true
+  },
+  {
     "company": "펩트론",
     "stock_code": "087010",
     "sector": "바이오",
@@ -803,6 +1505,19 @@
     "rcept_no": "20261215900344",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900344",
+    "is_correction": false
+  },
+  {
+    "company": "디앤디파마텍",
+    "stock_code": "347850",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기업설명회(IR)개최              ",
+    "rcept_no": "20261216900187",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187",
     "is_correction": false
   },
   {
@@ -858,6 +1573,45 @@
     "is_correction": true
   },
   {
+    "company": "SK바이오팜",
+    "stock_code": "326030",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800240",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800240",
+    "is_correction": false
+  },
+  {
+    "company": "휴젤",
+    "stock_code": "145020",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901138",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901138",
+    "is_correction": false
+  },
+  {
+    "company": "HK이노엔",
+    "stock_code": "195940",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900808",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900808",
+    "is_correction": false
+  },
+  {
     "company": "HK이노엔",
     "stock_code": "195940",
     "sector": "바이오",
@@ -889,11 +1643,37 @@
     "sector": "바이오",
     "source_type": "dart",
     "confidence": "확정",
+    "category": "바이오",
+    "title": "투자판단관련주요경영사항(임상시험계획변경승인)              (CRC01(안발캅타젠오토류셀, 안발셀)의 거대 B세포 림프종 제1/2상 임상시험계획(IND) 변경승인)",
+    "rcept_no": "20261216901950",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901950",
+    "is_correction": false
+  },
+  {
+    "company": "큐로셀",
+    "stock_code": "372320",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
     "category": "기타",
     "title": "주주명부폐쇄기간또는기준일설정              ",
     "rcept_no": "20261214900932",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900932",
+    "is_correction": false
+  },
+  {
+    "company": "지씨셀",
+    "stock_code": "144510",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901314",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901314",
     "is_correction": false
   },
   {
@@ -910,6 +1690,32 @@
     "is_correction": false
   },
   {
+    "company": "LG에너지솔루션",
+    "stock_code": "373220",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800232",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800232",
+    "is_correction": false
+  },
+  {
+    "company": "SK이노베이션",
+    "stock_code": "096770",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "[기재정정]금전대여결정(자회사의 주요경영사항)              ",
+    "rcept_no": "20261216801759",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801759",
+    "is_correction": true
+  },
+  {
     "company": "포스코퓨처엠",
     "stock_code": "003670",
     "sector": "이차전지·ESS",
@@ -920,6 +1726,45 @@
     "rcept_no": "20261215801519",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801519",
+    "is_correction": false
+  },
+  {
+    "company": "에코프로비엠",
+    "stock_code": "247540",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900604",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900604",
+    "is_correction": false
+  },
+  {
+    "company": "엘앤에프",
+    "stock_code": "066970",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800170",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800170",
+    "is_correction": false
+  },
+  {
+    "company": "엘앤에프",
+    "stock_code": "066970",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
+    "rcept_no": "20261216800161",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800161",
     "is_correction": false
   },
   {
@@ -1027,6 +1872,45 @@
     "is_correction": false
   },
   {
+    "company": "피엔티",
+    "stock_code": "137400",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+    "rcept_no": "20261216900426",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900426",
+    "is_correction": false
+  },
+  {
+    "company": "피엔티",
+    "stock_code": "137400",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900419",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900419",
+    "is_correction": false
+  },
+  {
+    "company": "씨아이에스",
+    "stock_code": "222080",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900094",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900094",
+    "is_correction": false
+  },
+  {
     "company": "씨아이에스",
     "stock_code": "222080",
     "sector": "이차전지·ESS",
@@ -1092,6 +1976,19 @@
     "is_correction": false
   },
   {
+    "company": "새빗켐",
+    "stock_code": "107600",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900231",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900231",
+    "is_correction": false
+  },
+  {
     "company": "서진시스템",
     "stock_code": "178320",
     "sector": "이차전지·ESS",
@@ -1103,6 +2000,19 @@
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900680",
     "is_correction": true
+  },
+  {
+    "company": "비나텍",
+    "stock_code": "126340",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900327",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900327",
+    "is_correction": false
   },
   {
     "company": "코리아써키트",
@@ -1118,6 +2028,19 @@
     "is_correction": false
   },
   {
+    "company": "티엘비",
+    "stock_code": "356860",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901094",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901094",
+    "is_correction": false
+  },
+  {
     "company": "샘씨엔에스",
     "stock_code": "252990",
     "sector": "AI 반도체",
@@ -1128,6 +2051,32 @@
     "rcept_no": "20261214900245",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900245",
+    "is_correction": false
+  },
+  {
+    "company": "디아이",
+    "stock_code": "003160",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800952",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800952",
+    "is_correction": false
+  },
+  {
+    "company": "피에스케이홀딩스",
+    "stock_code": "031980",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900048",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900048",
     "is_correction": false
   },
   {
@@ -1274,6 +2223,123 @@
     "is_correction": true
   },
   {
+    "company": "달바글로벌",
+    "stock_code": "483650",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800376",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800376",
+    "is_correction": false
+  },
+  {
+    "company": "한국화장품",
+    "stock_code": "123690",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216801611",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801611",
+    "is_correction": false
+  },
+  {
+    "company": "한국콜마",
+    "stock_code": "161890",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+    "rcept_no": "20261216800266",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800266",
+    "is_correction": false
+  },
+  {
+    "company": "코스맥스",
+    "stock_code": "192820",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기업가치제고계획예고(안내공시)              ",
+    "rcept_no": "20261216801400",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801400",
+    "is_correction": false
+  },
+  {
+    "company": "코스맥스",
+    "stock_code": "192820",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216801395",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801395",
+    "is_correction": false
+  },
+  {
+    "company": "코스맥스",
+    "stock_code": "192820",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기타경영사항(자율공시)              ",
+    "rcept_no": "20261216801384",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801384",
+    "is_correction": false
+  },
+  {
+    "company": "코스메카코리아",
+    "stock_code": "241710",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900935",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900935",
+    "is_correction": false
+  },
+  {
+    "company": "제닉",
+    "stock_code": "123330",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900139",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900139",
+    "is_correction": false
+  },
+  {
+    "company": "하이브",
+    "stock_code": "352820",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216800890",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800890",
+    "is_correction": false
+  },
+  {
     "company": "JYP Ent.",
     "stock_code": "035900",
     "sector": "화장품·엔터",
@@ -1300,6 +2366,19 @@
     "is_correction": false
   },
   {
+    "company": "에프엔씨엔터",
+    "stock_code": "173940",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900736",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900736",
+    "is_correction": false
+  },
+  {
     "company": "큐브엔터",
     "stock_code": "182360",
     "sector": "화장품·엔터",
@@ -1323,6 +2402,32 @@
     "rcept_no": "20261215901535",
     "rcept_dt": "20261215",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901535",
+    "is_correction": false
+  },
+  {
+    "company": "디앤씨미디어",
+    "stock_code": "263720",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900669",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900669",
+    "is_correction": false
+  },
+  {
+    "company": "넷마블",
+    "stock_code": "251270",
+    "sector": "화장품·엔터",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216801150",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801150",
     "is_correction": false
   },
   {
@@ -1560,6 +2665,19 @@
     "is_correction": false
   },
   {
+    "company": "지니언스",
+    "stock_code": "263860",
+    "sector": "보안·소프트웨어",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900574",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900574",
+    "is_correction": false
+  },
+  {
     "company": "샌즈랩",
     "stock_code": "411080",
     "sector": "보안·소프트웨어",
@@ -1573,6 +2691,19 @@
     "is_correction": false
   },
   {
+    "company": "엑스게이트",
+    "stock_code": "356680",
+    "sector": "보안·소프트웨어",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216901059",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901059",
+    "is_correction": false
+  },
+  {
     "company": "솔트룩스",
     "stock_code": "304100",
     "sector": "보안·소프트웨어",
@@ -1583,6 +2714,32 @@
     "rcept_no": "20261214900279",
     "rcept_dt": "20261214",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900279",
+    "is_correction": false
+  },
+  {
+    "company": "코난테크놀로지",
+    "stock_code": "402030",
+    "sector": "보안·소프트웨어",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "대표이사변경              ",
+    "rcept_no": "20261216901033",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901033",
+    "is_correction": false
+  },
+  {
+    "company": "코난테크놀로지",
+    "stock_code": "402030",
+    "sector": "보안·소프트웨어",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "rcept_no": "20261216900873",
+    "rcept_dt": "20261216",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900873",
     "is_correction": false
   }
 ]
