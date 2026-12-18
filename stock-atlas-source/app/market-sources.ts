@@ -249,10 +249,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=034020",
     "news": {
-      "title": "정부, 대미투자 1호 76억불 추가송금",
-      "office": "매일경제",
+      "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+      "office": "지디넷코리아",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779975"
+      "url": "https://n.news.naver.com/mnews/article/092/0002450238"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/034020/news"
   },
@@ -473,10 +473,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=009150",
     "news": {
-      "title": "삼성전기, 엔비디아 '루빈'용 기판 양산 준비…세종공장 증설 점검",
-      "office": "뉴스1",
+      "title": "삼성전기 신공장 찾은 엔비디아…패지지기판 샘플 투입식",
+      "office": "아시아경제",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/421/0009353697"
+      "url": "https://n.news.naver.com/mnews/article/277/0005858517"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/009150/news"
   },
@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자, 글로벌 D램 1위 탈환 전망…SK하이닉스와 10%p 격차",
-      "office": "강원도민일보",
+      "title": "작년 자존심 구겼던 삼성전자…1년 만에 제대로 '반격'",
+      "office": "한국경제TV",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/654/0000217985"
+      "url": "https://n.news.naver.com/mnews/article/215/0001276758"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -1369,10 +1369,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=036930",
     "news": {
-      "title": "삼전닉스 담는 게 유리?…과거 사례로 본 반등장 '주인공'",
-      "office": "한국경제",
+      "title": "월드푸드테크협의회, WFT서밋 성료… ‘서울푸드테크’ 선언도",
+      "office": "조선비즈",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367456"
+      "url": "https://n.news.naver.com/mnews/article/366/0001212656"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/036930/news"
   },
@@ -1817,10 +1817,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=003670",
     "news": {
-      "title": "포스코퓨처엠, 4209억 음극재 공급계약…기존 양극재 계약 변경",
-      "office": "뉴시스",
+      "title": "포스코퓨처엠, 글로벌 배터리사와 4209억 규모 음극재 장기 공급계약",
+      "office": "파이낸셜뉴스",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393300"
+      "url": "https://n.news.naver.com/mnews/article/014/0005621598"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/003670/news"
   },
@@ -2195,10 +2195,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=195940",
     "news": {
-      "title": "HK이노엔, 케이캡 유럽 이어 美 진출 눈앞…실적 상향 기대",
-      "office": "파이낸셜뉴스",
+      "title": "HK이노엔, 공정거래 자율준수 평가 네 번째 'AA'…AI 기반 준법경영 강...",
+      "office": "전자신문",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621202"
+      "url": "https://n.news.naver.com/mnews/article/030/0003498674"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/195940/news"
   },
@@ -2251,10 +2251,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "포스코퓨처엠, 4209억 음극재 공급계약…기존 양극재 계약 변경",
-      "office": "뉴시스",
+      "title": "포스코퓨처엠, 글로벌 배터리사와 4209억 규모 음극재 장기 공급계약",
+      "office": "파이낸셜뉴스",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393300"
+      "url": "https://n.news.naver.com/mnews/article/014/0005621598"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -2307,10 +2307,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=010120",
     "news": {
-      "title": "'AIDC용 반도체 변압기’ … LS일렉, 美서 특허 획득",
-      "office": "매일경제",
+      "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+      "office": "지디넷코리아",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779905"
+      "url": "https://n.news.naver.com/mnews/article/092/0002450238"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/010120/news"
   },
@@ -2377,10 +2377,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=326030",
     "news": {
-      "title": "[AI, 신약개발 판 바꾼다]①‘가능성’에서 ‘성과’로…AI 최대 수혜...",
-      "office": "이데일리",
+      "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+      "office": "지디넷코리아",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427331"
+      "url": "https://n.news.naver.com/mnews/article/092/0002450238"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/326030/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "삼성전자, 글로벌 D램 1위 탈환 전망…SK하이닉스와 10%p 격차",
-      "office": "강원도민일보",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/654/0000217985"
+      "title": "“내년 HBM 완판”… 美 마이크론, 7분기 연속 최대 매출",
+      "office": "조선일보",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016298"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
