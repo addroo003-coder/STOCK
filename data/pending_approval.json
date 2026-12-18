@@ -2730,30 +2730,6 @@
     "stale": false
   },
   {
-    "company": "에스오에스랩",
-    "stock_code": "464080",
-    "sector": "피지컬 AI·로봇",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "에스오에스랩, '양자센싱' 핵심 광자 검출 기술 고도화…휴머노이드 넘어 지능형 보안까지 적용 확대 기대 - 파이낸셜포스트",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "파이낸셜포스트",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50TkhRei1kbS1xRWRuNmRDY2VmWnFzenc0WkZGR3BUcVlvd0dTMEF4NG1nNDVsTkVKTFZkbGZSbmZveng4c3Y3UmZKY3FJMFc0RDgwZnpBaW9UTl8zYXJIc1BKZ0xYZ05RTEFGNlVzc0lYelJW?oc=5",
-        "pub_date": "Fri, 04 Dec 2026 00:04:40 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "464080-기타-de9007d8-20261204",
-    "first_seen": "2026-12-04",
-    "last_updated": "2026-12-05",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "현대무벡스",
     "stock_code": "319400",
     "sector": "피지컬 AI·로봇",
@@ -2883,30 +2859,6 @@
     "id": "221840-기타-83037ed5-20261204",
     "first_seen": "2026-12-04",
     "last_updated": "2026-12-04",
-    "status": "일반",
-    "stale": false
-  },
-  {
-    "company": "코스모신소재",
-    "stock_code": "005070",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "코스모신소재, 최대주주 보유 30.80% 유지…주식담보대출 만기연장·상환 - 파이낸스투데이",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LNV91U2FFSmoycEV5NlB3TGVBVGVmcXptM3lWbGRDS3Rta2tfUjF0Q3pFaThiZHlTWkMzdHBuUDc3Vnh3UERBXy1VdFBQdG5TYm9fWU9LblFJeEIwdVREcUFsbU5pVFIwQXJidA?oc=5",
-        "pub_date": "Fri, 04 Dec 2026 00:53:52 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "005070-기타-8f7227bf-20261204",
-    "first_seen": "2026-12-04",
-    "last_updated": "2026-12-05",
     "status": "일반",
     "stale": false
   },
@@ -11054,12 +11006,17 @@
         "press": "Naver Blog",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2hsS3FsZ3phSnc4TjR4d1ZxNjV1Wnoyd0dEZ2phU08wdS0xZlRSdW1vV1Ffbk41Wlloek0tMTZFeGhTaXU1clFGLV8xNl9CVWpCakNqdGJiaUNfU0lCbnkwLWdtelBkcVhBbktUNnFJUldmSkI3Q3hOUnNuU0lLWUNubXNLOGphd3NpLWNDQQ?oc=5",
         "pub_date": "Mon, 14 Dec 2026 12:46:48 GMT"
+      },
+      {
+        "press": "자투리경제",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NZWVyZzlkYlFTWXVYQlhIOElMNVF6azJiLUx6SEg2R0k1NzhZVURmMndwU0o0dlp6NERHVmZDZlVwOURCSTlqYjRDMGhrQVpYZVpPLUNmOTNsZGc2b3NQUjk4cmtIUQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 12:35:47 GMT"
       }
     ],
-    "source_count": 21,
+    "source_count": 22,
     "id": "096770-기타-ecd1a5fe-20261214",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-18",
     "status": "일반",
     "stale": false
   },
@@ -13804,12 +13761,17 @@
         "press": "한국전력신문",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3aTQxWkwxOVY0eGRmY0ozSTJQT2JXWlBiZEZLRVpBMjA1YUY3Y0RJajh0VGVJRE1zTUY2Qm94clozSVhjLVFqVGJJZG80WDFVT2xKVGsycC1lN0NfNThNRWROTzREOGZ2Vnc?oc=5",
         "pub_date": "Tue, 15 Dec 2026 14:29:26 GMT"
+      },
+      {
+        "press": "한국전력신문",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RYlNtNDNMemM3ZnZfbW1rUUxpUklhbTE5R08wWm9Bd2VPWjNuS1lKTFJ3alk2Q3Q1UlBYLXFKZW4yRXY3S29ULVYycWRWU1o1cDZVcWRqbnplMzVoUTdRSU04RGtEYjRSTXc?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 11:31:31 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "052690-기타-7112976f-20261215",
     "first_seen": "2026-12-15",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-18",
     "status": "일반",
     "stale": false
   },
@@ -17541,9 +17503,14 @@
         "press": "월요신문",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiaXpzWHNYcGo3NGtfbVpHTXJqQkVlYmttNkdLeFkyRmlTQndXRm5jenZzTklmc2locTZ2MDZkb0JyTExia21aTGQwR2tuRG5vYVlBSlBieHc2dlhRM1BtR1dpUjNsSEtCVGc?oc=5",
         "pub_date": "Thu, 17 Dec 2026 04:46:36 GMT"
+      },
+      {
+        "press": "CNB뉴스",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rRUoxckpJb2dIRHg4TERaOWxNUXY3cHgzRU1WdHZoa0FIUjlUZURPQTlXSjVxNXNjNUNVbGJUQk5nSTVqWlJ4ckRxM0thNGhqQ29CMTRETllHdDQxZXg4NWYwNmllbFcyX3Nz?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 02:28:50 GMT"
       }
     ],
-    "source_count": 8,
+    "source_count": 9,
     "id": "145020-기타-1509115d-20261217",
     "first_seen": "2026-12-17",
     "last_updated": "2026-12-18",
@@ -17729,9 +17696,14 @@
         "press": "한국면세뉴스",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHbmxmYWtpYWRkNHRfMS0zcXZha2gyMllCNnlzTUFZU3JWMjR1LS1lcVBQRW8wOE1kVW0xa21UeFV5aDB1WWVBOHBsRDUtbVFkV3oydWgwQlBDdkZXUHlGNmcwV20wTTlK?oc=5",
         "pub_date": "Fri, 18 Dec 2026 06:49:11 GMT"
+      },
+      {
+        "press": "한국면세뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tWFh3VElaQWxVcF9nT3RVM19jMWlQT2pabnJBb2toSnVfcExsam1pS3Y5RkdRaUdBVkZHVU9mREdFWUpuc1U4OTZsRWhOVnJueDUxX0RRVmxxaV93WWloNUhRaFJScWNpM1E?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 06:49:11 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "145020-기타-ad7369b7-20261217",
     "first_seen": "2026-12-17",
     "last_updated": "2026-12-18",
@@ -19468,9 +19440,19 @@
         "press": "연합뉴스",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9USEZ0VEdZSXFhRVBtOUFCalJ6QURWWnFOUmJpaW5EWG5TdFp3NFlrZ3NVN1I4clcxYjkxdm5yUHJTUmFRNVRFNkVHZS1IamFFbi05dFBUOWxWR0HSAWBBVV95cUxPWUN4cDV0TkxyRS1ReUJjTDk2S1hFWktveHhGMWZoSHgyQ2ZqWjhFb3JJblZEZ1FtQW0zYWxwcU1BQWhqdzF2NTBLWFpuZ2kzY2FsV0pzQkNSVFMtYWh6MGE?oc=5",
         "pub_date": "Fri, 18 Dec 2026 03:40:49 GMT"
+      },
+      {
+        "press": "SK hynix",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83T2hPdDBlTW1ZNHBhZkowczN0WXduak5iaTFmWTg2WHVaNzliRTVoNUtKMkFBUElTS3ZMLW9CYnUtTExFZzZCWk13TWRqUVZnSnJoZmFlRy1pV19qNDNiYzh3ZTVlQlg3NGltbQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 03:00:33 GMT"
+      },
+      {
+        "press": "SK hynix",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4NDRWa1lBdkhLTWY5LXZNMnNZMlFFY3FCVVBxX3A4WmUzSGVZVVM3RmRxbzRVSjhnMUJnVDl1M3RmLWpuWFF0NHNlX3hjU0xqTG9SZE5tTlVFZTZoV0VNWmI1SXJMb2RuZ1ltMDh3TQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 04:18:25 GMT"
       }
     ],
-    "source_count": 4,
+    "source_count": 6,
     "id": "000660-기타-83dd3cfd-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-18",
@@ -20286,9 +20268,14 @@
         "press": "디일렉",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15MlYzT3pWY2RWNDNZd2tUQWlNSVlfeXZienQ2Q093SWxkMzlqRzFpRnV0Sm9ESXhsUHptOGU3anQwVmpGbUFZMjl3dmZjclNOajJlZ2R0clpDcDZLREwtTHdIb04wdw?oc=5",
         "pub_date": "Fri, 18 Dec 2026 07:00:11 GMT"
+      },
+      {
+        "press": "SK hynix",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iU2dycDJrWGdkaHd1cEwyWUFpS2t5Yjh5U2phZ0x0WFJWZjJEX195N1JoTnlRZjJoSHp4UHJyek9mdjEtWC1zdUtQNDZadHdjMVdLaEhDb0hMSW04R19EckZYaVlzbEFtNmNxcTJMOFppVjB5bzJpTXln?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 07:26:42 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "000660-정책-18156548-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-18",
@@ -20464,9 +20451,14 @@
         "press": "톱스타뉴스",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQNUZ0cHJWWTE4T090eEtrcmRCVzNISTZQeVJHSU5CT3BaTWs0QVJfTlBjdHFWSkhEUkt0T2RZNEtVRUlaM1hLQkd6VDE4ZEloeGcxd0FLb2JGSXZaYWI5WFRtTW1lemp2R1ZuZVFCMF91dw?oc=5",
         "pub_date": "Fri, 18 Dec 2026 04:42:55 GMT"
+      },
+      {
+        "press": "톱스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tTml5aHptRXRqckdsNm41SnFtaDhyWHQ0THhtWWRBSm90VjNLMlF2dmFrNHpHbXgtMXh5YUdKSlVRUlZyZ1lNbFFoX3piang2VnJCNkNaMWxGSUI1LU5wLVJGTURTOEFlLUktclczV19rdw?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 15:04:40 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "062040-기타-6a9fbadf-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-18",
@@ -20682,7 +20674,7 @@
     "sector": "원전·SMR",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "현대건설, 업계 첫 여성 CSO 발탁…에너지사업 조직 확대 - 마켓인",
     "source_type": "news",
@@ -20691,9 +20683,14 @@
         "press": "마켓인",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IX1hvbkFKaHBmMnc4X2xfT0hEWENvMGhucDFkaGo2bk90cWpnV0xON0FwZG8xX01nNnNmWHlBS0Z0MW9yZGxvWEQwdkdVMTROUzlqZlk1Q3FXYmVZN0VJdUNqVVVwY2hRRzJrTjd4NzRiNEE?oc=5",
         "pub_date": "Fri, 18 Dec 2026 07:49:26 GMT"
+      },
+      {
+        "press": "이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFZ3XzR4bWlBSU1XTlJNM05abXdhYUxJc19DUE9PaDluTjlqVDhGQTkyT2Rha1ZhbXZUNVcta1ZsWWRseUk0cFVPcEpZakh4UTNIR0xUNXN4VF9rbW5raGc0UHkwazFtOUVUVzAzbmc1LVZrQVFoNGZfR0lTSGxyYQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 07:49:26 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "000720-기타-a9e53d0e-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-18",
@@ -20993,6 +20990,300 @@
     ],
     "source_count": 1,
     "id": "259960-기타-17c777d0-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "stock_code": "267260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "HD현대일렉트릭, 앨라배마 변압기 생산능력 50% 확대 - 애틀랜타 K 뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "애틀랜타 K 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOV2pXeWhvWDNqT0RENWlZOWJDRGZYSkJYQUZ5bVdTdlh1U0lzeW5ITk9fNnVTVFNIT1o5WTJlWFQ4TnlCOVN1MG5kaFJ5UEwtNmxuck9NbjFxcWNpcnNOeEstcG1LMDNCRkplcHBYNF84eERxclY5ZWVOQnNQQkR2ci1OMmt1WVJkMHkxVXpuTTc1Vm9NX3hzYXhGMWdSMUU3ejJJVDRrRG5lRFpVWmMtRDZxQm11VTBGcVFZT0lSVFUxbDZuNThTZ0JsaGV6V3NrczBMSG1mQW8tdG5xUk5zVmxBbEtaTmJLMlA2ekV5QTFiOEVNVllrSUdxeS1FODV3ZjAwLXZYdllXaWFfMklzS3BjMUI4YzE3VXprN1Q0U3RfMXctYmhVMVBn?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 04:43:56 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "267260-기타-6566a54d-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "효성중공업",
+    "stock_code": "298040",
+    "sector": "전기·전력",
+    "category": "수주",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "효성중공업, 청담동 오피스 신축공사 2553억원 수주…비주거시설 사업 확대 - www.ppss.kr",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "www.ppss.kr",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XUC1seEI0ZWVia3pHUW1HblkycVJwQUtsQXZKOE8weUlwRjdVVkV6WnEwSjZxd3M1THhaVnhZZ2VsY1ZMUGEtYVcxV2N4d2hPVFJLQ1p0WS0xUmVlNXJ1VnVfTDQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:15:18 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "298040-수주-83131bd4-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LS에코에너지, 1조 클럽 전망…마진 악화·현금 감소 ‘숙제’ - 서울경제TV",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "서울경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90RkJIcXZYeFN2YzIxRTVZV1ZtLTdhRHpMS0w1UE96S2RLWXFLVWQ4MDVkRS1FZ3l5Rk9YVXZzYnY2bmgzaWRJQlFMblZWWThLXzBzaHNpR1ppZjRFQlVSNWlDUEw?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:55:28 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006260-기타-8cc141c3-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS에코에너지",
+    "stock_code": "229640",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LS에코에너지, 1조 클럽 전망…마진 악화·현금 감소 ‘숙제’ - 서울경제TV",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "서울경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90RkJIcXZYeFN2YzIxRTVZV1ZtLTdhRHpMS0w1UE96S2RLWXFLVWQ4MDVkRS1FZ3l5Rk9YVXZzYnY2bmgzaWRJQlFMblZWWThLXzBzaHNpR1ppZjRFQlVSNWlDUEw?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:55:28 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "229640-기타-8cc141c3-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "두산로보틱스",
+    "stock_code": "454910",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "우리금융캐피탈, 두산로보틱스와 맞손…로봇산업 금융지원 확대 - ER 이코노믹리뷰",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "ER 이코노믹리뷰",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0LWtoSW52dEFPTVJYcEw2dEN5cHg2NVUzN01hQ3BjeFdiWjBIdG03SzhLdGxhSDZJcGUtVHJlclJNVHduSXJ5bW52NVRISjdLVlo5SDhYTThuX2xoczFuVTJoVkZiTGd6SUNBZQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 02:56:51 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "454910-기타-a937d8eb-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "지씨셀",
+    "stock_code": "144510",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "지씨셀, 손주희 실장 영입…글로벌 파트너십 확대 기대 - 메디칼타임즈",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "메디칼타임즈",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16RDFZS0NSMUNXUkozbG9Pa3QzREwyUUF4VlFGaDRJNHpHcVpMazR3cWtSUExidDhhSDVBTDJlbklPRE8wMzZXb2ZvbTlwZ3V4eHFvOExUbTROcHEtRHk1Y19fWHpJdkxYRkdDbHk4U20zQQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 01:37:12 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "144510-기타-f99c335f-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "방한 벤츠 회장 \"삼성SDI·LG엔솔 등 한국 파트너십 확대\" - 매일경제 마켓",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xOGZvdXNTbnk5Mlh0VGdhcHpsQzhid0tyQ1JWWEs5bkFPVmNLRThueDVYb3lYT1N5M25TM1VZZnVvWVJzem90dGYxZ3hNNi1kR1E?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 16:17:09 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-기타-94db2cfa-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[이슈&논란] \"'개인용 아니다'던 LG화학, 美 법원서 또 막혔다\" 전자담배 배터리 폭발 소송 재심리도 '기각'…삼성SDI 피한 소송, LG화학은 왜? - 뉴스스페이스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스스페이스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HUnNHWjlRQVVLNjlKNjNoQk54LXdDcmRPOVFUQ0xnQ01tRDQ5ZTdmRkZfV3RZNEUtaF8xd0hUZTZsaVlCczJxMXM1S2xVTnFQSDZ3OUx3anpBNUJXZnlQSg?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 11:13:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-리스크-e34dabd8-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "포스코퓨처엠",
+    "stock_code": "003670",
+    "sector": "이차전지·ESS",
+    "category": "수주",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "포스코퓨처엠, 글로벌 배터리사에 4209억원 음극재 공급 - 디일렉",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1Tzh2ajBmT2tyQ2p6TzJJQmFoajRMeEdVdHpkLWpQbENYV2Z6Wi13RVZ5WTIzRFZaUFhGejJhQXBQUlhPd0NjZi04eEkxbDU4aXhkYU53Y0p5bDRoUTNHWVZxandOdw?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 11:45:55 GMT"
+      },
+      {
+        "press": "서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NGtUTkxzMUxNTWtsYjJCdlZZa09helJwNjZiVUdWOEdHQkp6c1prbzJGSTBEWk9TZWItTjFVQ0FpY0lBeFgzRGoyWGxVenJIWEHSAVNBVV95cUxQUXNoSjJCV2NVX0pSclNYbWQ4QjNJTG4zUDRLeDVVeThOR0oxVUh0TFRfTW9veU1fdzh4c0dJRjdnMXFXcGpqY0JTU05qaWNaOVFMUQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:30:56 GMT"
+      },
+      {
+        "press": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PenJYOXM3Mld4V1NGSEhic0Y5TFo3clU5emhZNHc0eHhvTHBVZFlVeGtPZTBYM1pZWExjUEpXT1V2VzJlZVowcUhZVUFkc3p2OU5uZ2dwdlRZcXo1?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:13:00 GMT"
+      },
+      {
+        "press": "서울경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95TnVhaWt2VDZzaUVkZDN2N1JWRkJpMkp0TzhHQU52WHlOdHVkTWJPeXJvQnhzWE1HT1BCMVBxY2FVVU1JZ1ppZF9JaFptaGF6TWNMNmhMZGNzV1l1N3NwNWdQU1c?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 08:40:51 GMT"
+      },
+      {
+        "press": "머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zY3NmNlJkVEM3UXFmMWltUzRLOGdZTmpKZUw2R2pYcVBiMDZVcTB0S29UOGRuWVdkM0pqV2gzZlAyRWE3Wlc2aW1VQ1F4M29hRjMtcEFzQ3M2eS1HWWlWd2ZDVE1SaFpPY2x5UNIBckFVX3lxTE5EZkRMVlN5QW9zMkNSTDBlWE4wYnpsNDRWOUFrdTFXRzF4aFRGNU9ULTZzYzV6ZTI1UFJTdVlYQ1QtYV91emVma1Vjajl2d0x4M3ZkQzEwczZqT3h4by1Rd3lpdS16bGZ4YmRQdGNrMVBWZw?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 08:53:47 GMT"
+      },
+      {
+        "press": "아시아투데이",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMjBPVm9kQ09YdUVXSnBDdGlaUlJEOEMxcmQ2dXBNY2hMeV9reGN6OFQ0ZWVCLWZIa0s1aHNpSGJOTTBsLWZPZzM4Ym51WklMZy0teWlIVzd3bFIzNUdzQ2daVVAyYjdkXzVwVGZR?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 08:45:56 GMT"
+      },
+      {
+        "press": "ER 이코노믹리뷰",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Q19jWVhBOVNtM3ljNUhycXlPZVBPcDB5UFI0TU9Oeld2M3R0OHhlcTN6d2dDN1ZqY0NhNU9TNWtzR1BzZmV6YUtwNEI0V3owQXNkRkMzRnc1LVJqbkdjTmtGVE5sMWFoWUp3UA?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:53:22 GMT"
+      }
+    ],
+    "source_count": 7,
+    "id": "003670-수주-ca0cc7d8-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "포스코퓨처엠",
+    "stock_code": "003670",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "포스코퓨처엠, 글로벌 배터리·완성차사와 협력 확대…고객 다변화로 성장 기반 확대 - 철강금속신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "철강금속신문",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtM1JmRjR0aUczNU9tZi1wUmlxekNCRE5FYVM2VEluTzEyOFhQaDhlSkxwWkk1ZVlJUVlRdEJNVk0yRHVtTDRjMnJMWWZndEhVRkhUenpyVENsVEFpbVotbFlRekNkaU44aEE?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 11:21:38 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "003670-기타-a23f5fed-20261218",
+    "first_seen": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "포스코퓨처엠",
+    "stock_code": "003670",
+    "sector": "이차전지·ESS",
+    "category": "수주",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "포스코퓨처엠, 음극재 4200억 수주…공급망 확대 - www.ebn.co.kr",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "www.ebn.co.kr",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ScGNuQ1FfMms4ZHgteU9lOEZYVWNhd2doVDhrUFlWdmppMWNLb203QU5EVHNDbXdVTzVidG9HamFyd0ZBNWRzQVV6UDVtQzdSRXJtOGVacHBfeU41T1FVaUxCNVR5MGpx?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 13:53:27 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "003670-수주-881f8b3b-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-18",
     "status": "일반",
