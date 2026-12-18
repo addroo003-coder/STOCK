@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "작년 자존심 구겼던 삼성전자…1년 만에 제대로 '반격'",
-      "office": "한국경제TV",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276758"
+      "title": "삼성전자 초기업노조 상대 법적 대응 잇단 제동…시정신청 '각하·기각...",
+      "office": "아이뉴스24",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085465"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -613,10 +613,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=068270",
     "news": {
-      "title": "프리미어에 안긴 한국펀드파트너스, 김영수·전동훈 공동대표 체제로...",
-      "office": "이데일리",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427780"
+      "title": "바이오시밀러 문턱 낮추고 中 견제⋯K바이오, 미국서 기회 넓어지나",
+      "office": "아이뉴스24",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085470"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/068270/news"
   },
@@ -809,10 +809,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=053800",
     "news": {
-      "title": "안랩, 보안 수요 확대 기대에 급등 [애프터마켓 리뷰]",
-      "office": "SBS Biz",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550102"
+      "title": "코스피 빠질 때 혼자 527% 폭등…안랩에 무슨 일이",
+      "office": "중앙일보",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573704"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/053800/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "“내년 HBM 완판”… 美 마이크론, 7분기 연속 최대 매출",
-      "office": "조선일보",
+      "title": "“항공사, 왜 돈 못 벌었겠나” 버핏 일침으로 본 ‘AI 거품’ 실체",
+      "office": "중앙일보",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016298"
+      "url": "https://n.news.naver.com/mnews/article/025/0003573714"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
