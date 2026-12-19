@@ -17364,9 +17364,14 @@
         "press": "CBC뉴스",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MmlKd1YyUXcycExSY3RVSzRDUk5Kd1pvdndoY3I3ZWotcnllT3k1LTI3TUFRM3RXekliOGg4U044OWQ1R0hubV9GM3A5Vm9NaVNGYW4xWXZsSVMyZjhpVEZ1RTEtR1pP?oc=5",
         "pub_date": "Fri, 18 Dec 2026 04:48:49 GMT"
+      },
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90eDBsa3NqVzk3Ymo4cE5hXzctUm5rNktwM3JOY0ROSUdCZUZWTW44TWFWblV1ZnR3MXJ3OUNVajhwVVppY2EzMGY2VEpuakhtZktSSzYxQnBRSS1XX04zWkFKSlkxQkE?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 04:48:49 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "062040-수주-db1c364c-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-19",
@@ -18587,6 +18592,126 @@
     ],
     "source_count": 1,
     "id": "003670-수주-405b5874-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 텍사스 투자 확대에 월가가 주목한 장비주 4곳 - 글로벌이코노믹",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeW5JR0RTZFNOWUZXOXFjM0ZGSHR3SzJKNDN6M0x0ekVXczlrSGs3NlN3dzZENHE4dDNDUUFlSWtDM2RPLWtGZmVmczVqeUkweGZCWE1FanIzZUJNUmg4VkN1MUFuRzgzWFB6NWpQZ3QtVER4cnlra2hsLXB5UUk4YXJR?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 19:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-24cb5950-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "HK이노엔",
+    "stock_code": "195940",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "HK이노엔 곽달원 대표(오른쪽)와 카카오헬스케어 황희 대표가 연속혈당측정기(CGM) '덱스콤 G7'의 국내 공급·판매 계약을 체결했다. (사진=HK이노엔) - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi-glBVV95cUxPMGZSOWJMQjJKUVFnNkZfQWVEN2ZoWjczYmZ1MW9iYUNLNm1YUlVvYmRleXRPX3hObXpEWjBnWFpxM0pFUEhhdTRiNmVvMVp3V093NFNBdFp6ZUJWNzlneFROSnprMEVVOFcyb3hyd0NielN1X1o3bF9qN3BfaHpuRGc0SWk0UkRXWHFuTkpNQU1ZcUZ1ZGhuTHZ6M0xqbGczbjFHSTlGZkFlOFEyVnJZVHlmMzAxaTloUWJ1dV9QRUxjdXk4eGlmdExtdHhLSHQ3ZWs4Q1dGT05IX09SSVlTNVZvMWd0Z2dTamQ0MHJ6QW1aS1JNV2JDMDd1Z0ljQTRnV3pKallzeWlsUHJVd0JacEZJMzlWNzEycjAxR0JYNk95YXZ5cENsaGtpOTJvZ3NrMXRBNmxQUFZPZUUzaC1nU0dmVkhlTFVGa2xQbUxHYjE1WVBwWGhsRjM1YzJRMVRvVm1FTG83anpLR2ZFbHdqRGszeGFBbmdHUC1kZEp0bDdxeEpMdDFkRzhWTHdhTzYtVnQwZUZENWcwci1mdnN2bXNLdWE4Y3lreWp1aEptdzI1Q2xVeFZybmZ6ZDhKWElQTkFSN3lZQlFvc2FhYlB0Mjg2MTk3RjlZVlUzRVpmUm9qVnRRZWdleWd6M0ZxM3FVWlZrUzJEby1zN1lJcmtQOXJtMThMbkl5ZmI4Vk1WbERBY2tMbUR3NmtKdUVwRnlNU2h6eTRuOS1kVmwyZHdjSFpjd0h5U0dUbFl3eEZrM2JWbGh1dzVVVk5mcV9PWmtjN3hIeUh1RXhoOGIyd0g1bWZQbVl1cWZCeGVYWHNuTkpMaHN6OGtTZlY1UXhvMkpHYzVaUGw0Z2FTbDdUb3JCZ09BTXoxQVZiTl9ZY2lNVUxReDAzSkVvdGk0dUp6dVc4UUZaandnaF9tbXpncUktczZyZWU3X05DOHpSMV9kenlEMld5c3c3c0Y0VVpvUnJTWXBUTlBKaGZPdE9LdmhUOTFIdlRQRnl0bUdRYjNfNlUwc3NEX243S0dhaUNRT3ZQLTRJMUU2NzhHenNBNnAybnlPNElLXzBJZVRjeWtxLURUQ3hiWmU4Mk5DZkpNN2pZMUp2cUV1ckxlbTludGFmMEhzYnkxNEg0WURHS3lqajVxNzk4aVR0RGdMM2pQZ0h3RGlpaXN6c29pMGtDX3pVYktGUnUwTVg4M1JET245UmJYUEdxenF6Y05sNFBVME5qd1gzLTdLOGVpdW83RFZRY2Z0Nks3c1RVb0JXcnU2YXNMLUsxMVItUHBERnRzcURZWWxvVGxNeEJEUkZuZ2ZESUFrbzFrc1JrS2d0SXJ3RHFMY0F6ZUt3eVItbHZFTENKZDJzSkNLRk1FZHY1dFk5OEZtQjZlX1VmY2pQQnQ0TFZDSFBHV28ya0NMb2hRTVhaSlRiSGs3WVBycDlQdFo2OVo3SC02eFhvR3Ita0xYYlBteDVaR1F4aFdrVFBybDAyNmJkbWtTRUlZVS00aGZxTmJaVjQ4R2FyVXd0bkt4SlZQa0JSdVBzUmpINER6TFliWVpCSmczeXVNcXB1WkhWLUU0aE4tSUNIeG53ZHM1b3lXN1htZGZIeWRsdGlZQ2lCbUhsSjFiUUVPdk8zeTkwN2cyWlp0Zk9GQVJfbFVqYmZvSDhIV3k2aHBoOC1aS1RoNFZ3LVZyOWRudw?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 16:40:12 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "195940-기타-00730fb1-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LG에너지솔루션",
+    "stock_code": "373220",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[ET특징주] LG에너지솔루션, 최대주주 지분 매각에 주가 9% 하락 - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNQnRXdGpJdno3QTFHNlJzR2ZtUnlXQnJTMnhvdndrMDNoUW9jcnhGWms1LXhrdUhlaU05cnBhLVhkUENLRjgwamhLcUZQVkF5STAxY0E2YlYxWExTaUNoNlM0WmszSnFyY3lCV0tkX2tWUzZTMDZqck9HTmFFOW5fVGpUSmdkN0t2dTJCWnVyNjcxcnhUMENLeWNRTnlfUUdIVWdWV19KaWROcnFheXJOdDZScXgyclR6MEU3UkpvODNlTjM5QkVyWFpzaXNTVjJqbUY2QlVpSlVEVy1qb25GdWt2aE5jNlMtb1c4SnNrTHpvbURMUkt6U0c3ZHhjanBOd0R2aXNFVzd3SmsyNGFrZXVFUGVEN2MtbGo3dFpoVVZMOWo1aUVmUUFJdG1QaU9yRXdFYjZYc2RyTmIzS21jdUZNcVBlZ250RFJIUENvdGtYbmdvM1ZVckthc1NxRllGZzRkVnNXOEJmTUxYZGVtblg3bVJhSXF6TWJnY180dkZSOV9NX201WGZFVkRwWm1NMVZrSW9xZ0lfbV93WktrS2ctYU1BUDE4c041dE1nVno3MGlrTjFGcUs1STM5OF96cVZoMm1qNW9lOF9mX0VNTUNEU2RZekVCNXRGUVZDajA4TDk4Q1ZNZDJwRjBZa1ZHUlZYa3F0ZDhoYk40cE9CVkg4X01QZmxFTDhnTGxEUERLbTNXY0FFX2Q2cFdGMDRkdEIyblRla1NUREIyNm4xcGlkcGFxRnFRTTBGRWdQeGc4SlBwZkhGeDN2NlVqS3lpTkl2Q2ZuMGstdDhzbzNoQjRBaUp5YTdkRjFHOHE0Y2VfN3daU29PQlItX09WcmxnOXZPdGZVd2Rac0YwRWtaVENSblF5U0d0VmVTZ2l3eVF1RVQydTQ1TGZGZ1kzR2xjSVpYOVRXMTFiRjlDMnpaU2tJcTc2SWRIUWRzU2VQa2pfaGY4QkMyMXMtVEJaZ0pFRy1VNENTaU13SjlyVGtQejNOTUE1SnA5cmFlT0RXY0tMdXFfM0NN?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 17:24:57 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "373220-기타-8c103e54-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "하이브",
+    "stock_code": "352820",
+    "sector": "화장품·엔터",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[주총] 박지원 하이브 대표 \"SM 주식, 최저 9만3천원까진 적자 아냐\" - 아이뉴스24",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "아이뉴스24",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50SDU4Yzg3U2tJbWVReWkyVDM4akotVFJoTmtuVXRRaHpacTFmRl8wNXB6VUExa29KWEl5MmlXSlZYQXdmNktmUUZNdWhZUzJIX084Wg?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 02:07:10 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "352820-리스크-1ac29048-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "안랩",
+    "stock_code": "053800",
+    "sector": "보안·소프트웨어",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "안랩, 보안 투자 확대 기대에 이틀째 상승…애프터마켓 32만2500원 마감 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tal9BSXFsNlNDRTNOaWsteDBzTm16OVdwVElYMFB3TGtHREZFNWpsbS1ybldMYTNwTWRObVhVdkhGZWFkNFZDQ21NbkdRWHFtY2FqLU00SHdUUnNfaFhlNFhtVTRXaU9n?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 16:02:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "053800-기타-acce2a30-20261219",
     "first_seen": "2026-12-19",
     "last_updated": "2026-12-19",
     "status": "일반",
