@@ -249,10 +249,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=034020",
     "news": {
-      "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
-      "office": "지디넷코리아",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/092/0002450238"
+      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 ...",
+      "office": "매일경제",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/009/0005780057"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/034020/news"
   },
@@ -291,10 +291,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=347850",
     "news": {
-      "title": "화이자와 비만약 계약 해지 추진…디앤디파마텍 새 승부수는[종목e슈...",
+      "title": "이수스페셜티케미컬·계룡건설·디앤디파마텍[하나證 주간추천주]",
       "office": "이데일리",
-      "date": "20261212",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424295"
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427885"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/347850/news"
   },
@@ -305,10 +305,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=263720",
     "news": {
-      "title": "애니플러스, 국내 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작",
-      "office": "조선비즈",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212660"
+      "title": "애니플러스, K웹툰·웹소설 IP로 AI 애니메이션 제작",
+      "office": "지디넷코리아",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/092/0002450251"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/263720/news"
   },
@@ -473,7 +473,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=009150",
     "news": {
-      "title": "삼성전기 신공장 찾은 엔비디아…패지지기판 샘플 투입식",
+      "title": "삼성전기 신공장 찾은 엔비디아…패키지기판 샘플 투입식",
       "office": "아시아경제",
       "date": "20261218",
       "url": "https://n.news.naver.com/mnews/article/277/0005858517"
@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자 초기업노조 상대 법적 대응 잇단 제동…시정신청 '각하·기각...",
-      "office": "아이뉴스24",
+      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 ...",
+      "office": "매일경제",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/031/0001085465"
+      "url": "https://n.news.naver.com/mnews/article/009/0005780057"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -613,10 +613,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=068270",
     "news": {
-      "title": "바이오시밀러 문턱 낮추고 中 견제⋯K바이오, 미국서 기회 넓어지나",
-      "office": "아이뉴스24",
+      "title": "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자...",
+      "office": "연합뉴스",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/031/0001085470"
+      "url": "https://n.news.naver.com/mnews/article/001/0016508847"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/068270/news"
   },
@@ -809,10 +809,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=053800",
     "news": {
-      "title": "코스피 빠질 때 혼자 527% 폭등…안랩에 무슨 일이",
-      "office": "중앙일보",
+      "title": "안철수 '함박 웃음'…해킹사태 수혜주, 안랩 주식가치 1118억→6299억 [...",
+      "office": "디지털데일리",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573704"
+      "url": "https://n.news.naver.com/mnews/article/138/0002252685"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/053800/news"
   },
@@ -1271,10 +1271,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=457190",
     "news": {
-      "title": "딥아이, 화학플랜트 배관 관리에 AI 분석 기술 도입",
-      "office": "전자신문",
-      "date": "20261123",
-      "url": "https://n.news.naver.com/mnews/article/030/0003488669"
+      "title": "이수스페셜티케미컬·계룡건설·디앤디파마텍[하나證 주간추천주]",
+      "office": "이데일리",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427885"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/457190/news"
   },
@@ -1901,10 +1901,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=166090",
     "news": {
-      "title": "유안타증권 \"하나머티리얼즈, 내년 최대 실적 전망…목표가↑\"",
-      "office": "연합뉴스",
-      "date": "20261022",
-      "url": "https://n.news.naver.com/mnews/article/001/0016392890"
+      "title": "디와이피엔에프-하나머티리얼즈, 실리콘 음극재 양산공장 EPC 계약 체...",
+      "office": "동아일보",
+      "date": "20261027",
+      "url": "https://n.news.naver.com/mnews/article/020/0003757916"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/166090/news"
   },
@@ -2251,10 +2251,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "포스코퓨처엠, 글로벌 배터리사와 4209억 규모 음극재 장기 공급계약",
-      "office": "파이낸셜뉴스",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621598"
+      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 ...",
+      "office": "매일경제",
+      "date": "20261219",
+      "url": "https://n.news.naver.com/mnews/article/009/0005780057"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "“항공사, 왜 돈 못 벌었겠나” 버핏 일침으로 본 ‘AI 거품’ 실체",
-      "office": "중앙일보",
+      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 ...",
+      "office": "매일경제",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573714"
+      "url": "https://n.news.naver.com/mnews/article/009/0005780057"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
