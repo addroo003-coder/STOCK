@@ -5081,30 +5081,6 @@
     "stale": false
   },
   {
-    "company": "코스메카코리아",
-    "stock_code": "241710",
-    "sector": "화장품·엔터",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "코스메카코리아, K뷰티 생산 확대에 공급망 재정비…협력사 관리 강화 - 메가경제",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "메가경제",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuckdXaWxBdmZ5RFkta2FIakJIT0h5bDZLQnZjckd4aEFiZ29nTW5neENOUjJKVXh6cHVKNFNEZDNUYm5aQkxEb1lUNW5VM3pwekdHVnZuNUhndFRfNTBMOWdvbkpsbV9KX1VvcFVsbnRIUdIBckFVX3lxTFBuckdXaWxBdmZ5RFkta2FIakJIT0h5bDZLQnZjckd4aEFiZ29nTW5neENOUjJKVXh6cHVKNFNEZDNUYm5aQkxEb1lUNW5VM3pwekdHVnZuNUhndFRfNTBMOWdvbkpsbV9KX1VvcFVsbnRIUQ?oc=5",
-        "pub_date": "Thu, 10 Dec 2026 09:27:54 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "241710-기타-bb0a60e6-20261211",
-    "first_seen": "2026-12-11",
-    "last_updated": "2026-12-11",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "넷마블",
     "stock_code": "251270",
     "sector": "화장품·엔터",
@@ -15787,7 +15763,7 @@
     "source_count": 1,
     "id": "251270-기타-aa83f5be-20261217",
     "first_seen": "2026-12-17",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -16749,7 +16725,7 @@
     "source_count": 3,
     "id": "454910-기타-0ef531a2-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -16821,7 +16797,7 @@
     "source_count": 1,
     "id": "000720-기타-3fc21042-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -17306,7 +17282,7 @@
     "source_count": 1,
     "id": "009150-실적-6f97d9d4-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -17529,9 +17505,14 @@
         "press": "이투데이",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ka3JVNlRZTlp2UzFqTFNuT2pHeUhoTXpHSnd6cWgzREczdmE4eGlsZjV3Mkp0WENWbERsdmQ4aGV5MFVpb3QxOS1lZnZXUTc4ZDRlVg?oc=5",
         "pub_date": "Fri, 18 Dec 2026 04:36:00 GMT"
+      },
+      {
+        "press": "테크월드",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14aER6SHlWd3hXUlAtN0NUT2JNSWg2bGYxQ0IzWkl2RDNBYTR4VGl2WXhwUDN1WnVkZ0ZWQmFqeXBPY2pqdjdNRU5QVE9DaUxDbHptVHNBQnRWdVR4LTJFTWJMdEs3MWRO?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 02:50:00 GMT"
       }
     ],
-    "source_count": 10,
+    "source_count": 11,
     "id": "454910-증설-e9524f6a-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-19",
@@ -17669,7 +17650,7 @@
     "sector": "원전·SMR",
     "category": "리스크",
     "direction": "부정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "[단독] 기후부, ‘한전KPS 사장 교체’ 소송 항소 취하… 임명 절차 밟기로 - Chosunbiz",
     "source_type": "news",
@@ -17678,9 +17659,14 @@
         "press": "Chosunbiz",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTJrLTg0Wm5rdzBITFNUVnFSWUFtSmhUa2tseElTMzItQjNWUWljZkpkOFItbURSaTUxQ3lKMDlaMjZXU1FoRTlsZ3Jhel9INy1RU2M3cWxLZWZUaGJNOUFSNGZkWExjNXFFZS0ycmFaeGRjQTFXb2NsU2FxVGdCYlhhWTlCRVNPYVHSAZ4BQVVfeXFMTTRaSmJJY3B6ZEY2Z25oaXRHY3NWRXRyeTVXbUJhaW82dG8wZXJIOEc2UTNnWlc5R3pjbTZCQmt2ZkRnbnNwOW02R3BXSWZuWkc2cnpZcUQ1N013aE5halpSblM2cFpTREdUUEhLQWtfcWI1Nmx0SlZSNTQ5c2M2Q2RvYTdSNDBtY0l0ckh5UzhURVdWa3F0MTAzRkJBT0E?oc=5",
         "pub_date": "Fri, 18 Dec 2026 03:36:00 GMT"
+      },
+      {
+        "press": "새한일보",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nZmNkWTA0OEhIaGJtaU9vZmN0TVJEUExMSFB3Q1Z4SnNoc1VpMTZCd3U5ZnFXcXU1aDJGdS1naE9aTTNXMU5ldHdXN3hXN0FTSlAwTWhHVjFfcnFfYUFvaEVxd0RUTnM?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 05:29:19 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "051600-리스크-48f82ac1-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-19",
@@ -17827,12 +17813,17 @@
         "press": "MEDI:GATE NEWS",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VYk9qczRlb21BLUUtVzBGbEtLdE5nckZhQ0dGcFpoUENZRTFvMmM4LWVHSVh0Z1k2TUp5SnowbW1ucXBuaGVtdzVLdm9YQ3BDcjJ4bk9DQQ?oc=5",
         "pub_date": "Thu, 17 Dec 2026 17:31:00 GMT"
+      },
+      {
+        "press": "Naver Blog",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlVRFFmVDhjU2ptcFQwcWl3V1dNSVVfSXVVOHNwcUdaT1JnWGZoS3pKQkY0MEUwSmlEZGZaWFBzN1AxYUFnTmZUQ043cjlCSlN4MmNLYk5MSC1DVmh0bjhtZWcyejVGUXI3RHptaHJBVkJ2Vk9ma0NjR2JYSGRxMllETWIwUzBRb01zUk5TSQ?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 22:07:21 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "195940-기타-84bdd49e-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -18328,7 +18319,7 @@
     "source_count": 1,
     "id": "000100-기타-77f7c35e-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -18519,6 +18510,78 @@
     ],
     "source_count": 1,
     "id": "365340-기타-c3299fa5-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "미디어원",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNKdVJHTEdmUEQ4Q2M1dE52NnNVdnBJTEhHenY5WWtxMVFjRUctcjZUU182OHp0ZGhRbHZabGdKcFhjdGhIaF9xRmhuMjNlcHo1dDdsMHkyVnpnai1pc3JYUWVvUmhGNldNQ3M2WE0tVlZYYmhfZFFiUHAzdGNDWmhyNHc4dFBrX0xoZTJfc3BtOG9q?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 05:34:38 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-실적-b4c10ea2-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "디앤디파마텍",
+    "stock_code": "347850",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "디앤디파마텍, 화이자 계약 스스로 해지…경구용 비만약 기술 회수 - 바이오북미디어",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "바이오북미디어",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfOHJxZWtROTNnczU2MkkzZ0hwSHFXTUY3WUJ4elpaeC1laTJqZmN3QXFVcUVMR09DNXp1TG9CY3JoWHRrekVLU1htdXRvM205bTBTUjZ3?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 00:37:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "347850-기타-265c77a7-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "포스코퓨처엠",
+    "stock_code": "003670",
+    "sector": "이차전지·ESS",
+    "category": "수주",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심사업으로 육성\" - 녹색경제신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "녹색경제신문",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55QUhXajc0RzNXMUlyQmg2U3hLVVNpdlhiZklkMlc4ekp1Mm1WYlN5NVVaWUJWd3hLeGwwdmtlbzlSS2l2eWtKS1BDOTg3b3drb3lrdHRvZUFDU1hiTUlram44ZVYzcnRD?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 04:15:59 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "003670-수주-405b5874-20261219",
     "first_seen": "2026-12-19",
     "last_updated": "2026-12-19",
     "status": "일반",
