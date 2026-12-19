@@ -291,10 +291,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=347850",
     "news": {
-      "title": "먹는 비만약 내놓고 주사제 남긴 화이자…디앤디파마텍의 다음 수는",
+      "title": "이수스페셜티케미컬·계룡건설·디앤디파마텍[하나證 주간추천주]",
       "office": "이데일리",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427882"
+      "url": "https://n.news.naver.com/mnews/article/018/0006427885"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/347850/news"
   },
@@ -1187,10 +1187,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=104830",
     "news": {
-      "title": "원익머트리얼즈, 3분기 영업익 203억…전년비 43.7% ↑",
-      "office": "헤럴드경제",
-      "date": "20261109",
-      "url": "https://n.news.naver.com/mnews/article/016/0002720927"
+      "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원",
+      "office": "지디넷코리아",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/092/0002450272"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/104830/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "美 무역적자 압박에 삼성·SK 투자 부각…알래스카 LNG는 신중",
-      "office": "데일리안",
-      "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/119/0003168330"
+      "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원",
+      "office": "지디넷코리아",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/092/0002450272"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
