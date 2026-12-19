@@ -16778,7 +16778,7 @@
     "source_count": 1,
     "id": "000720-기타-9b3db76c-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "일반",
     "stale": false
   },
@@ -18712,6 +18712,30 @@
     ],
     "source_count": 1,
     "id": "053800-기타-acce2a30-20261219",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "두아 리파 1500만달러 소송…미 법원, 삼성전자 기각신청 기각 - 센머니",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "센머니",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05WGM0cUpQeHEtTDJ4ZHRzTFFfRkd5YjJRelQ0TWNVcWFtVElzYzdpRWZxX0lPZ0dfTWdYcUJ4RlBxSWZOelc5RzZyMjRHcW0tTmk5RkpjRUNHNnNwaEhiUjhidVF4QjBJcTRfRQ?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 18:24:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-리스크-6d93ae33-20261219",
     "first_seen": "2026-12-19",
     "last_updated": "2026-12-19",
     "status": "일반",
