@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "대미투자 ‘선물보따리’ 성 안찬 트럼프…“무역적자” 6차례나 언급",
-      "office": "한겨레",
-      "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/028/0002837735"
+      "title": "삼성전자 출퇴근 편리… 분양가 상한제 적용",
+      "office": "조선일보",
+      "date": "20261221",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016501"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -823,10 +823,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=196170",
     "news": {
-      "title": "비만치료제 기술이전 기대감에 바이오株 들썩…지투지바이오 15%·펩트...",
-      "office": "서울경제",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694407"
+      "title": "국민성장펀드 1호 투자 본격화…GP별 ‘주특기’ 전면에",
+      "office": "헤럴드경제",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739505"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/196170/news"
   },
@@ -2097,10 +2097,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000720",
     "news": {
-      "title": "현대건설, 파푸아뉴기니 LNG 생산시설 수주…연 600만 톤 규모",
-      "office": "TV조선",
+      "title": "현대건설, 파푸아뉴기니서 2조원 규모 ‘LNG 플랜트’ 수주",
+      "office": "경향신문",
       "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/448/0000658576"
+      "url": "https://n.news.naver.com/mnews/article/032/0003490123"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000720/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "중국 데이터센터 메모리 주문 취소에도…전문가 \"AI 수요는 여전히 탄...",
+      "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대...",
       "office": "뉴시스",
-      "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/003/0014395177"
+      "date": "20261221",
+      "url": "https://n.news.naver.com/mnews/article/003/0014395235"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
