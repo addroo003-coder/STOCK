@@ -249,10 +249,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=034020",
     "news": {
-      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 ...",
-      "office": "매일경제",
-      "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/009/0005780057"
+      "title": "AI 전력난 속 미국 원전 수요 급증…한국 기자재 업체 공급망 진출 기...",
+      "office": "데일리안",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168380"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/034020/news"
   },
@@ -347,10 +347,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=108490",
     "news": {
-      "title": "서울대, LG와 '로봇 연구소' 세운다",
-      "office": "한국경제",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367488"
+      "title": "로보티즈, CES서 K휴머노이드 경쟁력 알린다",
+      "office": "이데일리",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/018/0006428135"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/108490/news"
   },
@@ -473,10 +473,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=009150",
     "news": {
-      "title": "삼성전기 신공장 찾은 엔비디아…패키지기판 샘플 투입식",
-      "office": "아시아경제",
+      "title": "삼성전기, 엔비디아 루빈 기판 샘플 발주…내년 하반기 양산",
+      "office": "디지털타임스",
       "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858517"
+      "url": "https://n.news.naver.com/mnews/article/029/0003065232"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/009150/news"
   },
@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A ...",
-      "office": "헤럴드경제",
+      "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신제품 공개",
+      "office": "아이뉴스24",
       "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/016/0002739330"
+      "url": "https://n.news.naver.com/mnews/article/031/0001085529"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -809,10 +809,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=053800",
     "news": {
-      "title": "안철수 '함박 웃음'…해킹사태 수혜주, 안랩 주식가치 1118억→6299억 [...",
-      "office": "디지털데일리",
-      "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252685"
+      "title": "'안철수 테마주'에서 '해킹 수혜주'로…안랩, 사상 첫 30만원 돌파[급...",
+      "office": "뉴시스",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/003/0014394576"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/053800/news"
   },
@@ -1285,10 +1285,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=007660",
     "news": {
-      "title": "제이오, 이수페타시스 인수 무산 소송 1심 승소…계약금 반환 청구 기...",
+      "title": "[마켓인]한기평, 이수페타시스 등급전망 '긍정적' 상향…AI 호황에 실...",
       "office": "이데일리",
-      "date": "20261217",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427049"
+      "date": "20261210",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423449"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/007660/news"
   },
@@ -1971,10 +1971,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=047810",
     "news": {
-      "title": "KAI, KF-21 체계개발사업 원가정산 완료…6조6785억원 확정",
-      "office": "디지털데일리",
-      "date": "20261217",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252527"
+      "title": "KAI, KF-21 개발비 1.2조 감액 확정…매출은 '그대로'",
+      "office": "블로터",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/293/0000095102"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/047810/news"
   },
@@ -2083,10 +2083,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=012450",
     "news": {
-      "title": "軍 '로봇개' 입찰 3파전 예고…라이온로보틱스, 현대로템·LIG에 도전장",
-      "office": "아이뉴스24",
+      "title": "KAI, KF-21 개발비 1.2조 감액 확정…매출은 '그대로'",
+      "office": "블로터",
       "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/031/0001085510"
+      "url": "https://n.news.naver.com/mnews/article/293/0000095102"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/012450/news"
   },
@@ -2097,10 +2097,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000720",
     "news": {
-      "title": "현대건설, 파푸아뉴기니서 2조1409억원 규모 LNG 플랜트 수주",
-      "office": "디지털데일리",
-      "date": "20261218",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252662"
+      "title": "현대건설, 파푸아서 2.1조 LNG 수주…연 600만t 생산기지 짓는다",
+      "office": "조세일보",
+      "date": "20261220",
+      "url": "https://n.news.naver.com/mnews/article/123/0002396562"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000720/news"
   },
@@ -2251,10 +2251,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "[2026결산/배터리] EV 보릿고개 뚫은 '북미 ESS' 승부수… K-배터리 3사...",
-      "office": "디지털데일리",
+      "title": "해킹 비용, 과징금의 6배…배당주 투자 때도 ‘보안 리스크’ 살펴야",
+      "office": "세계일보",
       "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252713"
+      "url": "https://n.news.naver.com/mnews/article/022/0004184390"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "AI 불확실성에 지수·대형주는 내렸는데…'순환매'에 웃은 중소형주",
-      "office": "연합뉴스",
+      "title": "늘어난 실적에 배당도 커진다...연말 배당투자 기대감 '솔솔'",
+      "office": "머니투데이",
       "date": "20261220",
-      "url": "https://n.news.naver.com/mnews/article/001/0016509331"
+      "url": "https://n.news.naver.com/mnews/article/008/0005457782"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
