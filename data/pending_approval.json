@@ -2436,30 +2436,6 @@
     "stale": false
   },
   {
-    "company": "HPSP",
-    "stock_code": "403870",
-    "sector": "AI 반도체",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "HPSP 최대주주 히트2025홀딩스, 주식담보 계약…담보 실행 땐 지분 20.41%→0% - www.numbers.co.kr",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "www.numbers.co.kr",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wVWxFUm5DLTM1WmFmMzRpWjRRSkpIeVlIWkNjRlZiMU0tdnp1cjhCakM4U25zcEtyQTlCb3JvaGhzOVY4U3JMcWpzMVQ0Vms5cy11SGUwOXV5c0hZUDBUeWxqdXRxMVM5Z2Fz?oc=5",
-        "pub_date": "Mon, 30 Nov 2026 05:09:02 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "403870-기타-2fa00be7-20261130",
-    "first_seen": "2026-11-30",
-    "last_updated": "2026-12-01",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "SNT에너지",
     "stock_code": "100840",
     "sector": "전기·전력",
@@ -6979,7 +6955,7 @@
     "source_count": 22,
     "id": "096770-기타-ecd1a5fe-20261214",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -15453,9 +15429,14 @@
         "press": "SK hynix",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4NDRWa1lBdkhLTWY5LXZNMnNZMlFFY3FCVVBxX3A4WmUzSGVZVVM3RmRxbzRVSjhnMUJnVDl1M3RmLWpuWFF0NHNlX3hjU0xqTG9SZE5tTlVFZTZoV0VNWmI1SXJMb2RuZ1ltMDh3TQ?oc=5",
         "pub_date": "Fri, 18 Dec 2026 04:18:25 GMT"
+      },
+      {
+        "press": "충북일보",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MU1N2c253cDNhaVdtWENRa3VRa2hoYy1MaEE0ZklBbDRRR25tRnB3YU5qd3pFTjVyTGxkLXpLcHlQX2tWd0ktR3BPRDhpdWkxZEJhNDltblZXXzVIdlpNckpR?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 06:06:41 GMT"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "id": "000660-기타-83dd3cfd-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-20",
@@ -15801,9 +15782,14 @@
         "press": "이투데이",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ka3JVNlRZTlp2UzFqTFNuT2pHeUhoTXpHSnd6cWgzREczdmE4eGlsZjV3Mkp0WENWbERsdmQ4aGV5MFVpb3QxOS1lZnZXUTc4ZDRlVg?oc=5",
         "pub_date": "Fri, 18 Dec 2026 04:36:00 GMT"
+      },
+      {
+        "press": "뉴스락",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMXh3U2o1akk3RlNxMG5VX3ExUGVDeHZ1YVhLZXc1WXVhTVJibzUtc2xDaHJxWkdTOEdYSE1WN18tYUJkcGd1VzctU2RWN1JtemZjRTg3ZWV6QmdHQkJHRVhyaFV6Y2dueEVWYw?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 07:31:00 GMT"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "id": "454910-기타-0ef531a2-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-20",
@@ -16625,7 +16611,7 @@
     "source_count": 1,
     "id": "454910-증설-f5e2dcf3-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -16957,12 +16943,22 @@
         "press": "아시아투데이",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMjBPVm9kQ09YdUVXSnBDdGlaUlJEOEMxcmQ2dXBNY2hMeV9reGN6OFQ0ZWVCLWZIa0s1aHNpSGJOTTBsLWZPZzM4Ym51WklMZy0teWlIVzd3bFIzNUdzQ2daVVAyYjdkXzVwVGZR?oc=5",
         "pub_date": "Fri, 18 Dec 2026 08:45:56 GMT"
+      },
+      {
+        "press": "대경일보",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVkY2aUJhQWRFNk1rNEwxdzN3Tk1CbjZiY3BxVENLc01ZdjZ1TGVBX0RVNjVadGpzLTZqVWZWaHV2Z2JjUXNPVHBrakJHRWN5V1pfdEo3U0ZzcGljVWpuQ3BiM09iQ1k5?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 05:45:06 GMT"
+      },
+      {
+        "press": "지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtZEJ2b0gwa3QtX1JZaWJBc1Qwb0tBQldUVkRZdFZJdHJGWGVSODM2QnkzMG5XYjlTbTFXWmJhU3lvd3dxREVqNjVUSkVkVjR1OWFxYlN3?oc=5",
+        "pub_date": "Fri, 18 Dec 2026 09:17:38 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 4,
     "id": "003670-수주-30605ddf-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -17226,7 +17222,7 @@
     "source_count": 1,
     "id": "006400-리스크-e34dabd8-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -17765,7 +17761,7 @@
     "source_count": 1,
     "id": "352820-리스크-1ac29048-20261219",
     "first_seen": "2026-12-19",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -18028,6 +18024,102 @@
     ],
     "source_count": 1,
     "id": "068270-리스크-6f9855ef-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "안성시, SK하이닉스 방류수 상생협약 체결…고삼저수지 우회관로 설치 - 신아일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "신아일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvWE4tdm9zc2RWa3lpeXhMMTE4NGVmWlBDWkRDQTFoS3FycUh2b2w5UzZlQ2pDN2JsbG9QcjRxYmF5US1oOFU2Rkl3ck82OWlIRGxoa001RUpoWE9kX1hnZXFjX29Td203Q2ljMDZBdVM?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 03:21:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-ba78b453-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "두산로보틱스",
+    "stock_code": "454910",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "우리금융캐피탈-두산로보틱스, 업무협약 체결 - BI KOREA",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "BI KOREA",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xTXNIaWJ6cHBWLVVnWUVBdkQyQ2Nndmx4c2ZXOGF3WnRmbm5HVnZPVUZGRE1mMFR5eHpNbnlfTWU1eWJ4V0plUjhNbjRDR1RxLVU3YmNNcF9LeGF6emVHcF95OWgzWW8?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 03:16:14 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "454910-기타-409edc8e-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "현대건설",
+    "stock_code": "000720",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "현대건설, 파푸아뉴기지 LNG 2.1조 계약 체결 - 경향신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdno2LTdxbHJlZkNtUVFHTUJqY3kxTDYzNTZMWDVsSmhhcnlWT2FVaUZrT3UxTWFQX25La3BodGhRWVZpVUx4UWlBeV9KbmZYOGR6ODNUSF9Id9IBX0FVX3lxTE1IWXdWZk5Ud0xhVGNfeFl3RUE1YW1KcU9QRmF6NHpxTjBBWGNuZnFhSmVrUThWUXV2bW81QlkxQldaUHhJVVFaaUw5MWZWUHBnWXFBS2tOaldqUzZWejNn?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 05:17:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000720-기타-ebe87a5c-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "현대건설",
+    "stock_code": "000720",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "현대건설, 파푸아뉴기니 초대형 LNG 다운스트림 본계약 체결 - 뉴스핌",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSlNXWlRrZmF5YnZWWHNQV0dkejZhVTN0Wm4ta0E1V2tWQ2Y1T2tqZm1CdUxtYzVGbXYzbVNGYS1IcEpnX25yS2UzejdQcjNndzJ5cmhHamtudm9W?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 01:49:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000720-기타-bb4bbcbc-20261220",
     "first_seen": "2026-12-20",
     "last_updated": "2026-12-20",
     "status": "일반",
