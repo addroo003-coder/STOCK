@@ -4071,30 +4071,6 @@
     "stale": false
   },
   {
-    "company": "코스메카코리아",
-    "stock_code": "241710",
-    "sector": "화장품·엔터",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "코스메카코리아, 조현석 6만6067주 담보계약 변경…최대주주 측 지분 38.95% - 파이낸스투데이",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BdWg0TlpkWGNKYVltUDQtRGVzV3BYRDR6WmRsUDRpc1hnNW5oRXdsZENqSHdVYU44SDdOemIyazJhZVhSTWNpcmZKZldra2VhZjNOc2syTVRLX0IxYXppVUV4QUVHT0VNNGYtdQ?oc=5",
-        "pub_date": "Thu, 10 Dec 2026 02:11:42 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "241710-기타-eb517522-20261210",
-    "first_seen": "2026-12-10",
-    "last_updated": "2026-12-11",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "하이브",
     "stock_code": "352820",
     "sector": "화장품·엔터",
@@ -16272,9 +16248,14 @@
         "press": "한겨레",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKYUJGd09uN21wWHlBcVU1OTloUkwxeVppNFkzSWE5aWFpV1FEX0NmYmNiYURYTUlVN1h5WjZfXzFSMU5hYWpTd1JyMm5pb3I4alFHWVF4WWtubk1VZDhSdDdZdlk3X21LNlE?oc=5",
         "pub_date": "Fri, 18 Dec 2026 05:18:00 GMT"
+      },
+      {
+        "press": "산경일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54S2ZjTEFvY3VLQWR2ZWFabnlVelNtSGp0RjFqVHpDQnc0Sm4wZWZsekt1Z0hESzdlejdVRGwwc2VYNkxVNnBtb2ZsZi1oTDNEaXZONklfZVhBRl9SMGdmV0F0NDFlUTR6ZDh6WTJEUjQ?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 05:26:16 GMT"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "id": "000660-정책-18156548-20261218",
     "first_seen": "2026-12-18",
     "last_updated": "2026-12-20",
@@ -16359,7 +16340,7 @@
     "sector": "AI 반도체",
     "category": "실적",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "삼성전기, 4분기 사상 최대 실적 전망…목표가 190만원 - 파이낸셜뉴스",
     "source_type": "news",
@@ -16368,12 +16349,17 @@
         "press": "파이낸셜뉴스",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJc1F4YUtKcHB0SllHWG9OWEdVaU0yQzljVXZpd2hsWE8zNzlXUzFGNVZMdUw0eWdacDhiZDlnZzMySlNKTnNweFlIS3d1d3JZejVTOHBvQzE3dw?oc=5",
         "pub_date": "Fri, 18 Dec 2026 00:15:53 GMT"
+      },
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52SS13aldnVFdOVDIwMVJxaF84Y3kwUUR2TDVuYUJwMXBsNEZDalhzYmRkZmxLalJnc0dJNmt3SkRsMXBYQVJDcWh4VHNuWjYxM3M0OVc2d3JKY19zQTRWSW9DcHB5elJxZDNxS2NHdzBaWlHSAXdBVV95cUxNb3pEQWdxYndqSC1veGNJbXJNakp5eWxuTVN1XzFncXJYRlRkYk1KanlnanRPRGpzeGd3dmVZcWZzVTBNQ1JGcS0tMWZYZmkyVm42WU54dGJNU2xOMlFfamJGNUpneTlmRUVCQmxZdzVlU1lxMnE5aw?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 15:10:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "009150-실적-36b47f43-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -18068,9 +18054,14 @@
         "press": "BI KOREA",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xTXNIaWJ6cHBWLVVnWUVBdkQyQ2Nndmx4c2ZXOGF3WnRmbm5HVnZPVUZGRE1mMFR5eHpNbnlfTWU1eWJ4V0plUjhNbjRDR1RxLVU3YmNNcF9LeGF6emVHcF95OWgzWW8?oc=5",
         "pub_date": "Sun, 20 Dec 2026 03:16:14 GMT"
+      },
+      {
+        "press": "BI KOREA",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa0F4eHc1c1psNThLSG1fSTdaSXNzaE5oeXpOcDgwVFFNTlVPMjJQREVnem9Ua2tEeTBaRG1wYkxZdVZlU2xXSWY0Smt2TkxPSFc2dkQtS2VZRkF0alRuXy1pZWk1WE5j?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 03:16:14 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "454910-기타-409edc8e-20261220",
     "first_seen": "2026-12-20",
     "last_updated": "2026-12-20",
@@ -18120,6 +18111,318 @@
     ],
     "source_count": 1,
     "id": "000720-기타-bb4bbcbc-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "증설",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조 - 경향신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01R0ZERXBmODJWU0FkNV9jVW5LOVZXTHpXNnNZSkJHZWI1ekI4c2RXck9lOVZJNkhzZGpBTFprNEdubzdMVktWbjI1U1RKZEk4NDdYZVhvQkpfQdIBX0FVX3lxTFBGMmx4WWNSeTB4RG1fNTZ0V2ZFTkRYWk1xTWwtdEVqakJMOGNNY3d6eFVYUTZrM3Q2RmE5bXgzZnZ0R2xEdnlaZkNnSkk1SHRrN3BvOVBjM3FGRFNzdmZR?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 07:36:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-증설-00deb712-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스 목표가 110만원 낮춘 월가…역대급 실적에도 주가 불안한 이유 - 데일리25",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jQ0RabkxzeXl1ajJaejJTYmFSYlJydXBNN2pYUUVETllpbnpqa1laU1BZd29TWjdpVFBoMUVWR3FjYldaOWRQUHNtRGN6QWpZTWJIZDZoS2lENVAzQ2h1N0VGWGNSa2ItTjdVTUt3?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 16:15:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-실적-e34ae68f-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[기획 연재] 메모리 호황의 수명을 묻다 ① 최대 이익 낸 SK하이닉스, 주가는 고점서 58% 하락…월가가 보는 건 2028년 - 글로벌이코노믹",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGMyeEVkSElNWTJMdFg3Yk9qeW1vTmJ3Mnl6bm5jcnJka0FHQlA5THVqQXVOenVZQTZrRkd5T19JMXlUWEZ1Mk5vTUc0MTlkN3hxMFIzc0dvdU1ONklqTnVPc0paVjAzWEZ3dTlSMlBxNkIxMm52ODN3WVRFN3g2Smln?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 18:05:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-e5e66e68-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한미반도체",
+    "stock_code": "042700",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "한미반도체, 애프터마켓서 낙폭 확대…월요일 18만원 회복할까 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hb1lhclBqUGk3R3F0U0xnbmJnVENSX2FQQ3ppUkhoN0t4UDFPYnVNS29MekdTZEg0WmFWVktVUmxQeW9BSWZma1dDTFR6R3VGSjdOM1BFQ0FQbGhlSndaak9iSWQ4b0pY?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 08:05:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "042700-기타-20672839-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "stock_code": "267260",
+    "sector": "전기·전력",
+    "category": "수주",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "북미 수주 신기록에 5919억원 추가 투자…HD현대일렉트릭의 자신감 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0bjNUWm4xWEY3b2Fjcy1RTUNzS0xrWDJhVmpfMXhvdU5rTUhiSkZIRGlfVTFpb3ZzX1JRU1VuLWtER3dZY3J3eU5YeHBrRHlMeUV4RzgzcGdpVURsTl9CUmROdU1xR1dPdHFmZFZoOUpJZVXSAXdBVV95cUxPRFloMTF0X0R3dTZONVRpai11UVU1b3p1UTc0ZENFemU1R1hQMmotb1QtLXJTZjJ3SXp3aXg3QWxuYVNMYUFqQzNMN3RYaDlqaW5WbFNhNHlJdjBaOHQzUVNqTU9ESWM0TW5kemlyNE4ycDVueTF5UQ?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 15:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "267260-수주-379f7f96-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[하도급 #21] 셀트리온 계약서 미발급과 부당한 위탁취소 하도급법 위반 | 소송/집행절차 - 로톡",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "로톡",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5X2tsMDF4MnotWGN1akd5WlgzMUs1S2JJSDJrRWJ1ei1TMGVVSmJZM0RSY2NEZzZnWjdwSWREdWVoekNSWGtfeDBIbm80ZTQ?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 17:31:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-리스크-487ef35d-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "리가켐바이오",
+    "stock_code": "141080",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "리가켐바이오, 0.90% 상승…애프터마켓서 상승 폭 확대 - CBC뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45VzI1UVVTSVE0dlQ5RVJEN09LVnJVNTN3cTJFa2NoME94SDRYRU4yWEd4RjNNaVc1VTRWQkJfS09uS0NoNGFpbW03NnlRZDA1bXd6N2Jnc0M1TDJ3ZlByY1dEZDFseEg2?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 07:35:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "141080-기타-af270e85-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LG에너지솔루션",
+    "stock_code": "373220",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "미국 네바다주 라스베이거스에서 열린 북미 최대 에너지 전시회 'RE+ 2026'에 마련된 LG에너지솔루션 전시 부스에서 글로벌 고객과 관람객들이 회사의 주요 ESS 제품 및 솔루션을 살펴보고 있다. (사진=LG엔솔) - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMizwxBVV95cUxNeXg0aGF4eUpQWnlEbjVnTlNOeTVsRm4xWFI1MVRndlB5VGl3ZTR4SHhjUnBpeGE4S29aLWhpWnJveHhCVW52QTJUSllwamF4R3Q5eVJhMEEyaTBMeW1YVHNXWjF0YjhZSUJZaXdfZmxqakZsazV4UlQwUEJfMVpJZTZWQWpjb2JkSDJXVU9DRE9rSWNRem1GS3dKeFVIZm9fWVhWX3UxZmR6MURSNTRWcFlSWGEwcklzNU9QNmZxZDExUmc0TjRvVXhIMkNodmI4emx1VjdZcXl5a0NCX2ZaQ2x5N0FrTS1DWTlZNGR1U3JPUzZEZG1NNHoxZmc4OHZYZGZZMHFzc0RZTjdBbFBxTVRTMUxBQnp3SE9HZDN5YkI3MEtUc0J2dUt3amV2LWRvdUlwWkJZbGhPempid2hrWWZwNXVfNGVoT1pKNW1XeHZab2VBbVBWamw0a0Y3OXlKcmpJUnk4eW9LcWVrZ2tWeEhKVUtTQng2VU9yTl9zOGd4eXhFdEhKNkZ1Zm41UUdwYzI2T28xQXpUdnJSVXo4LTZzYjF3WFJoV2ZqNWFVUU94ZjhKeWFId3FXbFNHQkJvcWc2eS1VODBOa3JiWmF0cTdFSHgxaDJmcEl4aDNna2JaOVZrTUsxUkZBTDJCVWVpRUozNmZOTk1jR18xUmkwRjA2aEF5U0NMX2xHNVhGdTVnMnREZU5JWEhhM1hfZTJrZ2VBV1dQMHdzS2I1VnVPaG9ad0tRdDdPNzlIbWlJXzNHak5zYUpJMlhSMEVXdjdUeXZDc29saTFTdVNuMHVCUmxmTTBCRVIybDZBODdSVzR5Y1Q1Q2lIOTUtY0haMDRRLTg1TnBQdmYtdnRoS0I2NmozZmthNXYyaXhJYzhxWmk4eTB4R0daSVhITE5tcmRWZF9adUlidE9vMkRGQ0gwZ0otTGlHRUV0NjFsSUQ3MTJqTktwNXA5V2hJSy1jekl5TEtVQnVDMTltSGMzYmkya3J1QmtVbi1mTVRCWjJMWExodHBReEVmOFh3YzFDYm5JY0ltRjVkbTJzSDE1QTdJLWpLV0pOdnk0SS1vUVg3eVlEY01saVNWVXNCNEhpNFowT3VTeDV1MHJwSWJ3QnRhdlBMVmd1UzVITGpKdzV3a2VydUEtYWNKdk04MlRObnlseEdCM0lUQW9rUFQ1REYzZDhUZE44cUtxTlQ3b0xsWEtBaFIxVmltNEJCSTNDUy10cUpfWWh5NEFEalBwYi1xWFRxdXN2RjV3aGgyTmV0QkI2aFNWQW1lcjhEZ1ZaVDZ4Z0MtaUQyQ2dyWVhFMlJMN2diNXk1UzVFZWRrc1FSZ3ZzSVQtRnh0QUJoYUowejl1dkJaOVhVUW5yLVAyUndYQmV6d0JGeHpXTEw2ZXFqQmI0ZFYyemRLZUpFdndMNEc5RjFmcl9oYjZHNDdVZ3FndHZHcU9EbkhkQi1sam5CRFhOcU5XdFo4YXptSzhoV2d6ODJLTTN4S0lkbDVid21EaWdTMGdVZS1yTXBOTU9lS0VjcTljWU00cExCNk1mbVI4OTdkRU5sbnRTZ1F2VVNmQlZQcjBXejFFaGtqZFBLSjVEVnY4X0ozeUk2eWxkbzVSTnV2d1JmYXZqanRDTnQ5TVJfRXZTdmU4SExzS3dEc0NVTkRnNDN6amk5d1FPUnAydTUxenpPeGN5d2pBZEZWSmFqZUNqYzFnay16SDhwTHNKME5YdEd3bVRmdHRrYXQ0bW0wdjlFSlZVdGw0bmVNRVlUMkVQaE1iekxFSjc1VTIyWVlBenkyaTVVS3owa1l5eHBfYUNQQkJLazV5LXJUXzVsOGlGcEVXa2pFb3llZEltVUFnWWNhaF9kY3V2VXBLRVpnclZhVFBfdlVvcm5PN2JuMjd0SGpYeFV1Z182ZnRybXdiZER2S09NWUxVNG5nMGp3UWtBMWxuMkI3Q0EyRm9TY3BOanBWMHdwUVUwUzBFLVJZSGNvN09YMHRieV9wVDhQdEloVWtRU2EwLWRfVlNxV2F3S3ZUckFWUGpaWnJNWDM4cU9PQzNhdUhKenk0Rkd5T2JrMjhFMU5FQnRpWVJhODQzTzBBYWtKMHctOXVLMnIwNHl0NE13SlpFYi0xSUV3b2lOTUFXamVjMjdZ?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 08:06:10 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "373220-기타-b85a9a08-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "천보",
+    "stock_code": "278280",
+    "sector": "이차전지·ESS",
+    "category": "실적",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "적자 늪 빠져나오는 천보…전해질 가격 인상이 실적 반전 이끌까 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mZ194bkdHU0hLWGpwc1RGT0xhV0l1WlY5X0JPcmZablZVcVotWi02NFBFNFJERWlrNUt3WmdhU1N4THNpTWZNb04tVWYzbFkyZnltR0JQSmUybE1xZGYxUWhTYTB4TVlMYWRrMnJjbVBETknSAXdBVV95cUxPZ2hNQ1pzaFA0WWl3TEJTWjBnQm84Q2lLNE5YZVJvRHY4dmJtdFlwUktteHRQMkpidWlqUVZLeXh0U0xrUS1aZ05nZHU3UTM1WUtRQ0hzSF94UFVWZU1KMUZlNXMwU2FCekZSU216TVZfeW9QSGYtdw?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 15:10:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "278280-실적-8f547c3a-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에이피알",
+    "stock_code": "278470",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "에이피알 '메디큐브', 약국 유통 확대 - 어패럴뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "어패럴뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQkRBLVV6ODUwTjlybmloR3lONUR2bWI4Z0QxeFdSZVhEOEo2V2Q1YVpWcllHWklmbWc0c1UzeTROOFNvazRWTl9uVHVBWGFOb3FFVXM0a3YtbGlwakd4U2ZNSmNEMTZzZURMWUZBWjg5RHBvOGc?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 15:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "278470-기타-3ac9c35f-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에이피알",
+    "stock_code": "278470",
+    "sector": "화장품·엔터",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "에이피알은 미국과 유럽 주요 국가 아마존에서 진행한 '블랙프라이데이&사이버먼데이' 프로모션에서 역대 최대 월 매출을 기록했다고 9일 밝혔다. - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMinApBVV95cUxOSnp0MXEtX2Y5Rm0yQWJUNE9mZFZMYzlYVm81VUQtVGowYTRrVlQtRzdmSUFNZmpfWEhDenZqSEdEVUhRN0s0cy1iNm1EUzA2TTB0Zkd4elRyMDdQdGdzdjZnYmY1WlVQdUY4eDV6Vkk4MUFmb0ZwUkdnRVVKNkJhUl8ySTdJSUdVaXFjRGY3U2x0b2ZYMm83TWxJZE5FU05XbmZCd0NhRWVxS3dZNzc5eXIycXZWdHduTmFCV1dlRFFLcGZGWFFmZXc3ekNGYUk2Uks0MTQycng0U0VEQ3JzN2R3TVF6SDNRRFdCOHFPRktVLVpkMGtFLWpKbE8xb3BZcURCcmNkYXFmd3hWQTVVaFhob0ZQb2g2ZFB6ODVnUUVjdHk4REw5TzJhVjVBVWVXdzVmS3BXYzBkeHR2elpsQVcwUDNHOXdEQWVsbWdnRGo1X0E4MjFNTEJScXFsclBSNWZDTHVwTlU5LTZYbk5FVHlqY0hWV2JNb1lOVWl1LVhqZHJwbGd6cVF1dzJvdHZMSmZlZkc3RU1kX0o1LVNVZ0w5V2ZYT0tQNHVPbVZZdGpQN1ZPZlBDNmxTOTNwcFRWMjduSEttcTNyWHU1S2wwSGNJeWtQR20zWDEyVmlVOU5OS3lEaWtTd0VIcld0SkZzdjhmc3JuaGlpN2pvS1ZZbWNneEU1UlRmeTc4d2JyanBtTGRXQ2JZem0tUjhqZ1FCWlFjdGp4SXd3Q1JGblI3eVZrYjVWbjEtbUc4NzdsSlE2dU9QMEd2QVd3ZFA4MnJHWGxGNUFvWThmZll2X1U4aU5iVHVCWVBlV3lSbWw1cjhhVFM4QWl0Mm5lNnJycUNiYXVZcHh4UUdtRWp4eDRrUkRMQUZYQS1hS2NJMXpXWjVKemozXzVoNkFwTTc5a0k0ZndfR0xVTXJIN25Pd1Y2WS1RRjliNXJkUGU4SURFeEhNLVJheExHajM0MXVkeGEwVld5Qk9XSi1FMDViTE5GVURISHZXWTBrcTJpX2RLTXJsZk9ZWkpjaHpPTFI3dndYQ01Sc244REVDS3NGQWd3UHFXdFRsM2hEajdXdWdERzVJZmZ5RXdhbVJEQjJTUDJWTnBMYkZDYWhwM1lyNV9TcGxDQUU4U0p5UFNpMHh0dExucmF5a1VNSXliQzhWNl94dzlJbVRiVU1OMFA4Z3ZoUXBpbUV2ZDBIZGQxSW45VUkySW5PRUNDYUVDQ01WZ3M0REhjT1NhbHZGNFNNOTAxSWllUjVGbHBKaVZqZjVVTEdIRC1NaDctcm1pWHRGMVpNc0hwRjB0WU41Q3NOLVExckZHaDNqWUtITW5SSnNZRlEwR3VaaElDeWppMVRFLVY3STJhOHFqT3BQcUF3SGNlbWZITTFqY2hrYm9GWmJvWXBjSFJiSjVLWGJ6ZWo1enVfYUN5Z00yeFR3VHlxMVAxWGVud0hKS0RIZ3NSRmV3OWQwS2xYSXo5TVY4TTgwTGJwdnU2QjVJeWhid2ktTlRncFZwMmRNYlBVMUhhZktpQUlrd1dXQXJRSXJEQ1Z3bGN4RUJfejhUam5zRVdGWkhDX3pqMHVYbWxFa3AtRW9JQkJkS1hwY3owbVlKUjYya2RGdmNtclRFRmEwNWZHS2tFQzJEUnhSa0xtMnJ3dHV0bFBJN1VoYkNwSVA2VHhVUU1kMjBQMDk2T1NCM0xuQ1JfV3lycDVmR19xdF8zaGdZU3Z5MXNUYzktTjYzaGU?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 06:08:38 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "278470-실적-cf64c3d5-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "크래프톤",
+    "stock_code": "259960",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "크래프톤 '펍지 유나이티드' 흥행 신기록…동시 시청자 200만명 넘어 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd0xMRTlncG5lMU0yUWl4eEZYdmJFbTI2cGVtM1gyV3BZdHo4UVhNcXFNUnUwWDNUQVE0dGp1RjdoUzRYa0dQRzFNMUMta2FSRjZaUjVKa3VsNUxObUFfd1NrUGFSTERvbTBMTVpiZUFrdw?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 13:35:59 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "259960-기타-d22d5988-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "크래프톤",
+    "stock_code": "259960",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성디스플레이는 19일부터 22일까지 부산 벡스코(BEXCO)에서 열리는 국내 최대 게임 전시회 '지스타 2026'에서 CD 프로젝트 레드(CD PROJEKT RED), 크래프톤과 협업해 QD-OLED 게이밍 체험존을 운영한다. - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi3AtBVV95cUxOejU2Q1dMcUxCR3NWbWZqMTB4WkFIemV4d0dXYzdzUjM1R090TVVYUU5zdXUwemh2QUNOdGQ5Q0VsZkJmYl9WVks1RUFlSVdkT3lQNHpJU1RDeFlOWWVZeUZXZHVvOEo3czRGeWh0eGdIU093NG9MVHpMMXJBTE1EMzg2WEtzOXBvVE1NYTVBVzYyR291dkdPZG91eDk3eEVuNnNTSU5rYVI2VXJIcW9zYk5IZllRNTFDOEtQQ3NJTVBiVUlqTGVnRGpJdHF5c2lCUTRMNV9pTnJabzM3UWRCeDUyMENJbXMwbUtMUWI4YlNXMEhrWElQYkNaY0hicU9lMEdjeG54T0tXaFZDUnFDNDNHZDZhVEJPLW1hVUVaOWxqUVVZMjJaYS1FeHJLbmljcmZNM3cxWm5naGlQaTFaQ1lLY1FTbGxTWHNTZjR6SXVCcnNWOFZ4WTRleDZ4NTZRZnFrOVpDSHU3dG5hb0FwTkZnbW5YalZheE5fZ3RrcXc4R2lKVmx6d1NiUzJneDFOaGhyanBsWUxVN3F4U1dNMm81TEhXY1JmQVJRaWpFTmZ3UnpPR19qVzVSSXJDc1lRR3NNWG9GRnhXc2JQLWZvcEMtQmdKVFBQZGoxUXpyZmR5S0NHVUxfXzcwUFdJX3VFdFJPTm5tU2dJYnNrTHBGZjRxeEI3LXpnTmgwZ3dUSUU5T05INUxLR3VvSE1RV1FITVVQOVJhZloyMUtGZkFhcFBkdjJNcTdUT1ZOZm9tSE4ycnlsR0RDOW5mTkpwMGUwdUZWek44bEcwZ0J1LWpVeEdUYkpINWNpaEFVM1drLW5ycjRIemtuNlRucU1WOHJRaGVQMGl5WUE4SlBzNW55WW5yZ1VOa1c2dUtYak5xTDB3ZlQ4SWI2djZKVm4tblFCS0lxNFJpTGYzN3liUFZERl9FUktCYmtTVGdMWVhQalBVd1NueTlGX0lHZ3JOcFo4aTFQNXhfYVo1dXYxX0ZiUVNRMzEtZHREV1FvSUk5Rk9Yanh0aUdZMWEzVGRlU3VmOXZ1azlqYkxTSkVNV3JjckdTdXBodmdOLWVrV2xLRVJXcVMxcFhlM2RUaFVwdUdIeUxMcXFHMHBkN2gxdlQzdGh2V0JDWUpZanhGdWdQVHNSdkJZU1IwRGtxcGExWHhYWVBocXY5VEU1akctdTBUZ2xYLXRWcUtNb2J5T3JJS3RnT2czX29CSDNER2lhUUdUX1ZOMU1Zb052cngtcEFCanlDbldvYnF2LW1uaHBQNEpMZ19jUFBCWEtXYzhwRUVxNHg0QjAwQlZHNDNPTm80enE2S1pkamxXTm5PdEhRMUlrRGQwZVpoZVZ1NEZwX3MtVkE5VHJ0NTh1bmpmaXEyVjJEcDlPNXdGaGhvQkpmNHpHZllHVlhNdTh1cjgyYWd3ZElLdVdubk9wSTFZenhBWUUyTE9qbGNlS1NtZUI0MlhDNGxGZk5vQ19yWmVIMDI0LUI1aVpwMEtBdmFOX2k4QmZ3VHh5eWt2NlMyUl8tSE9QUDNLNFJxRFpmdXNwSFpOWFE0TWllZE1nSlZkeFRsME5rWU9SaEYwYWhoWmw1ck0tSzBLVlZNNkRMY09fRHZ0TWNGWUtnTmZFZnhFSlQzaERuRjJxaXBxSm9WLWJtRFhpNGF2SENScEQwOTQwM0NweDlrcTdzQU9ndld5R0JXRjg5TURmS3ZwdElSa3dpazJRc0lLUllmY3ZJS1hzZU9iVmpITUthWEltU25la2p2YVlFbUxEVmJ1Q2FYZzNKeHNtb1MyUGJ2SUtncG1NOFZVaTgzaU9sbmdUWUZCcU5USXBvZmJwQmtUNjh3RDdZM2oxaWgzR2NfeXhJQUlhckxxTjU1emNhRnpRVWVNcmFXYU02UThfengzbkpBTE1qR200anZwUEQ2aDZPVl9tRWh6a3ZiWXNhLW90bXNlY29iSHBFLVN4V2d5ZkdMVlMxR2IyLXNXZ1hQb2tGV2g?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 07:49:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "259960-기타-8c40be62-20261220",
     "first_seen": "2026-12-20",
     "last_updated": "2026-12-20",
     "status": "일반",
