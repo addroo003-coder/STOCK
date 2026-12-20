@@ -4878,30 +4878,6 @@
     "stale": false
   },
   {
-    "company": "엘앤에프",
-    "stock_code": "066970",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "엘앤에프, 8만원대 올라…북미 ESS용 양극재 공급 확대 추진 - 잡포스트",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "잡포스트",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NS3JsdzhPMHF6dDBOYnFxT05jSHYyRzhEa19CV3g2blJZUnZfT1pTcVYxMl9SSFJ3QzNIOXd1WnBESFhSaFp1elZqX2JTZmFLX0diYWVaMzJjUmR5SXZfQVVKZHZWcEF1azYxRTNZM05Nd9IBckFVX3lxTE1NS3JsdzhPMHF6dDBOYnFxT05jSHYyRzhEa19CV3g2blJZUnZfT1pTcVYxMl9SSFJ3QzNIOXd1WnBESFhSaFp1elZqX2JTZmFLX0diYWVaMzJjUmR5SXZfQVVKZHZWcEF1azYxRTNZM05Ndw?oc=5",
-        "pub_date": "Thu, 10 Dec 2026 05:21:09 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "066970-기타-315e6811-20261211",
-    "first_seen": "2026-12-11",
-    "last_updated": "2026-12-11",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "에스엠",
     "stock_code": "041510",
     "sector": "화장품·엔터",
@@ -15051,7 +15027,7 @@
     "source_count": 2,
     "id": "042700-자본-f7edaea8-20261217",
     "first_seen": "2026-12-17",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -15323,7 +15299,7 @@
     "sector": "AI 반도체",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "SK하이닉스·기획예산처, 탄소제거 산업 육성 맞손… `환경성과 크레딧` 선구매 확대 - 디지털데일리",
     "source_type": "news",
@@ -15332,12 +15308,17 @@
         "press": "디지털데일리",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wVy1PY0p0dzFZaXd3V2VncHBpdWx0QlRPejRFMnhFVExBdFA2bUw3QVNxOE84QUt1dnRndXZrSjI4cExubkFxMnlFeG45aXhkZmt5WTRmTTRveElJanJUSUV3?oc=5",
         "pub_date": "Fri, 18 Dec 2026 03:00:00 GMT"
+      },
+      {
+        "press": "충청일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nM0szRkZyeDRQTTdJY1pXR3VoTm9SeFA2a1dNUVFTSnpHTlYxanBVZnBXQU91MGludV9JUTVfZlpZRjdsTHByVC1Xb0I3TktBMmlxRjM0R2tkeWQyTHgyZmF0eTVNTlZ3ZUwxZHA1Zlc?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 07:44:34 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "000660-기타-06d98d6f-20261218",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-20",
     "status": "일반",
     "stale": false
   },
@@ -18347,9 +18328,14 @@
         "press": "어패럴뉴스",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQkRBLVV6ODUwTjlybmloR3lONUR2bWI4Z0QxeFdSZVhEOEo2V2Q1YVpWcllHWklmbWc0c1UzeTROOFNvazRWTl9uVHVBWGFOb3FFVXM0a3YtbGlwakd4U2ZNSmNEMTZzZURMWUZBWjg5RHBvOGc?oc=5",
         "pub_date": "Sat, 19 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "press": "어패럴뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTlJtaVotQlBYYzZySTM0QXEtZXB5WU40cFg0c09nTlhLbk5Vekd3NkI3d2x3NG9MYTZJRW52a2hCN0l4Zi0tMlgyLUJIWHRMR2FUamxtY1RNTGRUeFhmTDkyLTQ5dHJYdnNiLVNPWU5HN29xcXc?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 15:00:00 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "278470-기타-3ac9c35f-20261220",
     "first_seen": "2026-12-20",
     "last_updated": "2026-12-20",
@@ -18423,6 +18409,222 @@
     ],
     "source_count": 1,
     "id": "259960-기타-8c40be62-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "아산시, 삼성전자 임직원 대상 지역 상권 홍보 확대 - 굿뉴스365",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "굿뉴스365",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSV2VXSnZ0cEx6ZGdrWWxLMWF4WkJpZXdFaVQyc2xVMTNBR2JiV20wOGRCZE1qV1ZEUGZfTGVIQnR2cWtlSldvMHQ4WWJ2LWRkemNHMWxMbWx4M21ic2dfTFlKYUo2QU5uQWwtdGs1WUlSOHZkd1E?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 19:42:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-d07af9f7-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "증설",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자·SK하이닉스, '120조원대 반도체 투자 드라이브'…내년에도 설비투자 확대 예고 - www.cwn.kr",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "www.cwn.kr",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2V0NvZVJDTUVDeTk5NGNrZEdVSk1JOXVhTlVjODlWZERCdWEteC1UeUlPYnlCMGZGR3dHYlRMOUFkaEk1VzdWRXk2b2haSkhaUVYxclh5eHZ2M214M2dSdWR3?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 21:21:26 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-증설-6172bdca-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "기술 나누고 인재 키운다…LS그룹, 계열사별 상생협력 확대 [상생경영] - 이투데이",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "이투데이",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1COHdxNWN2SGdfUjhQQk4xLXBaa3JFaG5fbkxBa1ByLTJnZUNqYkI1amk5T09feFlfMlVhTmE5STZUUFhvUy1oenBTZS10aF81XzN3Rw?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 20:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006260-기타-37b5d02d-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LS, 에식스솔루션즈 상장 철회…\"소액주주 목소리 경청\" - 아이뉴스24",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "아이뉴스24",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iRzhFeFlNTlNCRGZQbWNSV250Zm5CeXhDb1lyNzlaSFZuLWJ6RHRFVkFpWEZBXy14bVlnRmRMVlRYLUt1d0d5QTdzaUIxZ3FMZk1mQQ?oc=5",
+        "pub_date": "Sat, 19 Dec 2026 21:31:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006260-기타-e999ed71-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "두산에너빌리티",
+    "stock_code": "034020",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "29일 창원 본사에서 열린 계약 체결식에서 뉴스케일파워 칼 피셔 COO(사진 오른쪽)와 두산에너빌리티 김종두 사장이 기념 촬영하고 있다. 두산에너빌리티 제공 - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi6wpBVV95cUxPbHN3ODZCTHpPWjEzZWVpWVFfNVllX3BacnY0eWNaTXp1OTRNNlhyZDhnajNjaHgtYmt5UXlrMXJyaUc5SUZEWkUzdzluM3NHRkdUSWFMSFhkUzBhQzUwMW45TTNOOHRoUjdSMTlOYnBOa2d2dE96bFgwRUotZHl4VUFnXy1xc19HUkwwZDhWZ0xicmJVRUgtZEJBSTRROVk2dHRLUVBGZ3NLOTZzeWpsSTNDTmdWVzJxTmd1dlhSRUdtdmdZbUxfMS1mR2wtSmNOWDVaU21zU1BJbG9JcTRqdVRLZlQ2OEtPd1hiNGkycnE2V0dqUDZGVWFDRExpajZGbXN1Ty12MFZvTXd0S0NxeWFqQ2tlcnVJY0pKeHctUG1EWXV1bXdFMmp4QWstNW1xWS1pNl84dTVseEIxcmlTYUdwNFdyNFZ6N0NoRGQ0SGdEMV9TRklCUjJIVXhnOW0xcGp5Nms2c1lWandPR280cWNxMEI1MHdOTERSWmNoekIzOWZ5UUNxb1dCNHJiQ2pmWm90RW10RU9ON21DSzBJS19ZUTZ3Tmh6N1ZMV3lFQzBQQVRta1NoUmR5Y0hCSWRpU0ozeElDUWxsMUxid1NWRWJQZzRqbUxLaUJPODBoamJmWDM5djRRdkdQT01kVTRUZUdvNVhiNlQ0M3E4RER3OUU0TGtwX3FIaUFvalRlaVBTRHBTa2FFdkNxOTVDekR2dmNDd0JaWVRqX1FBczVLTlFkRDd6S2pqLVJ1b1g2SF9jbUVYd1M4U3cwZlVnMzhCc0ZyUlExNW1GZ1VDdmJGaHI3Zm5oSGc4NmpOMU5ONzA2MHpUdU1JaG5KaktQTmFmLXZhMHBURm1tUUdWZ203dXVPRU9RZmNldldQRktCUzk4d3BZbkgxQU5uck9IR21ldHdkcTVtQXF6aU9BM09haFB3aFcxNngzOEpybkZLLUsyZWVBUk51dm5Kc25HandOWmE2WmlLRDF4NWswQ3YtWk14bGtib0w2ekd2ZHdMZk00OEs3dlBXUDFPNDJpUDItaVMzMnJqQlBQbDdnUVFtaWlfQzA4VDZPbThXaTJULUx3eGhXRmlyNU93MFFWU2dIUzBBZmlxTXdscTBjZkx6c3dKVUJHTFJxSU9naFU0eWR1VFZyTk9DT2QtaXl4R2ZyZDJUUlk2YklXbE1JRk5WWXFPTW5QbnlVbmwwXy14VVhOdVdKcUVhSjI3OER0MGd5NkcxUFJaXzlqcmFrVlBoNk1zbU5zN216dUV2ZXVzOTdlM1F1b2lwTDBySkZzOFlQeXY1T3A5eWpERlc3czlhZzBXeDlsM2M1emVFTkVSb0xueHRpYzNnSVVQaUhqTHlyaUpwR1dhTGZPM0pQTGg4dkw3TjNSQl9vLV9FVl9aRk5sTEc3d1hNa0Z3eXMxYUpnbEVRLUVRTS1ycER2OHBFUlhEREVpWGphMTB2c0F3cVVGVkNWSHhuX0ctZTV0R0duUzVlOVBfWEZSSlBCWFNvcGt2c0FlS3Qwbm5uQlZmR3lGN1lQbmZTdklRRXVaSFM4VWlFVVdGOWhsejZKaHpYSVNnVW40aG9pelhMVHIzeTZHOGd4ZmNWUURNcG9aNnJHWnRudm5zOUpXVDJJNnFBRnBDRVJWa2tVR3dEcjFiODFOb1lGSmdyOW4xYndFMTFDT254MHdCendPdTF5XzFYQVh6RUhqeFlQaGprVlNUSndiZXF1UUhxaU5wb2dSbWZnT2J5YlI2a3FLd295dllfTDZBSjBQQjQwUy1GcmlLMW51a0hzMFE0YmxPbHVqZ0tDdVpsTlJsWWZISGpCQ1pZQ05QdWZDSHpNemhr?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 07:32:06 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "034020-기타-06eb1825-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "셀트리온은 중국 장쑤성 쑤저우공업원구(SIP)에 위치한 바이오 클러스터 바이오베이(BioBAY)에서 '셀트리온(중국)오픈이노베이션센터' 현판식과 셀트리온-SIP 업무협약 체결식을 27일 열었다. (사진 왼쪽부터) 셀트리온 장소용 이사, 권기성 수석부사장, 서진석 대표, - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMigBRBVV95cUxQWThBdTNSWERLSmdDVE0wd1I3SmFWRWxYTlVzSjlrdFo1Y21hQlJqUHZid0pnZXQ0akRfMXdPT1dhcUg4aWNZNGpOeDRuWDBUNVVwS18xMVlLdVdMa2xXaUgteTFJQXAwbzJjUmkxS0FtRXkzY0FUOE1wVWg3a1RMZTN1X2thNzFSekM1ZVVhRDRQczdYQ1hGSjVjNnpiWERoUEFmbnIyUHozOHVjNDVlc0htdkdKNDFhUWxjTU9zUXBKYTBDTU1ZUDZMWkNkSE1lc2F6YVJuV1BQZHNHbnp4RHZZaHRmbHZzZ2JuTTlMOW5OWElWc082angtNy1WdDVQV2hmZ2lHQU9RNklmS2hxR29Oa2xTUlRRaG1TMEJscVI5QVppSEtzZDBDdDhsLU1rQzUxRHdsYWZqSmhua2RqSnN0VlJud3B5eG5RTjRGTzB3QWZEeW11NkNOUWhPalFqZFZFb0tlREdFTmhkWjNPdHB4cTNvTGM3NkR4dzRESGw1VW11bGZHekJMRjdXa2NGUDBsak0wZmpNTWhTRG9mWFZPRzdaZTZFQlNaMTJEWk5oOFI3M0RpZVBUcU5FZjc5Z0Y1NjhBaG44REJmaFdlSFlfN1dVOGVfTXhCQUNVZG05d3l1NEtXVUJ5WUlSY3QyUWRxNE8xbnBwY1NTUHlhQXVtVUFQSEJPSWZ6NnlLdnlGWU82RVJvLVo4ZklDR3BvR1JxeVBGQ0hRUXVMUTlwUDBjX0FYck95dUFLQ2lHVFdMbE15LVRlSTRYNlZKZnM1cXRqSzViTmJweUpuV2FrZVY1RWxPSGtnM3lISC1rM1JZc0l3TEVMNjNBeVlSaWxIQ1NXZVFYN19Td2gwc2ROWHViY253Sy02NFVJakhDdVVzdFMzRmhNSFNXOE9iN1lJZ01pUk9neVRXaVpEdlJYaVp5YUtpcDAyc196V1VhMXpNUmY1UVRxazl1LUFBMVRzRHFGc0gteEhHVklab1RLUy04azg3VFdQVUc0WDhrVU9qUW9MVTBrTnVBeHV6ZTVRd0xDRDdXVFBXNmNMdFFmU0FsZ2RPSTVxTHJpd1Nuc29MSzduMnFJOGVjQXZOOGd6aldlVUN4emc3Wmk2eWJqdlFtZTF0dDZWV2pITGlPaTNYOHFvM2JoTi1XcG5WenpJSGJNTW1BOEllSUwwbVV5V1QxX1NxclVGdzZCWjd4S3Z5b0dybU9pbkNxcTBJZzQ5bWFXWHc3Z3M5ZHY4U1lTY3Z5LUFrb3hRUDBWSC1rQkhEeUJ3TmhKUXVmNi1YdVZLWGZyX0FZTldtSkp5TjQtYzZoV3JBRERVUW0zSHd3QzhMZWVoRmQySVhtZUk2XzJzYW44R1Rtd1NkM2Exc0phZDFoZGlFQjBuYV83R1BGamhIZ0dMaHVGUURIWFBzNzhRMmRsVnJVdnFFMktFTXZpOERaNTJwdnRzd3J6RVJKZGNWUnVMekN1S3pDSFFEd0g5QV92dEc2Y0lOQ1ltYW05cHNGLXd6czNBTVM4YkVxUmZ0clpkQVRGLW5CQVdwNFNENEFpNWpfOXJPNk9QSEVVQ2w5Mk9MR3VLVVZuNEM0UXRTTi1GNmlCeGxCT1YzM1BPc1pXMFdJNjlJZFRNMzEwczdfcXkxNjFpS0o3VkhPT1FpY25rS1NjamdHMXRFTXpwNFBTNzRGd3VtcVZ0LTFmcThma1B4T2hFM1ZZLTJBZ1VGNDAtbWFEOGZZb2tsRjZSckpVbEpCb1Y5R2U0cXZDZ092Z2Q4N2RvcTV0TXBHZWItZElnWDhiVlF1Z2xvX2I0UnNIOXhBMEJyRTNtQVpxSVRhYTlHWFJ1NWhoU2dubkt4U3NFZGtvVzhUUDBtZi1hVW1OaDkxUkVtWXBTRXJiYm0teXBEaERyQW94MFFoNk04QzZILWZIYjdiQjJBNnpqa0FMSEQ4dHJDSHFqbkhXa2Jidnl2ZFlPM0ZiX1NyLU1PQkJpcVNMTkY2bkgwSF9BUmFJQzMzZ3BZQmcyaDhMWG9ZMnRKY2EtTm9RN0RUemFCYkIzRzVvYUVBSlpQSEJGOUlOT0hUalFpNXFnTmdxT1FKeVNsYkNBYU5hRlJIWEYtaHREV055ZmdEbG1EUEVrQUl1V3F6OU9jVm9YSzg2SE1INTZmZnY3SzZEd1pPOXlfSDhiTldocHJVYVFOYW9udHZQdG5QcERrVUFmVmtwT0Z4QzNJdldMYzFidkZIRlN6MlZjUFZXRlBVaGRORjA2d3g5ZVZkZmhPaTBaa3F2VEdxQmpzLXZ3czlWSjExTm1vTS1DcXhiQlFua19MT2F6dHRUamlySkdLUndoOUU0SHRiMXh6RnM5MFgyRzMwTnM3WGxQTmNjZWlyeU5qeEJvS2xvZGt4TjdkcnBFTFAzWEVzMm5xVUtjcmI3N0Ria0N4M0lvdEtOV2h3Y3IxTlM1dHQwTWZOQThEbFhZQUpOOUVVYkN3d0tVc3VCMHJwRlgteGdmSG54WkZ1ZEVaSU02YTVGYVl3dWtlcmh5dm5vRXlSVnpvMmF2eUVSV1QwOVh2NnNFbGtER1BLaEtaVFJHdERIdGJyeGFudWVkT0lXWFRZVkdEQUhUZHBuem1iNlRyNHNid25PenZicEtCdjlCRjhSTVFxNFJBZGlKWkxIVzRjdGtzZGlESXBmaHlOVVlQdy1CWTZrN3d1X0s5V0tRLTVMQlA1enJpU1h2dlNtajNFdUdWYmlnWkVkSGo1Rjg5cmNQb1A2bkRKYjRzWjd0TkxDTWhydlRjWEt6WTd4T21TdjVHdTY5OURxRDRsM0lDb2hUVGhKeUVSUUxZN29BQy1qbnhEcjc0cEZSVXI0NEFTTkcyNnpUNDBHSTF2eWxQNHpsenNEdFY3ajY5VVFrZmdNTWdHc214S3prb25fRlZiaXFpYXJHSzJRcWVjR1NmOWpzZ2Z2bkxmc2tONXBCNnkweFhLSjdleDJUQVVVa1U2NmxLZTZXRVZHWUVwNEJsSlNBNmNYUklEeE94S2NrZUVZN2NSdUN1S1ZWdnhEalRtc2FJb3BDaVBJUXVhMFY0cEp6V0JtTnJ0ZThyTmgyb2JkNTJsYVk2YndlcTRudUxLX3dpNy1HdjB6bndheVFpaWxkRkdYdmNMMzZJX09WbjRXTU4wYm55OWtjNURiS1R3WF9vbjhlRkZKUEk4ck54MGROSW4yQzFDVzlFMnQ0LXgtX2NUQW9rUjJDMW1iQmpubGliME5saDRCd1JTQmExY2ZNeFhVdHhDbUJ1b0YyUzlza0JzRTR6OWM4TV81QzRnd1RSdDl1azM5Ty1Nc1Z3YXBFcGJ0dzlLVGxJNURLdEhGU3FyRGRmS3UyWldPV19RRU5tOVBod0ZlTDdDanZvZ3VGLXFBMHUyVmg5azgx?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 18:07:53 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-57cab583-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성SDI가 22일 서울 강남구 한국과학기술회관에서 한국과학창의재단 및 대한화학회와 국제화학올림피아드 한국대표단 후원협약을 체결했다. (왼쪽부터 한국과학창의재단 정우성 이사장, 삼성SDI 김훈규 People 팀장, 대한화학회 금교창 회장) - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMisg5BVV95cUxQT0t1dTNsdmFvMVlYSzBFdkIzY2pJN3VTd3I4S3NzQjNOUWhqMHZCUGFXNHY3TUNqQnpTMnpYOWxwWXZJVXp5bjBKXzhjZGJkNklnZTlwdzV2ZTA5V2NORGRJcWxGRFFsR2xLMUQ4VDZySU5HeEdrT2pVOUZiVVUzUnVKN1Y5QXRBcjFybEcyNVhYcnJVc2RBc0dfUnhWekJnazVGcXNIdUlYX2o2Zjh4MGdyOGRlT1pxQ2tHMXQ2VWRGa1A0ZHNCX2E2TFVoQVl5VHVkUzVaR1R5dW1WbXdadC1laEpUZ0dfbVlTYlJZQVBYcWZyU0J1NFhnQTdHUjk0UVc3emJVU0sySFFHcHpKSHJid3hkMTZKbWtkQ190UDRUS0ltMjQ3aG9MajEtMG1TY1NXUFBQVEttRjJoLV9YNlVZNjhEMzllc3dCRk9pekdlbGVoMU9GSnZOMVBsSEdyTnViN1dkczhHb1U0VTBJQzhGWG0zM196bGV0ekREaDFWaVZ4S0NHeThqTzRLNXB1SVMwS1hESVkyYVBhZmRnTXVhWVVfNXZfcHdvWjJyZGVkSEN2dXpSbWlXZ3FmOElFQ2pGUFNCN2gxNDM1dXgtOFlKVjZuMThyclc4cndpcWkzaFR6amo5Z284dnoxTXptZVVTUFZlNklDcTFLanpaVk1WaS14bkNZVURBdldXcko3ZHdFYVVyd0ZVdTFVU0RWRzJIYzlyNXRFRUlhdnc3TmxaWG40Q3BTQjZuZXFPbHVHSEFiNE9pQ0N6cUEzN09TTFV3b2tIdEVJLU9naEtVU2xibDB0WXZjdGtldmtLbzdBekE0S01CMGxiNzVQOW5LUC1hT25LQkliX3g3YVF4dGViY2xvT2hJeXliT1IwT29Dc0VGZ1Z3d0ZGNmg3Y1J5UlZHVVJTQ3pzX3dpbWhzeEZqelZyQ0k2V3pnOUxEckIyNnI3Y2FTcTNsLWZJWGNPU0o4VVRXSDFsVHNObmZEcmZqcHJ6NGN1QXV1M0d6TjI5akRXMUVKMUdZdkVBSllPY3pjbGJXM3IwSjlGRFFRYUVJb0VHbU5HRDl3Z3diSTU2WE1FMEd5Z1B0TjRQa2h0c2hpWGFIUEM5bXBLUjBXVHhlSlhfV1B0X3dTSlBJX0pJaGNjdjROV0R4LVVnc1lCVldlN2p3aVFITkVqT21lR3l5Qm9helBrSS1VcS0zejg1NzI4b2J5Y2wzZzUwWWJRV2hVVUUxNEJsOG5CLW1PVU5WbktwcjZfWDVRZFFqTEZqazBrdEN4cnJZdW0zakNpbERhck5HSDZWMFF6X2xCY2tWTWpVeWRaVS1tYW1YWk5tTENJV0l1VnA0MTZMQjJwLUFNXzFjbDRLSTM0cEQ0VG9tUC1Jd1p0aFVrTThWYU1CMkI2TmV0UWwwbFNvenVpc3BNb3Vhb292YngybDhxQWE5M1dzZENWb3pPSlRiTkNyTWhTa0VQM05SZ3ExQjNIdlN2TEFrMmZ4bDNPTVVnRVlxTnFtemlGeHltS0MyN1dscGtRaVlQTzRCVHpPUUs5TmtsUnpiZVA0YU5aNDdaYUNwUnBLWXdrekJFR3JZSWE2c2t3aEQ2YmszX3M0bXpmT1drX3lXVzAyb1ktZFlzV0NCNHdFcThmVUcweVgxeUM2UUpzQ3UxU2NTTkNqRUUxX2hFQ1dlMWY5Uk9rSVZsSDVZZ3BlZllCalFJWkdyMjBiOTNyN0VVdGswZnlGVlNkUWtWY2Q3ZS05SWhEaDgyOEwydFBDdUk0N2s5UlVoTml3RXZlQk42M1ZuZkUyRHNMRlVhRVRyYXRuSU1oczhyZGpzUS1MR1JiSnI0bEJ4c1ptbXpqY1puLTJIM1BwY1J5ZUdMcGZZNVV2a2hOUkdOY251QjNlVWFYNlRRd3JUWHkxOEdfbmhWRWpWYmlaTGNKV25tMjZrcjJCTHU2ZnUtbWp2QWh5VzNDY2dEbzVqWGo3Wm92eUhySjkwTXRabWpUNC02em1lVW9tVG9ZTWZPZnBpS0pFUEEwMDJrNEdsMjNnYk8tZ1V6dmNEVW9BakhpbmRFVkx6VUpXSHNIVXc5bzhYZTVGMTVGbHVjdWxlNFo5eGxGRXRlOHd0RzBVdVN3dXhOcEhqWm4xS3BCckNhRXRXSWhVTHpVVG1tRnJHYnNWNWJLUWo5YjI4akVqVnBIM2Q0RlM0OHJTdm52cHlFVWtZWUU0N1d2UVdSMldHc3JmZXFRTlh2TmlaaXNubDVGSm5jeTRPeDF4XzVvWXZ4akVNNDJTQkVQeDB5TmJ0N0ZLZHZUZDkyMVVFdWVBSG5HNEdqMlNPQlJTTVdFZUJPVm9KeHdya3pVS0tRajEyYW45Y19xMHVXVGpUdTVpWXl5dmxGMEVBMkpBdWNpa3lzdU5SNExHdDR6YTk0Tm1lLTlfNUJrRzZHQ1JDSm1aTUpUV3c?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 18:03:01 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-기타-7ec9a2b0-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "에코프로비엠",
+    "stock_code": "247540",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "에코프로비엠, 애프터마켓서 10만원 마감…목표주가 하향 - 재경일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOQldYcVZKUFNpQ0F2dXhTdEpENS11V0VaeGNDNDFWQ0dqa2lWeXBUSHRkWS1mWmIwWlk2aGpDWVIwbUNTZFF5bXJBSQ?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 21:03:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "247540-기타-3269d046-20261220",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "카카오게임즈",
+    "stock_code": "293490",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "부싯돌과 카카오게임즈가 퍼블리싱 계약을 체결한뒤 기념촬영하고 있다. - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxPVTV0SzFUTXVoUzNoanJsWlNzcTJRYzlFUnM1NWZkYTRUU0V6MWh6R1RacnlpWllMdnpRa2JpRlBDTDlkaTF1WlBZUGJSZVhjT3hBamFLUTV0YWY0bDZMeTlvNDJITEdWaUE0UFdPWEFlejIzYWVKRVJtczI5Mzh2d0hienBaQWthYnJDUmN2Z0FxRXFYQ19TTmtpWkw2LVY1dUMtY0lHUEJmUGpEMkh5NTJoSkQ2WkFlOGJqZXRTdE1kUDVxbVZHUzQyb2Q0bmMyYkl2bk5vRnZJLWsxLWNyMFRoSzhjc2puTXRuazlvckg3bThHd2FiSDBleVFxY08yampYbnFUZF9ndFNyYjlENHJaYUhhdTJVTGpnME1GV19nZ2xGREVsazIxamJZdWdaRHF0UWRWVVV1b3pOMUxhTUJ0QjhGUTdkRWJOS0JyOWxXbENoNUF5YlpfU1Zudm5uR3BfQTJJLUhMMEJ2LUJuZVR0ZjZ5N2lVSF9zcXFENHNTRDBQNlhQQ1dwcXBBM3lnWlFNWk5KbHVsQUJXN2hxcnFmRVhjQ2NGY3pobkJrQ0hybHFvUnEzdk5LVFZmRklaNUZ5MHk0OHh6YTNpWU4yVTNqamVYWGtKeDczRlR5WmFWUFNQYnhKNGVZUjhPWHNZT2hxQ0tsZVRuNXdERFcwZk9YNm50MG80VzBvS1hnellDV29YY2c2Rk01MmlBaXp2bkpMOFYtb3pma0ltN0dFdmZHSmFyQVUzT3FiQ1dMeHNjMmc5dnFZRjJEaFhZbXBmZ29tbUowUUxKTnYyVmpSaUk3cTRTZjZVeWxTWHYtYWVWd19EMHIxNzlBY3FLWHdrSHpJS09JMUpqZTN1bzVYRHEyUGlBTG9ZQ3lxZ0Jmbmw4eWNKZHNYdWptUERSQ05HNVNPa0xuOElWZ2UzbGxIRDg2ZGhuMHpiOTFWRW5uRjQ5TzNTV2VMdjlwUW9YbUxqVVFQRTZ5ZE9RSzl6Mk0wdkRqeENFUzRIWWVEeVgxTUlXbU53NjA0dnFxLUpfVkZGa0FGR3JFQjBFTnNyay00dTk3TU1neDVjRDlCSUFleTh1M2p3NGRYMUdmTy1aZS1EYkxYbU5pUEQ0U2xYejRieTlWUmwtX2dHSHN2U1RZQmx3QWphOWRkSjhKSWotZzlQd3MxUmdldmVkZw?oc=5",
+        "pub_date": "Sun, 20 Dec 2026 17:58:35 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "293490-기타-c112f0ad-20261220",
     "first_seen": "2026-12-20",
     "last_updated": "2026-12-20",
     "status": "일반",
