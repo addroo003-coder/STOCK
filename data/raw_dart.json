@@ -91,6 +91,19 @@
     "is_correction": true
   },
   {
+    "company": "대한전선",
+    "stock_code": "001440",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "투자판단관련주요경영사항              ",
+    "rcept_no": "20261222800143",
+    "rcept_dt": "20261222",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800143",
+    "is_correction": false
+  },
+  {
     "company": "두산에너빌리티",
     "stock_code": "034020",
     "sector": "전기·전력",
@@ -214,6 +227,32 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261222800003",
+    "rcept_dt": "20261222",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
+    "is_correction": true
+  },
+  {
+    "company": "한화에어로스페이스",
+    "stock_code": "012450",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261222800002",
+    "rcept_dt": "20261222",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002",
+    "is_correction": true
+  },
+  {
+    "company": "한화에어로스페이스",
+    "stock_code": "012450",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
     "title": "단일판매ㆍ공급계약체결              ",
     "rcept_no": "20261221800290",
     "rcept_dt": "20261221",
@@ -257,6 +296,32 @@
     "rcept_no": "20261221000164",
     "rcept_dt": "20261221",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000164",
+    "is_correction": false
+  },
+  {
+    "company": "천보",
+    "stock_code": "278280",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261222000133",
+    "rcept_dt": "20261222",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000133",
+    "is_correction": false
+  },
+  {
+    "company": "천보",
+    "stock_code": "278280",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261222000124",
+    "rcept_dt": "20261222",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000124",
     "is_correction": false
   },
   {
