@@ -364,6 +364,19 @@
     "is_correction": false
   },
   {
+    "company": "가온전선",
+    "stock_code": "000500",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+    "rcept_no": "20261223000259",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000259",
+    "is_correction": false
+  },
+  {
     "company": "두산에너빌리티",
     "stock_code": "034020",
     "sector": "전기·전력",
@@ -409,6 +422,19 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261223000047",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000047",
+    "is_correction": false
+  },
+  {
+    "company": "SNT에너지",
+    "stock_code": "100840",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "최대주주등소유주식변동신고서              ",
     "rcept_no": "20261222800887",
     "rcept_dt": "20261222",
@@ -439,6 +465,32 @@
     "rcept_no": "20261222000426",
     "rcept_dt": "20261222",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000426",
+    "is_correction": false
+  },
+  {
+    "company": "하이젠알앤엠",
+    "stock_code": "160190",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261223000292",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000292",
+    "is_correction": false
+  },
+  {
+    "company": "하이젠알앤엠",
+    "stock_code": "160190",
+    "sector": "피지컬 AI·로봇",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "자본",
+    "title": "자기주식처분결과보고서",
+    "rcept_no": "20261223000147",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000147",
     "is_correction": false
   },
   {
@@ -637,6 +689,32 @@
     "is_correction": false
   },
   {
+    "company": "쎄트렉아이",
+    "stock_code": "099320",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261223900319",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900319",
+    "is_correction": true
+  },
+  {
+    "company": "휴니드",
+    "stock_code": "005870",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261223800162",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800162",
+    "is_correction": false
+  },
+  {
     "company": "삼성바이오로직스",
     "stock_code": "207940",
     "sector": "바이오",
@@ -673,6 +751,19 @@
     "rcept_no": "20261221900202",
     "rcept_dt": "20261221",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202",
+    "is_correction": false
+  },
+  {
+    "company": "올릭스",
+    "stock_code": "226950",
+    "sector": "바이오",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "증권발행결과(자율공시)              ",
+    "rcept_no": "20261223900264",
+    "rcept_dt": "20261223",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264",
     "is_correction": false
   },
   {
