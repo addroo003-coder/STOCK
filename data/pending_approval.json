@@ -3077,30 +3077,6 @@
     "stale": false
   },
   {
-    "company": "더블유씨피",
-    "stock_code": "393890",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "더블유씨피 최대주주, 1,550,868주 교환사채 계약… 보유율 34.08% - 파이낸스투데이",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83S2FOWWY0ODE2WDR5RDhVWHhwVnFNcmd2ZVVfMUpVSFZPZ3JxYlFCcnlYN3Rldkd2bHpyUGdSd2ZsVGh3elNEZkNaQ2NJUzlzSi12ZE9uVm5VSUhYQ3BlMzRlbVU5SEZJejNkOQ?oc=5",
-        "pub_date": "Wed, 09 Dec 2026 08:45:24 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "393890-기타-d883f320-20261209",
-    "first_seen": "2026-12-09",
-    "last_updated": "2026-12-11",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "지엔씨에너지",
     "stock_code": "119850",
     "sector": "전기·전력",
@@ -19186,9 +19162,14 @@
         "press": "더나은미래",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1POUx2a1JKZWx0bkZqY0hVSUlBNGxOSC1zSDZuUEw3TnNSLUUtaFhKblhsYzF4WDJtbjdESDRwNzJzdldscWxYdHliZDAzSm94V3c?oc=5",
         "pub_date": "Wed, 23 Dec 2026 08:40:00 GMT"
+      },
+      {
+        "press": "데일리팜",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WmJsZ05wM0xSa3BvUElROEVGdDl5N0NnU2ZyOGpfd3VmUVl6VG9NbEkwSXJfYjFTMV9vd3kwZWpsM0xsc21nZFlWTFBIMnN5b1hkdGFR?oc=5",
+        "pub_date": "Wed, 23 Dec 2026 22:21:17 GMT"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "id": "067390-바이오-27b30deb-20261223",
     "first_seen": "2026-12-23",
     "last_updated": "2026-12-24",
@@ -19901,9 +19882,14 @@
         "press": "이투데이",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03T2QwSXp4eHhLb3BmZ3ZydXBuMXltZ3l0V01jbk1NOUQ1a3ZYek0tN3k4LUxjMkVnS2daanRNX2tjM3dRaGEyMUt6NlA1dDE5M3lFdjk2Ymxtd2VtTGdwMks0dXJ1Y1g5VEJhdTkzc0xIQQ?oc=5",
         "pub_date": "Thu, 24 Dec 2026 06:04:00 GMT"
+      },
+      {
+        "press": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YVG42MmRQMTRGNW8tX3hYQ1ZoQWJoSEFxZFZXQkNKNk8tOU5iX1g3LS1oSUJDV0t2a0VZUExqdlhpRTlsV3ZZX0F4VTNsUVF6dHlGa2VfNWZoOFNHRnB0bdIBYEFVX3lxTE5YVG42MmRQMTRGNW8tX3hYQ1ZoQWJoSEFxZFZXQkNKNk8tOU5iX1g3LS1oSUJDV0t2a0VZUExqdlhpRTlsV3ZZX0F4VTNsUVF6dHlGa2VfNWZoOFNHRnB0bQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 05:07:43 GMT"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "id": "454910-기타-87d34022-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-24",
@@ -20352,6 +20338,102 @@
     ],
     "source_count": 1,
     "id": "263860-기타-f623aade-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자, 인도산 가전 수출 확대 검토…관건은 운송비 - 글로벌이코노믹",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2hXUHVtQVdBekhkRnNha18xS1VLUTdZalZVTVRySEZlcXFKRld4VWFOdXo4aHpOeFllQzRXVmJ0MWFVaTJJaUl0ZExIMmdfXzdGMVJtTU5mZEhHbzJjUmJidDBWVjNyZWFWWDZyVlNINGQzTi16MGQ2eVNoNWk0c1J3?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 19:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-3c2a6c9f-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "레인보우로보틱스",
+    "stock_code": "277810",
+    "sector": "피지컬 AI·로봇",
+    "category": "정책",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "레인보우로보틱스 RB-Y1, 미국 안보 규제 예외 승인 - 재경일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tSFY0STdhLWRCa19HNVN0VzNDd1RpUnh6cUxtaVNSTVNhUzBxejlTUDdvY2hENklUTU9XYnFPdkZVNnhDaEo4WHVUSQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 20:19:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "277810-정책-4dc84e6a-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[속보] 삼성SDI, 괴드 301·302동 승인 정지에 첫 입장…\"일정대로 재개되게 당국과 협력\" - https://www.the-today.com/",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "https://www.the-today.com/",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Yk1Oa3pqaV9Cb0ZMWHdsMGlwSzFSV0swQ21TcnN0N0ZrS2xLR1RjMzdJdmZJZ1NIcWd4Z0lCYk5uOS1tSGktc2xLbnhLeUVydnhkQ1RKSVN4Y1RaZGdOS2JRdVljZ0dOS2Nz?oc=5",
+        "pub_date": "Wed, 23 Dec 2026 20:05:38 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-기타-fdc6e945-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "코스맥스",
+    "stock_code": "192820",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "코스맥스·로레알, 한·불 정상회담 계기 뷰티 협력 확대 - 약업닷컴",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnVwdFFSZHRZbnBIbGtzREpmSGMwNG1LSWtkd25wRURURlFIRE9IcHZPdjNfbkJZc0Y2Vktkc3lGX0ZySDhLZXdLR2pBWnN1c2QwOFg4UVZPcW1CRmg1NHhEU2libVlac1RubVJtcThfa3d3YlZtOUVUZ1B5Y0xBQVE2N1BIMWNXeE9DRjNpaEJmRmtaemE0Vmw4cFB5QQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 04:21:47 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "192820-기타-084e8e47-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-24",
     "status": "일반",
