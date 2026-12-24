@@ -6,6 +6,19 @@
     "source_type": "dart",
     "confidence": "확정",
     "category": "기타",
+    "title": "투자판단관련주요경영사항              ",
+    "rcept_no": "20261224800001",
+    "rcept_dt": "20261224",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+    "is_correction": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
     "title": "특수관계인에대한증여",
     "rcept_no": "20261222000515",
     "rcept_dt": "20261222",
@@ -182,19 +195,6 @@
     "is_correction": false
   },
   {
-    "company": "SK하이닉스",
-    "stock_code": "000660",
-    "sector": "AI 반도체",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "자본",
-    "title": "자기주식취득결과보고서",
-    "rcept_no": "20261221000336",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
-    "is_correction": false
-  },
-  {
     "company": "주성엔지니어링",
     "stock_code": "036930",
     "sector": "AI 반도체",
@@ -221,32 +221,6 @@
     "is_correction": false
   },
   {
-    "company": "테크윙",
-    "stock_code": "089030",
-    "sector": "AI 반도체",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "주식등의대량보유상황보고서(일반)",
-    "rcept_no": "20261221000103",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000103",
-    "is_correction": false
-  },
-  {
-    "company": "테크윙",
-    "stock_code": "089030",
-    "sector": "AI 반도체",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-    "rcept_no": "20261221000095",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000095",
-    "is_correction": false
-  },
-  {
     "company": "에이디테크놀로지",
     "stock_code": "200710",
     "sector": "AI 반도체",
@@ -260,19 +234,6 @@
     "is_correction": true
   },
   {
-    "company": "솔브레인",
-    "stock_code": "357780",
-    "sector": "AI 반도체",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "주식등의대량보유상황보고서(일반)",
-    "rcept_no": "20261221000266",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000266",
-    "is_correction": false
-  },
-  {
     "company": "하나머티리얼즈",
     "stock_code": "166090",
     "sector": "AI 반도체",
@@ -284,19 +245,6 @@
     "rcept_dt": "20261222",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000634",
     "is_correction": false
-  },
-  {
-    "company": "하나머티리얼즈",
-    "stock_code": "166090",
-    "sector": "AI 반도체",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
-    "rcept_no": "20261221900427",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900427",
-    "is_correction": true
   },
   {
     "company": "이수페타시스",
@@ -377,19 +325,6 @@
     "is_correction": true
   },
   {
-    "company": "LS ELECTRIC",
-    "stock_code": "010120",
-    "sector": "전기·전력",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "수주",
-    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
-    "rcept_no": "20261221800125",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800125",
-    "is_correction": true
-  },
-  {
     "company": "LS",
     "stock_code": "006260",
     "sector": "전기·전력",
@@ -413,19 +348,6 @@
     "rcept_no": "20261222800898",
     "rcept_dt": "20261222",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800898",
-    "is_correction": true
-  },
-  {
-    "company": "LS",
-    "stock_code": "006260",
-    "sector": "전기·전력",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "수주",
-    "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-    "rcept_no": "20261221800127",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800127",
     "is_correction": true
   },
   {
@@ -492,32 +414,6 @@
     "rcept_dt": "20261222",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000421",
     "is_correction": true
-  },
-  {
-    "company": "두산에너빌리티",
-    "stock_code": "034020",
-    "sector": "전기·전력",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-    "rcept_no": "20261221000372",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000372",
-    "is_correction": false
-  },
-  {
-    "company": "두산에너빌리티",
-    "stock_code": "034020",
-    "sector": "전기·전력",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "특수관계인과의내부거래",
-    "rcept_no": "20261221000371",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000371",
-    "is_correction": false
   },
   {
     "company": "SNT에너지",
@@ -676,32 +572,6 @@
     "is_correction": false
   },
   {
-    "company": "씨메스",
-    "stock_code": "475400",
-    "sector": "피지컬 AI·로봇",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "자본",
-    "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
-    "rcept_no": "20261221000212",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000212",
-    "is_correction": true
-  },
-  {
-    "company": "씨메스",
-    "stock_code": "475400",
-    "sector": "피지컬 AI·로봇",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "자본",
-    "title": "[기재정정]주요사항보고서(유상증자결정)",
-    "rcept_no": "20261221000210",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000210",
-    "is_correction": true
-  },
-  {
     "company": "티로보틱스",
     "stock_code": "117730",
     "sector": "피지컬 AI·로봇",
@@ -751,71 +621,6 @@
     "rcept_no": "20261223800897",
     "rcept_dt": "20261223",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
-    "is_correction": true
-  },
-  {
-    "company": "현대건설",
-    "stock_code": "000720",
-    "sector": "원전·SMR",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "중대재해발생              ",
-    "rcept_no": "20261221800826",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800826",
-    "is_correction": false
-  },
-  {
-    "company": "현대건설",
-    "stock_code": "000720",
-    "sector": "원전·SMR",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "특수관계인에대한부동산임대",
-    "rcept_no": "20261221000338",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000338",
-    "is_correction": false
-  },
-  {
-    "company": "현대건설",
-    "stock_code": "000720",
-    "sector": "원전·SMR",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "특수관계인으로부터부동산임차",
-    "rcept_no": "20261221000335",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000335",
-    "is_correction": false
-  },
-  {
-    "company": "현대건설",
-    "stock_code": "000720",
-    "sector": "원전·SMR",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "특수관계인에대한출자",
-    "rcept_no": "20261221000332",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000332",
-    "is_correction": false
-  },
-  {
-    "company": "현대건설",
-    "stock_code": "000720",
-    "sector": "원전·SMR",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "수주",
-    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
-    "rcept_no": "20261221800428",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800428",
     "is_correction": true
   },
   {
@@ -936,16 +741,29 @@
     "is_correction": true
   },
   {
-    "company": "한화에어로스페이스",
-    "stock_code": "012450",
+    "company": "LIG넥스원",
+    "stock_code": "079550",
     "sector": "우주항공&통신장비",
     "source_type": "dart",
     "confidence": "확정",
     "category": "수주",
     "title": "단일판매ㆍ공급계약체결              ",
-    "rcept_no": "20261221800290",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800290",
+    "rcept_no": "20261224800132",
+    "rcept_dt": "20261224",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132",
+    "is_correction": false
+  },
+  {
+    "company": "LIG넥스원",
+    "stock_code": "079550",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261224800055",
+    "rcept_dt": "20261224",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800055",
     "is_correction": false
   },
   {
@@ -1027,32 +845,6 @@
     "is_correction": false
   },
   {
-    "company": "리가켐바이오",
-    "stock_code": "141080",
-    "sector": "바이오",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "바이오",
-    "title": "투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
-    "rcept_no": "20261221900434",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900434",
-    "is_correction": false
-  },
-  {
-    "company": "에이비엘바이오",
-    "stock_code": "298380",
-    "sector": "바이오",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "투자판단관련주요경영사항              (ABL001(Tovecimig) 관련 마일스톤 기술료 수령)",
-    "rcept_no": "20261221900202",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202",
-    "is_correction": false
-  },
-  {
     "company": "올릭스",
     "stock_code": "226950",
     "sector": "바이오",
@@ -1089,6 +881,19 @@
     "rcept_no": "20261222800937",
     "rcept_dt": "20261222",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800937",
+    "is_correction": false
+  },
+  {
+    "company": "포스코퓨처엠",
+    "stock_code": "003670",
+    "sector": "이차전지·ESS",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261224000107",
+    "rcept_dt": "20261224",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000107",
     "is_correction": false
   },
   {
@@ -1170,19 +975,6 @@
     "is_correction": true
   },
   {
-    "company": "엘앤에프",
-    "stock_code": "066970",
-    "sector": "이차전지·ESS",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "주식등의대량보유상황보고서(일반)",
-    "rcept_no": "20261221000164",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000164",
-    "is_correction": false
-  },
-  {
     "company": "엔켐",
     "stock_code": "348370",
     "sector": "이차전지·ESS",
@@ -1235,16 +1027,16 @@
     "is_correction": false
   },
   {
-    "company": "천보",
-    "stock_code": "278280",
+    "company": "더블유씨피",
+    "stock_code": "393890",
     "sector": "이차전지·ESS",
     "source_type": "dart",
     "confidence": "확정",
-    "category": "자본",
-    "title": "신주인수권행사              ",
-    "rcept_no": "20261221900654",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900654",
+    "category": "기타",
+    "title": "조회공시요구(현저한시황변동)에대한답변(중요정보없음)              ",
+    "rcept_no": "20261224900064",
+    "rcept_dt": "20261224",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900064",
     "is_correction": false
   },
   {
@@ -1261,19 +1053,6 @@
     "is_correction": false
   },
   {
-    "company": "더블유씨피",
-    "stock_code": "393890",
-    "sector": "이차전지·ESS",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "주주명부폐쇄기간또는기준일설정              ",
-    "rcept_no": "20261221900510",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900510",
-    "is_correction": false
-  },
-  {
     "company": "새빗켐",
     "stock_code": "107600",
     "sector": "이차전지·ESS",
@@ -1284,19 +1063,6 @@
     "rcept_no": "20261223000656",
     "rcept_dt": "20261223",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000656",
-    "is_correction": false
-  },
-  {
-    "company": "서진시스템",
-    "stock_code": "178320",
-    "sector": "이차전지·ESS",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "주식등의대량보유상황보고서(일반)",
-    "rcept_no": "20261221000252",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000252",
     "is_correction": false
   },
   {
@@ -1313,43 +1079,17 @@
     "is_correction": false
   },
   {
-    "company": "디아이",
-    "stock_code": "003160",
-    "sector": "AI 반도체",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "기타경영사항(자율공시)(종속회사의주요경영사항)              ",
-    "rcept_no": "20261221800244",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800244",
-    "is_correction": false
-  },
-  {
     "company": "성호전자",
     "stock_code": "043260",
     "sector": "AI 반도체",
     "source_type": "dart",
     "confidence": "확정",
-    "category": "기타",
-    "title": "주식등의대량보유상황보고서(일반)",
-    "rcept_no": "20261221000221",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000221",
+    "category": "자본",
+    "title": "주요사항보고서(자기전환사채만기전취득결정)",
+    "rcept_no": "20261224000112",
+    "rcept_dt": "20261224",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000112",
     "is_correction": false
-  },
-  {
-    "company": "더블유게임즈",
-    "stock_code": "192080",
-    "sector": "화장품·엔터",
-    "source_type": "dart",
-    "confidence": "확정",
-    "category": "기타",
-    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
-    "rcept_no": "20261221000238",
-    "rcept_dt": "20261221",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000238",
-    "is_correction": true
   },
   {
     "company": "스피어",
