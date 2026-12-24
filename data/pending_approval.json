@@ -16406,12 +16406,17 @@
         "press": "핀포인트뉴스",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NQTdSajlSSTBybTlPZURxb19Cc0FkWjlGMkNsWEhQUjU0QUVOcV9ObE42aXdyLUtRVkRIa1o4ZXVhelVxMXcyaXdOWG04SGhSZHVzUjcyU0pTczZlMl9zNVhxT3FIRVBCbGtUZzE3NTE4cDQ?oc=5",
         "pub_date": "Tue, 22 Dec 2026 23:48:03 GMT"
+      },
+      {
+        "press": "비즈트리뷴",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaMnE5OXBBeXpVdlAxc3ZYYmRxVVg1QkRRcVFFcUFyN1ZtM2wxSU5mTWswbml1UHVqMlNaNVZxQURJN1hwZ0NZNGpKTnFBcVpObk5NQkNDakM1Z1BsNnQ3UkZ0ZlAzUlZ1NjBrSjZDZWE?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 11:27:48 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "006260-실적-343fd6d8-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "status": "일반",
     "stale": false
   },
@@ -16464,12 +16469,17 @@
         "press": "이투데이",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vWFBSZHlrQVZoOUZtdkIwa2JGZW1sY1Qtc3RlQVNJNFNGclBMekh5OFF3cVZJM2lkRFJQUnUtbW02WHEtUmJjUkJRUXEwZWE4QmJabEpVMEMtaDA3RTdkT2tGcUJmSnJxMXpkZldR?oc=5",
         "pub_date": "Tue, 22 Dec 2026 23:48:00 GMT"
+      },
+      {
+        "press": "비즈트리뷴",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaMnE5OXBBeXpVdlAxc3ZYYmRxVVg1QkRRcVFFcUFyN1ZtM2wxSU5mTWswbml1UHVqMlNaNVZxQURJN1hwZ0NZNGpKTnFBcVpObk5NQkNDakM1Z1BsNnQ3UkZ0ZlAzUlZ1NjBrSjZDZWE?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 11:27:48 GMT"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "id": "229640-실적-343fd6d8-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "status": "일반",
     "stale": false
   },
@@ -16541,7 +16551,7 @@
     "source_count": 1,
     "id": "052690-기타-33388859-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "status": "일반",
     "stale": false
   },
@@ -19393,9 +19403,14 @@
         "press": "전자신문",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tdjNmYkZxZGsydHBKU2NZVC1sYzRWWmZkR3I5ZWJjNktEMDJBYU9NaDVJMzR3UVZtN00xb0duNlBUU3FDVkFYYjhINDBwdw?oc=5",
         "pub_date": "Thu, 24 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "press": "글로벌뉴스통신GNA",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qblZWbTdzMjZ6dUxqd2JyWGRhSmh4cVFtdVZFRHhsbkJDeFQyaDRGWFpyQ2tNTFN6MUhTLUQwNE1nZkYzUkZ3NWxUMVZZNE93Q1o1NXpvcnpSUHV6RnlnVVRnTXMxWk9LdERRT19EcjFEZlMx?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 12:07:22 GMT"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "id": "402030-기타-6be039c6-20261223",
     "first_seen": "2026-12-23",
     "last_updated": "2026-12-24",
@@ -20093,7 +20108,7 @@
     "sector": "보안·소프트웨어",
     "category": "기타",
     "direction": "부정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "아이씨티케이 신원석 이사, 소유 주식 수량 5500주 감소…소유 지분율 0.03%p 하락 - 디지털투데이",
     "source_type": "news",
@@ -20102,9 +20117,14 @@
         "press": "디지털투데이",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qUGF3dG5vRkhrMUhPNDJsT29kdUotaWYxRWR1ZDJTX0pPRko0WVhKVWpSMjlrdms0RDNYUWdqSXFHQnNGd0FXRXVpUDBuVTExSkplQTJ3azZiVEdORENwRXZYa1loUmFxSGJWSzhWT1h2a3ZtVUo2QnJEbw?oc=5",
         "pub_date": "Thu, 24 Dec 2026 07:32:04 GMT"
+      },
+      {
+        "press": "데이터투자",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41ZEdFTmJpbXZpd1o1LTdlaU9HTWZiSWVNb2xmVF96ektuNTcwUmp2OVkwUDdlcGwzeGtpOC1hMG9rTFY5UlZaVzQ5RDdFdUFUSmlKNDRyMGhMM1A0YkMwQU5nN3Q2cjRQUWU5U1NDaENwTVU?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 06:52:08 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "456010-기타-b749bef4-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-24",
@@ -20135,6 +20155,203 @@
     ],
     "source_count": 2,
     "id": "402030-기타-88a7e619-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "자본",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 배당 100주 있으면 58만~63만원…이재용 회장은 최대 7200억원 - 경북매일",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "경북매일",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nM2xSX2M5cF9fazBmam8ycTlERWMwRTgxY1VOMHhJSzdEMlltbl92TXBfV29HZGY2S2ZMTHl0cU5hY2YwZWFOa1F4ZXhYMzVfaW1RT0oweThKUQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 10:08:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-자본-4d2c9389-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "레인보우로보틱스",
+    "stock_code": "277810",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "레인보우로보틱스, 휴머노이드 미국 수출에 필요한 조건부 승인 확보 - Traders Union",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUXFlTjNpUG9WbldLUVY3bk1WTHpRajl4VW1QNnBoalBkOFhXaXBtMzJIV2taUkRLMUJlczY3Tnl6SnhKc3FPTWNXUUM2bmtoQlFTeFRUQmdFSkRWYXJ4YXVtb0lMNmNqN0NkVVZiYVV5S3MzTWtqNFMwYXRKcWdJY3pKUmFhdmp5LWhMREpqdWQyZGZlQ2VadU5kdV9xTlBMaHJR?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 08:08:34 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "277810-기타-d43c39f0-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "로보티즈",
+    "stock_code": "108490",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[로보티즈 리스크] 해외공장 가동 지연, 방산 물량 이연… 순찰로봇 충돌까지 - 뉴스클레임",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스클레임",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15TkFIeklwVjBkZ2JIS1lOY3BOSjhCVmtfeThwZFJOWGlBaUZzTXlfMWl2Q2VjWk9DbUxvQ3h5VEZyZnlaYl9ja3JoMWcycnlUVGdTLUE4d2JaWHhLQmVfbEtORnRvQllJY2xDTzZJY3bSAXRBVV95cUxQU0dMMWlfSnM1RUxmdkptR1lQZEhWSXZ3SkFFVU54MEVDamtKcS1NUFlfcHRIQlkxZUZlS2NkdXZuRGRCQW14b3ZqanF2ZDVsbHdwVkhYbWQzUERIVW5SRFM0Nms0SEVub3ZjOWRva2VodjIzSQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 08:27:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "108490-기타-497dc3f1-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "뉴로메카",
+    "stock_code": "348340",
+    "sector": "피지컬 AI·로봇",
+    "category": "수주",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[뉴로메카 리스크] 공급계약 해지·잇단 납기 연장… 포항 로봇공장 착공도 순연 - 뉴스클레임",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스클레임",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94a19rNXQ4SEcyakhIWWFBbjA5dHY2MDQzUUVPbmVfNEJBZ1BWWFF2bzN1ZFc0X28tVnJYUmdnTERTNlEwNFVUSjNsN1FwWTFxOXZTcXRhZENUYVlMc005MVZ0YnVDX2NCWXNVYWVnbDLSAXRBVV95cUxONmZvSGpDWnQ2M0NIXzNESzR4UDM0TFVnYTRtQTI4cm96b2pUTUlNWFpmdTU0VkJyaWI1bXR0LXRidEtGM21QUlFCSjdOR3pIcmVBZjJSYWdHVUVhWE5GT05sdU9SWUtINU5iWW96LUlhVkt0NQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 08:27:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "348340-수주-94357e18-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "티로보틱스",
+    "stock_code": "117730",
+    "sector": "피지컬 AI·로봇",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[티로보틱스 리스크] 26억대 소송·부동산 가압류… 스위스 투자기업도 파산 - 뉴스클레임",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스클레임",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45Umpvcm9wOVZyakpwVVk2RzhLVmlCeVd6Ri1IMUM4bkgzNlAzZ2FfejNTcDEzMEZubTk5MG1JOUtqc0tOUjY2eHZDSUZBNkllYmRWLTY4RzBjbER4cFU5YnJqY0g2UnhaYUlBRDEzb0jSAXRBVV95cUxPVlBfOGhmcER4TkJfN0JFcTZBaUd6eUdpLWtleHpodGY4eXRDTzJjaXBqVHEyRTRELWtaVm5zQW5mSHR5RlFkQVBuSm9SMi1pS296UlNBX1hodXVfdkQwSGFuUXpLV3UtXzE1bGhjMF82M2hMUg?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 08:27:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "117730-리스크-e44a7863-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한전KPS",
+    "stock_code": "051600",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "한전KPS, 경상북도·영덕군과 풍력 전문인력 양성 협약 - 글로벌뉴스통신GNA",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "글로벌뉴스통신GNA",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GdS1JWVh6NzNUQ1NYNlFWd01BMkFLWW12RHJzODdwT3hRM0pxRUJ3UkJLbE5PYmlHTl9ESjVFZHhkVkFpNVNZNEY3N3ZNLTFaRWFpUmdBLVk5NHJkTmExM3BzWm9UdExUZ3VjcG1RUzFDbUdY?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 12:04:13 GMT"
+      },
+      {
+        "press": "뉴스워커",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Q0FWenhsblliYzF0aFRMWDJyN0lpOFYwbWFDOW1VREtjVGxIWkM3UlhkNENTZ1JUck9QUms1ZC16UERpTTRObWFlMTJrdmdiZkJBZHJ5ZHYtTldZRDhoX0JYT2hnSnRuRzBheDdrem7SAXRBVV95cUxPZnBTdldiWV9KYU1XVDVrOW9PN3d6Wkhsd01CRGVyRkFnUzZIYm9LRnlSemx5c2N1amdkRzBJbmJ3Q1p0M2lNRXRSQkcyNHExX0pOQlJieXlDLU5CdEFKX0RQemZsQkVnMl9FYVNNeldsNUZoSg?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 02:50:00 GMT"
+      }
+    ],
+    "source_count": 2,
+    "id": "051600-기타-480e0079-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "올릭스",
+    "stock_code": "226950",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "올릭스, ‘바이오 유럽 2026’ 참가…글로벌 파트너링 확대 - 약업닷컴",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbUg5X0lqTmRhcUJ3cm5EWTYzeWZTR3h1WFZfZEdaQmR1SVZPMk5Id1Vud1JPVmlHbmlWbW9GcWlQbUJVUmhHblN0dENOVzhGUC10YUJkOUdFNXJDT3d1NDRVZGxhOTg5VW5xSWxjQXVjQUlQcHVoRnA2ZElfN1l1N2tEd3NuaXNVZUtaQi1wR3BTcVMwWWFCeG1FTmZEcUxrZzI2SUVXZkdBX0V6blZ1ZmlwU2k4dw?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 06:09:02 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "226950-기타-37b38890-20261224",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "지니언스",
+    "stock_code": "263860",
+    "sector": "보안·소프트웨어",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "지니언스, 투자경고종목 상태서 주가 급등 시 매매거래정지 예고 - 톱스타뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "톱스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8ybGYxRjF0YTN0SFhZYVBDRHZERGI3VVdhSGVYMHN4X1ZRb3gtb0VmNmx4dkNoWjBoWUNGMVJhQk91ZEpld3I5SXRla3BVSkRBZ25vRkRyd1g1M1loUVk3a1RPWmZXdjBIV05vZklMM2xIQQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 11:08:15 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "263860-기타-f623aade-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-24",
     "status": "일반",
