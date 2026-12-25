@@ -17206,7 +17206,7 @@
     "source_count": 1,
     "id": "078340-기타-f5a7c7f4-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "status": "일반",
     "stale": false
   },
@@ -17466,7 +17466,7 @@
     "source_count": 1,
     "id": "229640-기타-c9971ccd-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "status": "일반",
     "stale": false
   },
@@ -17717,7 +17717,7 @@
     "source_count": 1,
     "id": "068270-기타-9652e36b-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "status": "일반",
     "stale": false
   },
@@ -18040,7 +18040,7 @@
     "source_count": 1,
     "id": "302440-실적-cb117a39-20261224",
     "first_seen": "2026-12-24",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "status": "일반",
     "stale": false
   },
@@ -18104,9 +18104,14 @@
         "press": "메디코파마",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FcUIyclg1dEx4RDAwUTc3c243TlpZVHJyZHFsdUZwRDNiX2IwUjgtWTZPaVJmTDJ2LUhDUEdhNXpkTGxQSUVzcmk1NTRfMFVqLVNudUVsb1AwSXdZdmQ5MUREMjcwdEZhaHpGelA1R09ZZw?oc=5",
         "pub_date": "Thu, 24 Dec 2026 01:06:43 GMT"
+      },
+      {
+        "press": "신아일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lQklDUDB3Njh6R1RxRE9sLXBOdFBhMlRFWnZab1N4V1dUQ2dBWkp3bVI5b2hYMGRybl85eWxtekUydVVZN1FZV1JMTXNSYTJPMjk1SjJEd0ZjcmdYcTVpdmRwbDdraGZPSE1YZ1gyUE4?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 06:38:47 GMT"
       }
     ],
-    "source_count": 10,
+    "source_count": 11,
     "id": "214450-실적-1d40730e-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-25",
@@ -18133,7 +18138,7 @@
     "source_count": 1,
     "id": "214450-실적-d7629d21-20261224",
     "first_seen": "2026-12-24",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "status": "일반",
     "stale": false
   },
@@ -18519,9 +18524,14 @@
         "press": "일요주간",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XZUd0bWJlZXZBUUVWcUlZcHhJM1J4d1U1c0Jkazk5OUlLRFU1azBZY0lybWkzd05aMHNrYm5QRThOcktXWWdwQXlqSzNVT2R1bHRheVJ2elR1eFhuZzg2Q1pyYldtOTFlQUFEdEVpdzA4bFcxZ0JybdIBckFVX3lxTE5mQWtJT2Z4WGo3emo5NFlGVC00RzRTM3Q5S2JzV2wxS1g0MDZCX3Z0MkRncUpRanFVNTM2Tl9iVVRla2pTbHp6M3hic2xlVVNfcXdScV9Kb3l5RXNqTHAzazdraUY3TEk4aV93bzZIVlJ2QQ?oc=5",
         "pub_date": "Thu, 24 Dec 2026 02:36:13 GMT"
+      },
+      {
+        "press": "일요주간",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mQWtJT2Z4WGo3emo5NFlGVC00RzRTM3Q5S2JzV2wxS1g0MDZCX3Z0MkRncUpRanFVNTM2Tl9iVVRla2pTbHp6M3hic2xlVVNfcXdScV9Kb3l5RXNqTHAzazdraUY3TEk4aV93bzZIVlJ2QdIBckFVX3lxTE5mQWtJT2Z4WGo3emo5NFlGVC00RzRTM3Q5S2JzV2wxS1g0MDZCX3Z0MkRncUpRanFVNTM2Tl9iVVRla2pTbHp6M3hic2xlVVNfcXdScV9Kb3l5RXNqTHAzazdraUY3TEk4aV93bzZIVlJ2QQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 02:36:13 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "090430-기타-adee1b8d-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-25",
@@ -18798,9 +18808,14 @@
         "press": "뉴스워커",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Q0FWenhsblliYzF0aFRMWDJyN0lpOFYwbWFDOW1VREtjVGxIWkM3UlhkNENTZ1JUck9QUms1ZC16UERpTTRObWFlMTJrdmdiZkJBZHJ5ZHYtTldZRDhoX0JYT2hnSnRuRzBheDdrem7SAXRBVV95cUxPZnBTdldiWV9KYU1XVDVrOW9PN3d6Wkhsd01CRGVyRkFnUzZIYm9LRnlSemx5c2N1amdkRzBJbmJ3Q1p0M2lNRXRSQkcyNHExX0pOQlJieXlDLU5CdEFKX0RQemZsQkVnMl9FYVNNeldsNUZoSg?oc=5",
         "pub_date": "Thu, 24 Dec 2026 02:50:00 GMT"
+      },
+      {
+        "press": "퍼블릭뉴스통신",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02TVc3RXZRUGVOYlN3bHdwekw2cVdfYlRUS0hfdUtpdUplUVBBRUJYYUMtMFJucEg4TkRCeFFiQlVBb3lrUHJmUDkxVzZELUJfOWNTaEpzWW9oZ3FPZ2Y1R2dOYmotVU8tT1Bv?oc=5",
+        "pub_date": "Fri, 25 Dec 2026 09:32:26 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "051600-기타-480e0079-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-25",
@@ -18827,7 +18842,7 @@
     "source_count": 1,
     "id": "226950-기타-37b38890-20261224",
     "first_seen": "2026-12-24",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "status": "일반",
     "stale": false
   },
@@ -19138,6 +19153,54 @@
     ],
     "source_count": 1,
     "id": "144510-기타-7ce00a2e-20261225",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "\"전기레인지 오작동 화재\"… 삼성전자 상대 손배 소송 - 미주조선일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "미주조선일보",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jX1BSczJ5S3dJTW9fRktOYWRtM2xqSkZNVkJrc2NxdlFSbHZXeGc0OUdoRndPcmZubExFb05oU0dEaXlrSEQ0QklEa1NESnpPamxhX2Zta1o3bVZBRVo1eE5lWUVCT2tTWms1Sy1xbEFaTWRDd0E?oc=5",
+        "pub_date": "Fri, 25 Dec 2026 07:30:57 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-리스크-6187955c-20261225",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK이노베이션",
+    "stock_code": "096770",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[주간 브리핑 12.25] SK이노베이션, SKIET 흡수합병 승인…분리막 투자 재편 - Korea IT Times",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Korea IT Times",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLTUpzV09jcVJ6TkNQaXBJRjA0dU4yeVFleUpjTlQ1U2FibDNKUkVLTmJpLTdLS3A5VExtTENSWnh2aU5Ja0VXQy1CVFloOFVkc3BQYWxabS04QnVGaWUzam1FWlluZW1sYU1IcFRHWnM?oc=5",
+        "pub_date": "Fri, 25 Dec 2026 03:34:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "096770-기타-a835e617-20261225",
     "first_seen": "2026-12-25",
     "last_updated": "2026-12-25",
     "status": "일반",
