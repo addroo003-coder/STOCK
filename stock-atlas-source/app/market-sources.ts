@@ -501,10 +501,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=006400",
     "news": {
-      "title": "[클릭 e종목]삼성SDI, 4분기 실적 기대치 밑돌듯…목표가↓",
-      "office": "아시아경제",
-      "date": "20261224",
-      "url": "https://n.news.naver.com/mnews/article/277/0005860539"
+      "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주...",
+      "office": "한국경제",
+      "date": "20261225",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369703"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/006400/news"
   },
@@ -1453,10 +1453,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=293490",
     "news": {
-      "title": "카카오게임즈, '도깨비의세계' 새해 로드맵 공개…1월 '일상초월' 업데...",
-      "office": "지디넷코리아",
+      "title": "카카오게임즈, '도깨비의세계' 이용자와 5000만원 기부…취약계층 아...",
+      "office": "스포츠조선",
       "date": "20261225",
-      "url": "https://n.news.naver.com/mnews/article/092/0002450941"
+      "url": "https://n.news.naver.com/mnews/article/076/0004478356"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/293490/news"
   },
