@@ -291,10 +291,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=347850",
     "news": {
-      "title": "먹는 비만약 내놓고 주사제 남긴 화이자…디앤디파마텍의 다음 수는",
+      "title": "이수스페셜티케미컬·계룡건설·디앤디파마텍[하나證 주간추천주]",
       "office": "이데일리",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427882"
+      "url": "https://n.news.naver.com/mnews/article/018/0006427885"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/347850/news"
   },
@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "\"하나만 산다면 2차전지\"…2027년 주목할 투자처로 꼽힌 이유",
+      "title": "\"삼성전자, 지금 안 살 이유 없다\"…내년 1월 주주환원책 주목",
       "office": "뉴시스",
-      "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407683"
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407702"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -1285,10 +1285,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=007660",
     "news": {
-      "title": "제이오, 이수페타시스 인수 무산 소송 1심 승소…계약금 반환 청구 기...",
-      "office": "이데일리",
+      "title": "제이오 측, 이수페타시스 매각 무산 소송 1심 승소",
+      "office": "헤럴드경제",
       "date": "20261217",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427049"
+      "url": "https://n.news.naver.com/mnews/article/016/0002738464"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/007660/news"
   },
@@ -2097,10 +2097,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000720",
     "news": {
-      "title": "['26 격랑] 정비사업 역대급 수주 잔치에도 건설사별 온도차 '뚜렷'",
-      "office": "더팩트",
-      "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/629/0000565395"
+      "title": "현대건설 ‘디에이치 반포124’…베일 벗었다",
+      "office": "스포츠서울",
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/468/0001290033"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000720/news"
   },
