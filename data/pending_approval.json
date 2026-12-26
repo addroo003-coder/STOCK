@@ -3882,45 +3882,6 @@
     "stale": false
   },
   {
-    "company": "오픈엣지테크놀로지",
-    "stock_code": "394280",
-    "sector": "AI 반도체",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "교차검증",
-    "is_mere_mention": false,
-    "headline": "오픈엣지테크놀로지, 국내 반도체 기업과 23억 규모 반도체 IP 라이선스 계약 - FA저널",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "FA저널",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sckhiN0dIWHhPemJVNkxWR2s1MEVNbHBvSzZXekFKa2cwbVJ2bEFzTi1ackc3Q0tuRUhaaHdiSTZHMmFvZk5uYXFfdHB2ZnU4TGtLeHdfaDQyZFFxRFg3eHREWDEzZnhwS0pr?oc=5",
-        "pub_date": "Tue, 15 Dec 2026 07:42:30 GMT"
-      },
-      {
-        "press": "디지털투데이",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxS3Q3X2dEMGFaYTRnTmIxeVoyUGNOaDFuOXB3bHhiak9maUZIVmlaRDFpejdJNkdBQklicFJLaWpFMjhrakFBSWNxc1FDN3ZSN2tjdWg5YUVXMHRzNEdjSG5NWUdodFNQWC1xc0RIS0tULXdTSDFlMGVUNA?oc=5",
-        "pub_date": "Tue, 15 Dec 2026 07:14:02 GMT"
-      },
-      {
-        "press": "데이터투자",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMHd5QU5neVNTRllDZnQ4UjZIQTJES1dDVnphQ3ZOWFBBOEczbnVhUlJjX2FlSkp1VGJfTFpyV0pKTVBDa0xYUFFTUmYwUmNiWkVpQXR3alRfbkRKYkk2XzZ5eDh2LXQ2ay1FTzZaQk1rOWM?oc=5",
-        "pub_date": "Tue, 15 Dec 2026 06:18:47 GMT"
-      },
-      {
-        "press": "톱스타뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zMUFYZ0lNUVlvZk1rS2pUZ3NWMnZYLWg0WC1feHlJN0p5VmJEUUxGRHlrZVYzVWt4UlVZMHFSZndvaVZfbTU1UXRGSFlQNjI2X2lydXF0TllMcnBvdGFyY1FuQU5JSzJHbl8zSmdRLWhrQQ?oc=5",
-        "pub_date": "Tue, 15 Dec 2026 06:28:05 GMT"
-      }
-    ],
-    "source_count": 4,
-    "id": "394280-기타-b9bf66af-20261215",
-    "first_seen": "2026-12-15",
-    "last_updated": "2026-12-16",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "한전기술",
     "stock_code": "052690",
     "sector": "원전·SMR",
@@ -17248,9 +17209,14 @@
         "press": "국민일보",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42REZvdGNKZWNwaFVVZk9sdGVnS3ZiSDZiV3ZCenFLTFlQQU0xRHRHRzFDREhnRktOMDlFRko4Zm9qY2VxZEVHdkN1N3VSbXBjOHhwSkZWd1k?oc=5",
         "pub_date": "Thu, 24 Dec 2026 07:55:18 GMT"
+      },
+      {
+        "press": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdno5TUlrN0FrSmQyX0FfaW50ZFR6Q3lCOEhyMWR0T2piNXJRT1RLbzNfaE00eXNoWGhJQktyY01oU3dBdVkyTnFPWFhYUldQYUdvZ1ZZeEpzVnd6Ui1xMjlxZjJsWXB1ZXVZazNlSDZCOWl1Z05uMVBKTHB4dTRpOHRodl9FSV9TMHdGOXFPRHY4Yml6QUQ0?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 08:02:33 GMT"
       }
     ],
-    "source_count": 13,
+    "source_count": 14,
     "id": "214450-실적-1d40730e-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-26",
@@ -17553,9 +17519,19 @@
         "press": "서울파이낸스",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NNUZyU05TUDVfNGFXUzBIRkxHbDZadFplaXRQbzFUUmI1cWZnQ3hxb3c5UGVJaWV0eGs2SE5nbHFjWFdIaVE1Q0JWbUlGOGVpUHV5OVpra1FaNXBiQ0RTUG9qZ1B1aGFzd2c?oc=5",
         "pub_date": "Thu, 24 Dec 2026 05:14:00 GMT"
+      },
+      {
+        "press": "파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kS2hvS3N6UUZwYVd1Sno1ZUlWUnU2c04tSmxKc2JoeXIzT1hFbFRpRE9Za0ZtZ1dCcGFFaWk5OEtnaU1SS1JZUERKVWUxeVNYTW5Kd2FKcWFHdw?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 09:12:59 GMT"
+      },
+      {
+        "press": "미디어펜",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kTGNheW1aU1I1QjNGWWMyM21qZjhDTEExbmFPZ29ZMjFLTG0tRlQwVFlodzQyQmJ6bzdPZm45Q3hMcFVHM2RjYnhNNFJHM3hEQXlkb9IBWEFVX3lxTE1ndzBWczAxRXV0WmpWVmpXTWtyZE53bnFqNjNseU56cXNBLTM2N2pla1RFUnNuSXlLMEJiY1g2eGFmVXRMUXNySzQwUVZTMTFfeS10dXlzNFQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 08:54:41 GMT"
       }
     ],
-    "source_count": 10,
+    "source_count": 12,
     "id": "454910-기타-87d34022-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-26",
@@ -17707,7 +17683,7 @@
     "source_count": 1,
     "id": "293490-기타-0467ad89-20261224",
     "first_seen": "2026-12-24",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "status": "일반",
     "stale": false
   },
@@ -17861,7 +17837,7 @@
     "source_count": 1,
     "id": "277810-기타-d43c39f0-20261224",
     "first_seen": "2026-12-24",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "status": "일반",
     "stale": false
   },
@@ -18528,6 +18504,30 @@
     ],
     "source_count": 1,
     "id": "373220-기타-e2a13922-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "파마리서치",
+    "stock_code": "214450",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "파마리서치, 브라질 파트너사와 '리쥬란' 독점 공급 계약 체결 - 약업닷컴",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNnlILU5oM3ZYRFVuN1pnZWZNd29WVGRnSmRpR0pyTG84UFhpMGR0MTVUQUE1OGJzSmhjdFI0d2E0Q0dXMTJ1TVhZQzRBSnJvWVVWd2czbHJ6OGNmc284RFlVQVI1bVphc1ZZVUF3MkJiYkNDekhvVHRSeGNnYWlRUkJXOS1rSVhwcHN4c0dYRldsOFBkYUI3MXpkeWpJZEE?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 00:31:19 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "214450-기타-32027592-20261226",
     "first_seen": "2026-12-26",
     "last_updated": "2026-12-26",
     "status": "일반",
