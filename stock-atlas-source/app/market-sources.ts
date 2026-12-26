@@ -291,10 +291,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=347850",
     "news": {
-      "title": "이수스페셜티케미컬·계룡건설·디앤디파마텍[하나證 주간추천주]",
+      "title": "먹는 비만약 내놓고 주사제 남긴 화이자…디앤디파마텍의 다음 수는",
       "office": "이데일리",
       "date": "20261219",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427885"
+      "url": "https://n.news.naver.com/mnews/article/018/0006427882"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/347850/news"
   },
@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "\"삼성전자, 지금 안 살 이유 없다\"…내년 1월 주주환원책 주목",
-      "office": "뉴시스",
+      "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
+      "office": "연합뉴스",
       "date": "20261227",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407702"
+      "url": "https://n.news.naver.com/mnews/article/001/0016521226"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "\"하나만 산다면 2차전지\"…2027년 주목할 투자처로 꼽힌 이유",
-      "office": "뉴시스",
-      "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407683"
+      "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
+      "office": "연합뉴스",
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/001/0016521226"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
