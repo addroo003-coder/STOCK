@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크...",
-      "office": "매일경제",
+      "title": "\"하나만 산다면 2차전지\"…2027년 주목할 투자처로 꼽힌 이유",
+      "office": "뉴시스",
       "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782928"
+      "url": "https://n.news.naver.com/mnews/article/003/0014407683"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -1901,10 +1901,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=166090",
     "news": {
-      "title": "디와이피엔에프, 하나머티리얼즈와 480억 규모 EPC 계약",
-      "office": "이데일리",
-      "date": "20261026",
-      "url": "https://n.news.naver.com/mnews/article/018/0006396470"
+      "title": "디와이피엔에프-하나머티리얼즈, 실리콘 음극재 양산공장 EPC 계약 체...",
+      "office": "동아일보",
+      "date": "20261027",
+      "url": "https://n.news.naver.com/mnews/article/020/0003757916"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/166090/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "메모리 정점론·글로벌 긴축·AI 백래시… 한국 경제 덮칠 삼중고",
-      "office": "조선비즈",
+      "title": "\"하나만 산다면 2차전지\"…2027년 주목할 투자처로 꼽힌 이유",
+      "office": "뉴시스",
       "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214077"
+      "url": "https://n.news.naver.com/mnews/article/003/0014407683"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
