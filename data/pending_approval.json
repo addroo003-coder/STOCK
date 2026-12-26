@@ -18633,5 +18633,125 @@
     "last_updated": "2026-12-26",
     "status": "일반",
     "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 SK하이닉스 美 D램 반독점 소송…법원 기각 불허에 본안 심리 - 센머니",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "센머니",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kNzdray1jUzBwZDV0NDNQc3hHRFlaYzk4b2VrQkY1ZnNKQnJZcGRnaXY1R3I0cHkwbUhTY0NWMFpyNlBmbjRUWUdrbkdSajBYc3F1QXdGNlhGNE84OTVyVXNYR1REVDdrSE1oSw?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 17:57:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-리스크-58ee4582-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스 'D램·HBM 2029년까지 사실상 완판'…삼성·SK 중국 공장 장비 승인은 31일 만료 - 글로벌이코노믹",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQUVYSWtrWC1fZmNEN1Q3aDJOTjUtWEVLXzItMmdpNUxqcENoWVk0YV9ZZWlBdk5tdms0WnBNT25LTlZUZ3k0dWZsZ0ZGTUU3NkgxZ0k5OUY5RGpjSlVzOTZsc3loOE1NcDE1cXNaQlZlWTVzbnJmNzFfdWhwUGllWmJR?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 18:35:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-deccfec2-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 SK하이닉스 美 D램 반독점 소송…법원 기각 불허에 본안 심리 - 센머니",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "센머니",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kNzdray1jUzBwZDV0NDNQc3hHRFlaYzk4b2VrQkY1ZnNKQnJZcGRnaXY1R3I0cHkwbUhTY0NWMFpyNlBmbjRUWUdrbkdSajBYc3F1QXdGNlhGNE84OTVyVXNYR1REVDdrSE1oSw?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 17:57:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-리스크-58ee4582-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "KGM-삼성SDI, 원통형 배터리팩 개발 및 전략적 파트너십 MOU 체결 - 다나와 자동차",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "다나와 자동차",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmZyZHBnSUZid01GTmowUmlOM0hnZ2JkbVdva2VaYnpyNlg4WVJIOW5rMVJnYTJHa3lqZ0VhYU9QUzk4Q3dUdGN4cTJLV0VHNGd2bzZWTXlzWE85cUxScVFZYXMwMlJuU3lieHBndkdtQldmRG56MjZfUmZYMjlwc2dzTGxidE1nS0liQ3kzSklmZVFaeDg2ZFc0Q3dJWk15UkJN?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 07:04:59 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-기타-b617ccc1-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "아모레퍼시픽",
+    "stock_code": "090430",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "아모레퍼시픽, 설화수 영국·일본 고급 유통망 확대 - Traders Union",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZndmN3JwNlJ4RWlJdTZLX1Z3VTgtU0ZxZkoycXlXaWhZS0xZajU1QXFIQVRZZy1CeGI5aGc1VThOMzdjVWhmQ0lGUkZyOEJKZVJ6LUwtWmVidGllR1JDXzBjZUtjVVFDd092S1NmTlItdjVfUnR6SFFyWE5nbVFmNVdHaFNhR2pZdGhWOWFYcnJoRjY3N1FsNUtjQkhFeFBLcXZrNHMtRW0?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 05:39:24 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "090430-기타-e4555d31-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
   }
 ]
