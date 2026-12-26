@@ -2092,6 +2092,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "277810-자본-5b791297-20261221",
+      "category": "자본",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "지난해 계열사 80개 늘린 삼성전자… 올해 상반기에만 16조 규모 자사주 소각 추진 - 동아일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMizgVBVV95cUxPNzlCX3kweUxzdjJhV0NaczZYNEZXRDZBc25mdTJYenRESnA1aXFRaUx0Z0FVaS1uZkpUV3lzazRZdXhTdDd6dWNSandtNWZfeFo3bE9YdXhYeU1TVkROdnRZMGUxYnNwZGNkR3dMdGU0NVI1enI2ci1oR2FuS2Yxb192MmpSeHpDcTVVOWo3UDlzdk4xN2NMbXF0QUZCbTgzMDBPSl80TlpEQlp2WGphbW92V3k5bjJPQTlRNkFpOVdZQXAyU2FkVnRmMlJHR09SLWVCSWRJVTR6VlFOZVlYd2RLNHVCc0dQdWFzU0R0clZyaDZxbjlGeW0xM3k1ZElzbFZIZFQ4bEN4ZTdYcmUxNFZvb1VBcFk5VVdOaHk4YTdTeWx4dXF1NmI4QVRoT3EwTkhDQW1VcWJmRFNJMGFKUVNfSF9VX3lTZno4WUllR3Q5R0RlUDFBTFM4VHJNQTNnRUlXbzd3a3MycVlhdXhaaFIwdFIxOTlvWjVaMmVicTBVS2JxREhPbzM2MHhaeTR6VWZ4eFJZaTN2MUtMUDBEWTExQkxwUVRET2p2MnR2NUgwMzZpRHFqUUtQMVExWVFYQUM4YkwtNTlYanI0ZGlSbVRRZXZldHhEMzNlRW9mb25FWG5WbGZ3UXR1OFREVWFYckNlaWNvMkxDMWUxZ292TWVVTFo1eGx3ZVI2d1dGQnR1TDdRNC1lcm5hS0lzSHZ4RGNCSzNUNEFLYXFCRjBOdGxLMHVqdU1qOUZ5SjlZbTNRdmlzM0V5TkJMY3hLenp1RlNQZXB4bXlVUWlIVi1wSWxSWlBaU3QtM2dYekd2VUhwcDJTcW5yWVN3Wld6d0tDSEJnQWc0TERUQ2t1dzhCamRLbWE1V0E4eFhacnJfdVZhOXAtQV9YNEs1NTFiTndfRzM2R0M4ZmdqUjZtTzN1QmNOYUEweXhxZWV4Tk5R0gFmQVVfeXFMTk9hd21wZ3hxMUxyVHlvSUdseHF6aFptaTBUR2doUEVFWmlBLXFtN0s1MC1kR1hwX0R6OVRzRG5GS0hLT3VmZU8tUG5ob0syTkVaUFpfUUZGem9qY2llU3NRVGdqSFBB?oc=5",
+          "pub_date": "Sun, 20 Dec 2026 23:29:55 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-26",
+      "stale": false
+    },
+    {
       "id": "277810-기타-8f262c0d-20261224",
       "category": "기타",
       "direction": "중립",
@@ -2217,28 +2239,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 2,
-      "first_seen": "2026-12-24",
-      "last_updated": "2026-12-26",
-      "stale": false
-    },
-    {
-      "id": "277810-기타-31a9b153-20261224",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[시황] 기관 1.5조 사자…코스피 5246, AI·로봇 강세 - 경제타임스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "경제타임스",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CRUtNaV9xWXZia1ZUb0x1ZFpRcFZXaEY0T2dva1cxSkdOMjFsZWNCMTdaQy1HYmxuMjBEaHJ4YXM4R3Y4aU55V21CbmFaeEJJcEhz?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 07:12:27 GMT"
-        }
-      ],
-      "source_count": 1,
       "first_seen": "2026-12-24",
       "last_updated": "2026-12-26",
       "stale": false
@@ -4121,6 +4121,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "080220-기타-f56ee9ce-20261225",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "카카오·대한항공 넥스트레이드 입성…신풍제약은 제외 - 자본시장뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "자본시장뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mSUZMV3VSUkxPX0E5dzR0bmUzVER2bzRjTzQ5YnJybG9pdDVoa2I2b1FZWnRJbHdzaGFiVndhT1Jhd3dOVEJaUk9uTnNNOGg0RDN4VzRGUU90YjBSeW5zQnNLSjJldDd4?oc=5",
+          "pub_date": "Fri, 25 Dec 2026 01:30:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-26",
+      "stale": false
+    },
+    {
       "id": "080220-기타-9c565475-20261223",
       "category": "기타",
       "direction": "중립",
@@ -4183,28 +4205,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-24",
-      "last_updated": "2026-12-25",
-      "stale": false
-    },
-    {
-      "id": "080220-기타-f56ee9ce-20261225",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "카카오·대한항공 넥스트레이드 입성…신풍제약은 제외 - 자본시장뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mSUZMV3VSUkxPX0E5dzR0bmUzVER2bzRjTzQ5YnJybG9pdDVoa2I2b1FZWnRJbHdzaGFiVndhT1Jhd3dOVEJaUk9uTnNNOGg0RDN4VzRGUU90YjBSeW5zQnNLSjJldDd4?oc=5",
-          "pub_date": "Fri, 25 Dec 2026 01:30:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-25",
       "last_updated": "2026-12-25",
       "stale": false
     },
@@ -11754,6 +11754,33 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "006260-기타-332dc875-20261223",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "LS(DEW98) 종합정보 - 다나와 자동차",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "다나와 자동차",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlX0ZkOW1DQ0d2SFJRc0Nxb0NDWVV0alVjZ2hJaG9VUG16SDEweVlDSlM2bk1DZHZfT0paZEdlRm9aekljSzFLR3dkRkdFMWVBUlhla0ZVQXY?oc=5",
+          "pub_date": "Wed, 23 Dec 2026 04:52:38 GMT"
+        },
+        {
+          "press": "다나와 자동차",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zMDBDaVRPbUFkU2pxNWZINTEwajJENzlxTUt0bEhmaFZWU2lRN2wzSUhmVHZYWFlFR0NtNThhRjhHVUdQR1hFeTVqRFNRMTRDMUZzYktLQXY?oc=5",
+          "pub_date": "Sat, 26 Dec 2026 02:28:23 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-26",
+      "stale": false
+    },
+    {
       "id": "006260-정책-2633bea6-20261224",
       "category": "정책",
       "direction": "중립",
@@ -11812,28 +11839,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "뉴데일리 경제",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vYXlqSzYxUURWcTRaRzlaMXdsYkZjNTdFSVFQU1h2M0xLSTRNV1RRNFluUWZsUzBrVWZJd0FMenJ1QmMyZkt1SHdkTzVRZ1lLd0NHVFN4T0gyUHVoQUptUTU0TG1hdjFGdFBJV1pobjZ0SzQtZHpwSy1WVdIBgAFBVV95cUxQY0R3MGlTakpQOEczRHNISEJramxGMjJZYkdJbEhNY3RxZDNLNV9CZG9fbmtfQUtVU3A4Zk9UNGZGcENSY2VtV3hkaWpGajJVdzllbVRBMHlFb3M2SUtiN1ZxcEVNN3ZqYlNZLUdVS3l2VzFpQkJJLWVhV1kzejlKZA?oc=5",
           "pub_date": "Thu, 24 Dec 2026 05:20:33 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-24",
-      "last_updated": "2026-12-26",
-      "stale": false
-    },
-    {
-      "id": "006260-기타-6d3fd821-20261224",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "[특징주] LS에코에너지 급락…미·중 무역휴전 연장 여파 - 자본시장뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82T0NXNmhJUWZfWFpRRzl4SENMcG5fTFZHbGJWaEJVNzlkd2Z0QU9oLTdER1dqZlFyekl0enlZMDBuS1ZzZUlYMlhpeWhDNUJtay1VZ05RaTM4ZHpXTFdJc3RrcExJNXhz?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 09:30:00 GMT"
         }
       ],
       "source_count": 1,
@@ -29192,6 +29197,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "123330-기타-919dfcb1-20261226",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "아이토픽광학, 신규 브랜드 ‘컬러제닉(COLORZENIC)’ 선보여 - 한국안경신문",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "한국안경신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWWZDNUJDak5YWVF0czdOYVRNYUhHcjFlWVA1WkRlRlpkeXM0eW5ZYm85OFBhSE1SWEc1dkd0OGZmMXZwcmV3MWFSVFVvVktVblJqYnA4a0ZZUnExdzhKSDdNcGxDTTRTVjdpWdIBcEFVX3lxTFBFdXVFNi1vNWNnR09SWGtSSHhTS0g3WHdfSVprX2E3OUtiTTROVmVkelJ1NDI5TEFpTFcxb0JVZ1lmeTJsOHZNVGJrT3pQeFkyZEpRb2d0OU11UmdVRnBKdFRlMWFNYjdvdVNHMkpWWTQ?oc=5",
+          "pub_date": "Fri, 25 Dec 2026 06:52:13 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "stale": false
+    },
+    {
       "id": "123330-기타-9aa5d33d-20261223",
       "category": "기타",
       "direction": "중립",
@@ -29265,28 +29292,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "대한경제",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhTXhIWVN1ZGxiYmpFUU1wTmNROF8tcG0yazJSN0szMUxQbXpFN1VEei1fbF81bUV6bnAxU1c2SnhNc3g0d1JTN1JDSDBqb2FIOXJySTdBNFQySFFqQVhRbTc1bGU5Y3psZV8zZGRvb05sa21W?oc=5",
           "pub_date": "Tue, 22 Dec 2026 21:00:20 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-23",
-      "last_updated": "2026-12-24",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-635493cf-20261223",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "파일을 열 수 없을 때 확인할 블랙잭 만화 형식 정보 - www.macktakflash.com",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "www.macktakflash.com",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNVjBfRGxfYlVlRHpZbEdJaWpCd2FEYzk3a3ZYRlNCYjB6aEIwZlJZOTFqMVd3X2lFdXVqQUdvM1R1M1VXZk1hekZtSkRZbkNKVmRNaEhyc0U3dkYtT1NFMDB4eHJ0RVhMSHFEV1loTmhIc1ZTOG1NeGVEUmUxQWxvZHlBZ3FkWUFmZTh6SW1pSm1TRXpyMFI2VzI4aUZrekpBaE1hengyYU9pYnppYmhhNUY0M2xhb3RVeGhFWUZObkdmbWhiZHhpTm1vRWNEVmZLd3JpdTN1bi11bDU0ZGVyTElZb05MZk5WN3pnRTAzNVAyUldwcG5Hbk5OY01xeWw1U3hGMXUxU1RTT2x3LVBoUnNPQQ?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 21:03:46 GMT"
         }
       ],
       "source_count": 1,
@@ -36511,30 +36516,25 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "323280-수주-398fa77a-20261222",
-      "category": "수주",
-      "direction": "긍정",
-      "confidence": "확정",
+      "id": "323280-기타-2d076234-20261226",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "단일판매ㆍ공급계약체결              ",
-      "source_type": "dart",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "사라지는 자리, 남는 문장 - 브런치",
+      "source_type": "news",
       "sources": [
         {
-          "press": "DART",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900300",
-          "pub_date": "20261222"
-        },
-        {
-          "press": "DART",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900389",
-          "pub_date": "20261223"
+          "press": "브런치",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vSmRUdVAwQ2dHdDZ1eUJaTVB1ckt3SVRQVDNHaGtVc09sVUNtZU1RVW43OGRZYURhbVBERml2UHdyYTZxNEJBemR2RjNSZGJWMmZGM3F5bDY?oc=5",
+          "pub_date": "Sat, 26 Dec 2026 12:59:28 GMT"
         }
       ],
-      "source_count": 2,
-      "first_seen": "2026-12-22",
-      "last_updated": "2026-12-25",
+      "source_count": 1,
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
       "stale": false
     }
   ],

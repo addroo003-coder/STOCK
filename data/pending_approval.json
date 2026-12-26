@@ -3727,30 +3727,6 @@
     "stale": false
   },
   {
-    "company": "제닉",
-    "stock_code": "123330",
-    "sector": "화장품·엔터",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "나카스가 가쓰유키, 'JRPA 어워드 2026' 특별상 수상… 레이스 사진가가 뽑는 '올해의 포토제닉' 역대 최다 4회 기록 - Webike Japan",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "Webike Japan",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdDJvQUhsX0NxX3JpLTBKQk1qMXJNN1ZUaVlLZlQ1RmFXcHc0SFZLOTRIRXNYU0oyd0tMZ2JtY0xtT2p5cWw4djdEb2tHbVFJXzQtVGxtUXJDRW9JYUJOV29rTDRfaUxQUUNtcTk1Sm83dlNhUl9zTWdwZGg2ZXRoV2RhZldHQ3ZWYm1uYlhMWjdtYXJzcENHbjFHMk5ISkZVYlVBQTJEV3M1bjhFcm1vdVhoSTlSQU9NUmxGejh0czZFdmdpUlR2akp0S3Z1bWZ2YkFzQm5nemFWNHREaTcwMmtkWUdSWUlNY0VJMkdUdTJ0dk5DUFNPYTFxWjdxZnc2dlN6SHRXS3NxM3k3a1I3aWNnLTY?oc=5",
-        "pub_date": "Mon, 14 Dec 2026 03:31:18 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "123330-기타-be4be92a-20261215",
-    "first_seen": "2026-12-15",
-    "last_updated": "2026-12-15",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "오픈엣지테크놀로지",
     "stock_code": "394280",
     "sector": "AI 반도체",
@@ -18605,6 +18581,54 @@
     ],
     "source_count": 1,
     "id": "000660-기타-2f7a4f8b-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS",
+    "stock_code": "006260",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LS에코에너지, 베트남 생산법인 AI 데이터센터·희토류 사업 확대 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41QWhzbjI4dkJfYjVJQ0pFX3Y4Wk9uU3BUTFo1Vk5LOEdrZVhpMXVFUFQ2eXlpRG1RYWlqeDZlUjlPUHdCcjMxSkcyRWZGSXNsOGh6amVkbGhVTE5xemhrYXk4a0FTWHdJWXExVXZNZ2VGUQ?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 14:54:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006260-기타-2852a1ec-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LS에코에너지",
+    "stock_code": "229640",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LS에코에너지, 베트남 생산법인 AI 데이터센터·희토류 사업 확대 - 웹이코노미",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "웹이코노미",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41QWhzbjI4dkJfYjVJQ0pFX3Y4Wk9uU3BUTFo1Vk5LOEdrZVhpMXVFUFQ2eXlpRG1RYWlqeDZlUjlPUHdCcjMxSkcyRWZGSXNsOGh6amVkbGhVTE5xemhrYXk4a0FTWHdJWXExVXZNZ2VGUQ?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 14:54:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "229640-기타-2852a1ec-20261226",
     "first_seen": "2026-12-26",
     "last_updated": "2026-12-26",
     "status": "일반",
