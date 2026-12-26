@@ -15,6 +15,7 @@ const PRICE_H = 280;
 const VOLUME_H = 64;
 const GAP = 22;
 const TOP = 12;
+const MIN_COUNT = 20;
 const AXIS_W = 66;
 const HEIGHT = TOP + PRICE_H + GAP + VOLUME_H + 26;
 
@@ -37,12 +38,18 @@ export function StockChart({ code, name }: { code: string; name: string }) {
   const [loaded, setLoaded] = useState<{ key: string; candles: Candle[] | null }>({ key: "", candles: null });
   const [width, setWidth] = useState(0);
   const [hover, setHover] = useState<number | null>(null);
+  const [zoom, setZoom] = useState<number | null>(null); // 화면에 보일 봉 개수. null이면 화면 폭에 맞춘 기본값
+  const [offset, setOffset] = useState(0); // 최신 봉에서 과거로 밀린 봉 개수
+  const pointers = useRef(new Map<number, number>());
+  const gesture = useRef<{ x: number; offset: number; time: number; mode: "pan" | "read" | "pinch" | null; gap: number; count: number } | null>(null);
   const box = useRef<HTMLDivElement>(null);
   const key = `${code}-${frame}`;
 
   useEffect(() => {
     const controller = new AbortController();
     setHover(null);
+    setZoom(null);
+    setOffset(0);
     fetch(`/api/chart?code=${code}&tf=${frame}`, { signal: controller.signal })
       .then((response) => response.ok ? response.json() as Promise<{ candles: Candle[] }> : Promise.reject(new Error("chart")))
       .then((data) => setLoaded({ key, candles: data.candles }))
@@ -63,9 +70,13 @@ export function StockChart({ code, name }: { code: string; name: string }) {
 
   const view = useMemo(() => {
     if (!candles || plotW <= 0) return null;
-    const count = Math.min(candles.length, Math.max(30, Math.min(120, Math.floor(plotW / 6))));
-    const from = candles.length - count;
-    const shown = candles.slice(from);
+    const maxCount = Math.min(candles.length, Math.max(MIN_COUNT, Math.floor(plotW / 3)));
+    const minCount = Math.min(MIN_COUNT, maxCount);
+    const count = Math.max(minCount, Math.min(maxCount, zoom ?? Math.max(30, Math.min(120, Math.floor(plotW / 6)))));
+    const maxOffset = candles.length - count;
+    const moved = Math.min(offset, maxOffset);
+    const from = maxOffset - moved;
+    const shown = candles.slice(from, from + count);
     const averages = AVERAGES.map(({ span, className }) => ({
       span, className,
       values: shown.map((_, i) => {
@@ -94,8 +105,8 @@ export function StockChart({ code, name }: { code: string; name: string }) {
         lastX = x(i);
       }
     });
-    return { shown, averages, ticks: niceTicks(min, max), slot, x, y, volumeY, labels, count, before: candles[from - 1] };
-  }, [candles, plotW, frame]);
+    return { shown, averages, ticks: niceTicks(min, max), slot, x, y, volumeY, labels, count, minCount, maxCount, moved, maxOffset, before: candles[from - 1] };
+  }, [candles, plotW, frame, zoom, offset]);
 
   const active = view ? Math.min(hover ?? view.count - 1, view.count - 1) : 0;
   const current = view?.shown[active];
@@ -104,16 +115,70 @@ export function StockChart({ code, name }: { code: string; name: string }) {
   const changeTone = !change ? "flat" : change > 0 ? "up" : "down";
   const unit = FRAMES.find((item) => item.key === frame)!.unit;
 
+  const clampOffset = (value: number) => Math.max(0, Math.min(view?.maxOffset ?? 0, value));
+
+  function move(bars: number) {
+    if (!view) return;
+    setHover(null);
+    setOffset(clampOffset(view.moved + bars));
+  }
+
+  // 확대·축소해도 화면 가운데 봉이 그 자리에 있게 한다. 최신 화면에서는 최신 봉에 붙여 둔다.
+  function resize(target: number) {
+    if (!view || !candles) return;
+    const next = Math.max(view.minCount, Math.min(view.maxCount, Math.round(target)));
+    const shift = view.moved ? Math.round((view.count - next) / 2) : 0;
+    setHover(null);
+    setZoom(next);
+    setOffset(Math.max(0, Math.min(candles.length - next, view.moved + shift)));
+  }
+
   function pick(event: React.PointerEvent<SVGSVGElement>) {
     if (!view) return;
-    const offset = event.clientX - event.currentTarget.getBoundingClientRect().left;
-    setHover(Math.max(0, Math.min(view.count - 1, Math.floor(offset / view.slot))));
+    const x = event.clientX - event.currentTarget.getBoundingClientRect().left;
+    setHover(Math.max(0, Math.min(view.count - 1, Math.floor(x / view.slot))));
+  }
+
+  const pinchGap = () => { const [a, b] = [...pointers.current.values()]; return Math.max(20, Math.abs(a - b)); };
+
+  function press(event: React.PointerEvent<SVGSVGElement>) {
+    if (!view || (event.pointerType === "mouse" && event.button !== 0)) return;
+    pointers.current.set(event.pointerId, event.clientX);
+    event.currentTarget.setPointerCapture(event.pointerId);
+    const pinch = pointers.current.size === 2;
+    gesture.current = { x: event.clientX, offset: view.moved, time: event.timeStamp, mode: pinch ? "pinch" : null, gap: pinch ? pinchGap() : 0, count: view.count };
+    if (pinch) setHover(null); else pick(event);
+  }
+
+  // 바로 밀면 기간 이동, 잠깐 누르고 있다가 움직이면 날짜별 시세 읽기, 두 손가락은 확대·축소
+  function drag(event: React.PointerEvent<SVGSVGElement>) {
+    const g = gesture.current;
+    if (!view) return;
+    if (!g || !pointers.current.has(event.pointerId)) { if (event.pointerType === "mouse") pick(event); return; }
+    pointers.current.set(event.pointerId, event.clientX);
+    if (g.mode === "pinch") { if (pointers.current.size === 2) resize(g.count * g.gap / pinchGap()); return; }
+    const distance = event.clientX - g.x;
+    if (!g.mode && Math.abs(distance) > 6) g.mode = event.pointerType !== "mouse" && event.timeStamp - g.time > 350 ? "read" : "pan";
+    if (g.mode === "pan") { setHover(null); setOffset(clampOffset(g.offset + Math.round(distance / view.slot))); }
+    if (g.mode === "read") pick(event);
+  }
+
+  function release(event: React.PointerEvent<SVGSVGElement>) {
+    pointers.current.delete(event.pointerId);
+    // 두 손가락 중 하나만 뗐을 때 남은 손가락이 화면을 튀게 하지 않도록 둘 다 뗄 때까지 기다린다
+    if (!pointers.current.size) gesture.current = null;
   }
 
   function step(event: React.KeyboardEvent) {
-    if (!view || !["ArrowLeft", "ArrowRight", "Escape"].includes(event.key)) return;
+    if (!view || !["ArrowLeft", "ArrowRight", "Escape", "+", "=", "-"].includes(event.key)) return;
     event.preventDefault();
-    setHover(event.key === "Escape" ? null : Math.max(0, Math.min(view.count - 1, active + (event.key === "ArrowLeft" ? -1 : 1))));
+    if (event.key === "Escape") return setHover(null);
+    if (event.key === "-") return resize(view.count * 1.4);
+    if (event.key === "+" || event.key === "=") return resize(view.count / 1.4);
+    const next = active + (event.key === "ArrowLeft" ? -1 : 1);
+    if (next < 0) setOffset(clampOffset(view.moved + 1));
+    else if (next >= view.count) setOffset(clampOffset(view.moved - 1));
+    setHover(Math.max(0, Math.min(view.count - 1, next)));
   }
 
   return (
@@ -151,8 +216,8 @@ export function StockChart({ code, name }: { code: string; name: string }) {
             </figure>
           )}
           {view && (
-            <svg width={width} height={HEIGHT} role="img" tabIndex={0} aria-label={`${name} 최근 ${view.count}${unit} 캔들 차트. 좌우 화살표 키로 날짜를 옮길 수 있습니다.`}
-              onPointerMove={pick} onPointerDown={pick} onPointerLeave={(event) => event.pointerType === "mouse" && setHover(null)} onKeyDown={step} onBlur={() => setHover(null)}>
+            <svg width={width} height={HEIGHT} role="img" tabIndex={0} aria-label={`${name} 최근 ${view.count}${unit} 캔들 차트. 좌우 화살표 키로 날짜를 옮기고 +와 - 키로 확대·축소할 수 있습니다.`}
+              onPointerDown={press} onPointerMove={drag} onPointerUp={release} onPointerCancel={release} onPointerLeave={(event) => event.pointerType === "mouse" && setHover(null)} onKeyDown={step} onBlur={() => setHover(null)}>
               {view.ticks.map((tick) => <g key={tick}><line className="chart-grid" x1={0} x2={plotW} y1={view.y(tick)} y2={view.y(tick)} /><text className="chart-tick" x={plotW + 8} y={view.y(tick) + 4}>{won(tick)}</text></g>)}
               {view.labels.map((label) => <text key={label.i} className="chart-tick" x={view.x(label.i)} y={HEIGHT - 6} textAnchor="middle">{label.text}</text>)}
               <text className="chart-tick" x={plotW + 8} y={HEIGHT - 26 - VOLUME_H + 8}>거래량</text>
@@ -178,6 +243,20 @@ export function StockChart({ code, name }: { code: string; name: string }) {
             </svg>
           )}
         </div>
+
+        {view && <div className="chart-controls">
+          <div role="group" aria-label="기간 이동">
+            <button onClick={() => move(Math.ceil(view.count * 0.7))} disabled={view.moved >= view.maxOffset}>◀ 과거</button>
+            <button onClick={() => move(-Math.ceil(view.count * 0.7))} disabled={!view.moved}>최근 ▶</button>
+            <button onClick={() => move(-view.moved)} disabled={!view.moved}>오늘로</button>
+          </div>
+          <span>{dotted(view.shown[0][0])} ~ {dotted(view.shown[view.count - 1][0])}</span>
+          <div role="group" aria-label="확대·축소">
+            <button aria-label="축소, 더 긴 기간 보기" onClick={() => resize(view.count * 1.4)} disabled={view.count >= view.maxCount}>−</button>
+            <button aria-label="확대, 더 짧은 기간 보기" onClick={() => resize(view.count / 1.4)} disabled={view.count <= view.minCount}>+</button>
+          </div>
+          <p>차트를 옆으로 밀면 지난 기간을 볼 수 있습니다. 한 번 누르면 그날 시세가 나옵니다.</p>
+        </div>}
 
         {candles && <details className="chart-table"><summary>최근 10개 시세 표로 보기</summary><div><table>
           <thead><tr><th>날짜</th><th>시가</th><th>고가</th><th>저가</th><th>종가</th><th>거래량</th></tr></thead>

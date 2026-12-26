@@ -374,7 +374,8 @@ legend { color: #9aabb2; font-size: 12px; }
 .chart-legend i.ma-short { background: #c98500; }
 .chart-legend i.ma-long { background: #9085e9; }
 .chart-box { position: relative; }
-.chart-box svg { display: block; touch-action: pan-y; cursor: crosshair; }
+.chart-box svg { display: block; touch-action: pan-y; cursor: crosshair; user-select: none; -webkit-user-select: none; }
+.chart-box svg:active { cursor: grabbing; }
 .chart-box svg:focus:not(:focus-visible) { outline: none; }
 .chart-grid { stroke: rgba(255,255,255,.08); }
 .chart-tick { fill: #8fa3ab; font-size: 11px; font-variant-numeric: tabular-nums; }
@@ -390,6 +391,11 @@ legend { color: #9aabb2; font-size: 12px; }
 .chart-cross line { stroke: rgba(255,255,255,.45); stroke-dasharray: 3 3; }
 .chart-cross rect { fill: #dce6e8; }
 .chart-cross text { fill: #0b1c29; font-size: 11px; font-weight: 700; }
+.chart-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 12px; color: #a9bac0; font-size: 13px; font-variant-numeric: tabular-nums; }
+.chart-controls > div { display: flex; gap: 6px; }
+.chart-controls button { min-width: 44px; min-height: 40px; padding: 0 12px; border: 1px solid rgba(255,255,255,.18); background: transparent; color: #dce6e8; font-size: 13px; cursor: pointer; }
+.chart-controls button:disabled { opacity: .35; cursor: default; }
+.chart-controls p { flex-basis: 100%; margin: 0; color: #879ba3; font-size: 12px; }
 .chart-message { margin: 0; padding: 60px 0; text-align: center; color: #879ba3; font-size: 13px; }
 .chart-fallback { margin: 0; }
 .chart-fallback img { display: block; width: 100%; max-width: 700px; margin: 0 auto; background: #fff; }
@@ -407,6 +413,9 @@ legend { color: #9aabb2; font-size: 12px; }
   .chart-heading { padding: 24px 20px 16px; }
   .chart-content { padding: 0 20px 16px; }
   .chart-source { padding: 15px 20px; }
+  .chart-controls > span { order: -1; flex-basis: 100%; }
+  .chart-controls { column-gap: 6px; }
+  .chart-controls button { padding: 0 8px; }
 }
 
 .analysis-panel { margin-top: 22px; border: 1px solid rgba(255,255,255,.13); background: rgba(11,28,41,.72); }

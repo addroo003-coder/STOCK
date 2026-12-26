@@ -1,6 +1,6 @@
 // 네이버 증권의 일·주·월봉을 받아 차트용으로 정리한다.
 // 브라우저가 네이버를 직접 부르면 CORS로 막히므로 서버(Worker)가 대신 받아 온다.
-const YEARS = { day: 2, week: 5, month: 16 } as const;
+const YEARS = { day: 5, week: 20, month: 45 } as const;
 type Timeframe = keyof typeof YEARS;
 
 const ymd = (date: Date) => date.toISOString().slice(0, 10).replaceAll("-", "");
