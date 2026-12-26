@@ -487,10 +487,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
-      "office": "연합뉴스",
+      "title": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+      "office": "뉴스1",
       "date": "20261227",
-      "url": "https://n.news.naver.com/mnews/article/001/0016521226"
+      "url": "https://n.news.naver.com/mnews/article/421/0009366003"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -2293,10 +2293,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=006260",
     "news": {
-      "title": "20년 만에 매출 35배…LS에코에너지, 베트남서 UC·희토류로 ‘제2 도...",
-      "office": "서울경제",
-      "date": "20261223",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695773"
+      "title": "커피 내리고 그림 그리고…LS가 넓히는 장애인 일자리 '눈길'",
+      "office": "뉴스1",
+      "date": "20261225",
+      "url": "https://n.news.naver.com/mnews/article/421/0009364823"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/006260/news"
   },
@@ -2307,10 +2307,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=010120",
     "news": {
-      "title": "초고압 변압기 넘어 '배전'으로…LS일렉트릭, 북미 AI 전력망 정조준",
+      "title": "블룸에너지 날개 단 LS일렉트릭, 누적 수주 5억 달러 돌파",
       "office": "뉴시스",
-      "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407129"
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407783"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/010120/news"
   },
@@ -2405,10 +2405,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "report": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
-      "office": "연합뉴스",
+      "title": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+      "office": "뉴스1",
       "date": "20261227",
-      "url": "https://n.news.naver.com/mnews/article/001/0016521226"
+      "url": "https://n.news.naver.com/mnews/article/421/0009366003"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
