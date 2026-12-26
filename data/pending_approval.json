@@ -18753,5 +18753,125 @@
     "last_updated": "2026-12-26",
     "status": "일반",
     "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[증시 PICK] 삼성전자·SK하이닉스 반등해도 본전 못 찾는다?…레버리지 ETF 6조원 손실의 경고 - 데일리25",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rZWFJUm16WVRNOTIwVGNuSnZacWZDN2MzS1hzRGF1Nl9ucTB6YWFobm9OVFB5ZzQzT2hYSFBPbDl5ZWZITmdvLWNpeG83Tm1Feml0NmhOanoxWVZDQ094WkJ6X0IzVEI2Q0VXcDZ3?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 21:30:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-774a2c04-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[증시 PICK] 삼성전자·SK하이닉스 반등해도 본전 못 찾는다?…레버리지 ETF 6조원 손실의 경고 - 데일리25",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rZWFJUm16WVRNOTIwVGNuSnZacWZDN2MzS1hzRGF1Nl9ucTB6YWFobm9OVFB5ZzQzT2hYSFBPbDl5ZWZITmdvLWNpeG83Tm1Feml0NmhOanoxWVZDQ094WkJ6X0IzVEI2Q0VXcDZ3?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 21:30:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-774a2c04-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "셀트리온, 램시마 액상 제형 호주 허가…유럽 이어 시장 확대 - 메디코파마",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "메디코파마",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0RXpheGpOTkVGeElGdUFISmkyYWtQWXU0X0JkT0NVWksxaGhhVE5ELVAzVDNscEYwSERZTVZ6Y3hIc1JEX0tuRkpuQ2hKdnRjVlN2T0JoT0pVRGNBdERlTjJLaDV3T0VvR3JmTzJCMS1HQQ?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 23:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-2c737546-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "LG에너지솔루션",
+    "stock_code": "373220",
+    "sector": "이차전지·ESS",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "LG에너지솔루션, 2026년 1분기 적자 전환 - 다나와 자동차",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "다나와 자동차",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vbkVyNGhTc0lCalk5d1A2OEJub0oyX3pTYnItd0xzeWF0MHoxcEJ1Y2tBYUd3UktGM3NIb1RHQndkR2x6dXFDcGVybkhUSUF3azV3bFVQOF9VOVNGOHlualNB?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 08:20:56 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "373220-리스크-ac5381ce-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "컴투스",
+    "stock_code": "078340",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "컴투스홀딩스 정철호, '장르·플랫폼' 다각화…글로벌 사업확대 - 신아일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "신아일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2VVU5SHV4LUNpZDhGV2hxQ3ZocUliSG42WVEyS094amVaNTExNk8wSFdGTlA5aE1Idm50NV93ZUhteEVRQlNIVTFZRTVSWWh1WWRkZW9iRzFyNV8xUWRnWUdxU2JDT3RsTUs4anhucC0?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 23:10:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "078340-기타-5dcdd5f0-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
   }
 ]
