@@ -7,6 +7,7 @@ import { marketSourcesByStock } from "./market-sources";
 import { issuesByStock } from "./issues-data";
 import { companyAnalysisByStock } from "./company-analysis-data";
 import { watchlist } from "./watchlist-data";
+import { StockChart } from "./stock-chart";
 
 const beta: Record<string, number> = { semi: 2, power: 1, robot: 4, nuclear: 1, space: 3, bio: 4, battery: 3, beauty: 3, security: 3 };
 
@@ -78,6 +79,7 @@ export default function InvestmentAtlas() {
   const selectedSources = marketSourcesByStock[selectedStock.name];
   const selectedIssues = issuesByStock[selectedStock.name] ?? [];
   const selectedAnalysis = companyAnalysisByStock[selectedStock.name];
+  const selectedCode = selectedEarnings?.code ?? selectedAnalysis?.ai?.url?.match(/\/stock\/(\w{6})/)?.[1];
   const selectedNotes = selectedAnalysis ? [selectedAnalysis.manual, selectedAnalysis.previous, selectedAnalysis.ai].filter((note) => note !== null) : [];
   const selectedScore = scoreFor(selectedSector.key, selectedSector.score, selectedSector.delta[scenario], riskBudget);
 
@@ -284,6 +286,8 @@ export default function InvestmentAtlas() {
             </div>
           </article>
         </div>
+
+        {selectedCode && <StockChart code={selectedCode} name={selectedStock.name} />}
 
         <section className="momentum-panel" aria-labelledby="momentum-title">
           <header className="momentum-heading">

@@ -355,6 +355,60 @@ legend { color: #9aabb2; font-size: 12px; }
 .issues-source-note { display: flex; align-items: center; gap: 9px; padding: 16px 31px; border-top: 1px solid rgba(255,255,255,.1); color: #66808a; font-size: 11px; line-height: 1.6; }
 .issues-source-note i { width: 5px; height: 5px; flex: 0 0 auto; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 9%, transparent); }
 
+.chart-panel { margin-top: 22px; border: 1px solid rgba(255,255,255,.13); background: #0b1c29; }
+.chart-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 28px 31px 20px; }
+.chart-heading .eyebrow { margin-bottom: 9px; }
+.chart-heading h3 { margin: 0; font-size: 24px; letter-spacing: -.03em; }
+.chart-frames { display: flex; border: 1px solid rgba(255,255,255,.18); }
+.chart-frames button { min-width: 58px; min-height: 40px; border: 0; background: transparent; color: #a9bac0; font-size: 13px; cursor: pointer; }
+.chart-frames button.active { background: rgba(255,255,255,.13); color: #fff; font-weight: 750; }
+.chart-content { padding: 0 31px 20px; }
+.chart-readout { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 14px; min-height: 30px; color: #a9bac0; font-size: 13px; font-variant-numeric: tabular-nums; }
+.chart-readout strong { color: #fff; font-size: 22px; }
+.chart-readout em { font-style: normal; font-weight: 700; color: #dce6e8; }
+.chart-readout em.up { color: #ff8589; }
+.chart-readout em.down { color: #7fb0ff; }
+.chart-readout small { font-size: 13px; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 4px 18px; min-height: 20px; margin: 8px 0 10px; color: #a9bac0; font-size: 12px; font-variant-numeric: tabular-nums; }
+.chart-legend i { display: inline-block; width: 16px; height: 2px; margin-right: 7px; vertical-align: middle; }
+.chart-legend i.ma-short { background: #c98500; }
+.chart-legend i.ma-long { background: #9085e9; }
+.chart-box { position: relative; }
+.chart-box svg { display: block; touch-action: pan-y; cursor: crosshair; }
+.chart-box svg:focus:not(:focus-visible) { outline: none; }
+.chart-grid { stroke: rgba(255,255,255,.08); }
+.chart-tick { fill: #8fa3ab; font-size: 11px; font-variant-numeric: tabular-nums; }
+.candle.up { stroke: #e5484d; fill: #e5484d; }
+.candle.down { stroke: #3b82f6; fill: #3b82f6; }
+.candle.flat { stroke: #8fa3ab; fill: #8fa3ab; }
+.candle rect { stroke: none; }
+.candle .volume { opacity: .55; }
+.chart-box polyline { fill: none; stroke-width: 2; stroke-linejoin: round; pointer-events: none; }
+.chart-box polyline.ma-short { stroke: #c98500; }
+.chart-box polyline.ma-long { stroke: #9085e9; }
+.chart-cross { pointer-events: none; }
+.chart-cross line { stroke: rgba(255,255,255,.45); stroke-dasharray: 3 3; }
+.chart-cross rect { fill: #dce6e8; }
+.chart-cross text { fill: #0b1c29; font-size: 11px; font-weight: 700; }
+.chart-message { margin: 0; padding: 60px 0; text-align: center; color: #879ba3; font-size: 13px; }
+.chart-fallback { margin: 0; }
+.chart-fallback img { display: block; width: 100%; max-width: 700px; margin: 0 auto; background: #fff; }
+.chart-fallback figcaption { margin-top: 10px; text-align: center; color: #879ba3; font-size: 12px; }
+.chart-table { margin-top: 14px; color: #a9bac0; font-size: 13px; }
+.chart-table summary { cursor: pointer; padding: 8px 0; }
+.chart-table div { overflow-x: auto; }
+.chart-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chart-table th, .chart-table td { padding: 7px 10px; text-align: right; border-bottom: 1px solid rgba(255,255,255,.08); }
+.chart-table th:first-child, .chart-table td:first-child { text-align: left; padding-left: 0; }
+.chart-source { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding: 15px 31px; border-top: 1px solid rgba(255,255,255,.11); color: #879ba3; font-size: 12px; }
+.chart-source p { margin: 0; }
+.chart-source div { display: flex; gap: 16px; }
+@media (max-width: 780px) {
+  .chart-heading { padding: 24px 20px 16px; }
+  .chart-content { padding: 0 20px 16px; }
+  .chart-source { padding: 15px 20px; }
+}
+
 .analysis-panel { margin-top: 22px; border: 1px solid rgba(255,255,255,.13); background: rgba(11,28,41,.72); }
 .analysis-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; padding: 28px 31px; border-bottom: 1px solid rgba(255,255,255,.11); }
 .analysis-heading .eyebrow { margin-bottom: 9px; }
