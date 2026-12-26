@@ -78,6 +78,7 @@ export default function InvestmentAtlas() {
   const selectedSources = marketSourcesByStock[selectedStock.name];
   const selectedIssues = issuesByStock[selectedStock.name] ?? [];
   const selectedAnalysis = companyAnalysisByStock[selectedStock.name];
+  const selectedNotes = selectedAnalysis ? [selectedAnalysis.manual, selectedAnalysis.previous, selectedAnalysis.ai].filter((note) => note !== null) : [];
   const selectedScore = scoreFor(selectedSector.key, selectedSector.score, selectedSector.delta[scenario], riskBudget);
 
   const allStocks = useMemo(() => sectors.flatMap((sector) => sector.segments.flatMap((segment, segmentIndex) =>
@@ -408,21 +409,22 @@ export default function InvestmentAtlas() {
             <div>
               <p className="eyebrow">COMPANY ANALYSIS</p>
               <h3 id="analysis-title">기업분석 메모</h3>
-              <span>직접 정리한 분석을 구글 폼으로 올리면 여기에 최신 내용으로 반영됩니다. 쌓이지 않고 항상 가장 최근 메모만 보여줍니다.</span>
+              <span>구글 폼으로 올린 직접 작성 분석이 먼저 나오고, 그 아래에 공시·뉴스를 바탕으로 AI가 정리한 분석이 표시됩니다. AI 분석은 기준일 시점의 참고자료입니다.</span>
             </div>
           </header>
 
-          {selectedAnalysis ? (
-            <article className="analysis-content">
+          {selectedNotes.length ? selectedNotes.map((note, index) => (
+            <article className="analysis-content" key={`${selectedStock.name}-${index}`}>
               <div className="analysis-meta">
-                <span className="analysis-date">최종 수정 {selectedAnalysis.updated_at}</span>
-                <span className={`analysis-badge direction-${selectedAnalysis.direction}`}>{selectedAnalysis.direction}</span>
+                <span className={`analysis-source ${note.source === "AI" ? "is-ai" : ""}`}>{note.source === "AI" ? "AI 작성" : "직접 작성"}</span>
+                <span className="analysis-date">{note.source === "AI" ? "기준일" : "최종 수정"} {note.updated_at}</span>
+                <span className={`analysis-badge direction-${note.direction}`}>{note.direction}</span>
               </div>
-              <h4 className="analysis-headline">{selectedAnalysis.headline}</h4>
-              <p className="analysis-body">{selectedAnalysis.body}</p>
-              {selectedAnalysis.url && <a className="analysis-link" href={selectedAnalysis.url} target="_blank" rel="noreferrer">참고 링크 ↗</a>}
+              <h4 className="analysis-headline">{note.headline}</h4>
+              <p className="analysis-body">{note.body}</p>
+              {note.url && <a className="analysis-link" href={note.url} target="_blank" rel="noreferrer">참고 링크 ↗</a>}
             </article>
-          ) : (
+          )) : (
             <p className="analysis-empty">아직 등록된 기업분석 메모가 없습니다. 구글 폼에서 유형을 "기업분석"으로 선택해 올려주세요.</p>
           )}
         </section>
