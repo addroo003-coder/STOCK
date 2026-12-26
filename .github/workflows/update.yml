@@ -46,6 +46,10 @@ jobs:
       - name: 사이트용 데이터 생성
         run: python scripts/build_site_data.py
 
+      - name: AI 기업분석 숫자 갱신 (평일 장 마감 후 하루 한 번, 실패해도 이전 값 유지)
+        continue-on-error: true
+        run: python scripts/ai_analysis.py refresh
+
       - name: 기업분석 메모 생성 (구글 폼 "기업분석" 응답)
         run: python scripts/build_company_analysis.py
 
