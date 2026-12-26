@@ -17568,7 +17568,7 @@
     "sector": "원전·SMR",
     "category": "기타",
     "direction": "부정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "현대건설, 토목 사업 손익 일시적 감소…GTX 보강비 변수 - 블로터",
     "source_type": "news",
@@ -17577,9 +17577,14 @@
         "press": "블로터",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWlcyVkdVRk9ReUVfcUhPNF8tZnJtWTlzYkVkV0ZpWmFfUXlqMTVuQ1VwdkwyaEVIVlppZjl2MVVXWlUzM3J1SnlyR21oYUdnRVVzS2ZYOTZ3QUN1YnlSeXE1dGQ0YzNE0gFsQVVfeXFMUGdXdGNCbm82Vi1pUlJzZ2E4MkdMdjZQWXpwMU5sVlJ6Zk9MWXh4OVBic0ZTNUVLSHRWQzRKWF9YY3BqUlFqVUtneENKdGVGNGQwRjFOZm1nX1VSY3dmUk9VOVY0czdLYjRoTmlj?oc=5",
         "pub_date": "Thu, 24 Dec 2026 08:30:00 GMT"
+      },
+      {
+        "press": "Daum",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qeGlqUkpSWXRJYU8wMFJnaHBITnlQZE5VbjI0RmI3VmRtcGpDZUw2cEVFVU4yVWk5TzhQY3Jqd0M0aEU4V1dxSHZaVQ?oc=5",
+        "pub_date": "Thu, 24 Dec 2026 22:02:41 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "000720-기타-75053d7e-20261224",
     "first_seen": "2026-12-24",
     "last_updated": "2026-12-26",
@@ -18528,6 +18533,78 @@
     ],
     "source_count": 1,
     "id": "214450-기타-32027592-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 - 전남일보|진일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전남일보|진일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tendMVjNST0RMTmxmYVR1WWxfZjI5eGF1dkg0UENsOHc4N0YyMUF0Q3dRaXoxbThWVGNWdVNBZXBhZExCTDRrZ2JTWjM2QkJhejhlV3hvVjhiLTU5VGxoazZ4bmU5Tl9ITGhhclRENA?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 09:04:07 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-afcae23d-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 주주들 내년 1월에 쏠린 눈…최대 75조원 어떻게 돌려줄까 - 데일리25",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UMFVKQmZUOXk0ekw2OXJycjdwTVJ0ZndKYWhjZUUxUkMxM3dManR0b2tCb2hjYmlPQklFUVp0cjY1YWY0S18tSDJLeGVhWGRpclVHNDh2c0tJb1ZXZlZ0VUx3MWFidlNJXzJQXzdn?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 10:05:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-4e83d08f-20261226",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[야간 브리핑] 삼성전자·SK하이닉스, 중국 ‘보복’ 경고 28일 첫 시험 - 코인리더스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xeHdiQzUwbXFkU0wtdjRGYWg5M3pEV29VQS1VM3hMbXZNY0dpODE0dWFqWWYtWlEzbHZ1b0xybkRQZUY4bV9XR3pR?oc=5",
+        "pub_date": "Sat, 26 Dec 2026 12:16:25 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-2f7a4f8b-20261226",
     "first_seen": "2026-12-26",
     "last_updated": "2026-12-26",
     "status": "일반",
