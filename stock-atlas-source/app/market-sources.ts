@@ -65,10 +65,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "삼성전자, 실외기 1대로 냉방·난방·온수…‘EHS 올인원’ 국내 출시",
-      "office": "서울경제",
+      "title": "삼성전자, 가정용 히트펌프 ‘EHS 올인원’ 국내 출시",
+      "office": "경향신문",
       "date": "20261227",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696784"
+      "url": "https://n.news.naver.com/mnews/article/032/0003491433"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -133,10 +133,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "“12단 넘어 8단 승부”…SK하이닉스, 7세대 ‘HBM4E’ 조기 양산 돌입",
-      "office": "조세일보",
+      "title": "삼성전자 4나노·SK하이닉스 12나노⋯HBM4E 경쟁의 다른 셈법",
+      "office": "아이뉴스24",
       "date": "20261227",
-      "url": "https://n.news.naver.com/mnews/article/123/0002396965"
+      "url": "https://n.news.naver.com/mnews/article/031/0001087235"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
@@ -5410,10 +5410,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "[주간분양] 올해 마지막 청약 기회…전국 10곳서 3432가구 공급",
-      "office": "데일리안",
-      "date": "20261225",
-      "url": "https://n.news.naver.com/mnews/article/119/0003170676"
+      "title": "ESS가 떠받친 K-배터리 실적…다가온 국산 LFP 판도 확대 [위클리배터...",
+      "office": "디지털데일리",
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253400"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -5478,10 +5478,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=006400",
     "news": {
-      "title": "시높시스, 韓 매출 3년 연속 20%대 성장…기술 협력 전방위 확대",
-      "office": "전자신문",
-      "date": "20261226",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500844"
+      "title": "이재용, 삼성 사장단과 신년 만찬…AI·로봇 전략 논의",
+      "office": "한국경제TV",
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277619"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/006400/news"
   },
@@ -5614,10 +5614,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=003670",
     "news": {
-      "title": "배터리 가격 가른 美·中 통상정책…K배터리 공급망 재편 가속",
-      "office": "이데일리",
-      "date": "20261224",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430759"
+      "title": "ESS가 떠받친 K-배터리 실적…다가온 국산 LFP 판도 확대 [위클리배터...",
+      "office": "디지털데일리",
+      "date": "20261227",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253400"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/003670/news"
   },
