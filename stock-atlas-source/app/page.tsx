@@ -77,6 +77,7 @@ export default function InvestmentAtlas() {
   const selectedStock = selectedSegment.stocks[selectedRef.stockIndex] ?? selectedSegment.stocks[0];
   const selectedEarnings = earningsByStock[selectedStock.name];
   const selectedSources = marketSourcesByStock[selectedStock.name];
+  const latestReport = selectedSources?.reports[0];
   const selectedIssues = issuesByStock[selectedStock.name] ?? [];
   const selectedAnalysis = companyAnalysisByStock[selectedStock.name];
   const selectedCode = selectedEarnings?.code ?? selectedAnalysis?.ai?.url?.match(/\/stock\/(\w{6})/)?.[1];
@@ -117,7 +118,7 @@ export default function InvestmentAtlas() {
 
   const q1MemoLabel = selectedEarnings ? quarterInfo(selectedEarnings.q1.period).full : "1Q";
   const q2MemoLabel = selectedEarnings ? quarterInfo(selectedEarnings.q2.period).full : "2Q";
-  const memo = `[성장산업 투자지도]\n시장 시나리오: ${scenarioText[scenario].label} / 위험예산: ${riskBudget}단계\n섹터: ${selectedSector.name} (${selectedScore}점·${scoreLabel(selectedScore)})\n세부 산업: ${selectedSegment.name}\n핵심 종목: ${selectedStock.name} [${selectedStock.style}]\n밸류체인 역할: ${selectedStock.role}\n핵심 투자모멘텀: ${selectedStock.note}\n왜 지금인가: ${selectedSegment.catalyst}\n실적 근거: ${earningsEvidence(selectedStock.name, selectedEarnings)}\n모멘텀 훼손 조건: ${selectedSegment.risk}\n다음 확인 지표: ${selectedSegment.check}\n최근 리포트: ${selectedSources?.report ? `${selectedSources.report.broker} · ${selectedSources.report.title} (${selectedSources.report.date})` : "공개 리포트 없음"}\n최근 관련 뉴스: ${selectedSources?.news ? `${selectedSources.news.title} (${formatNewsDate(selectedSources.news.date)})` : "관련 뉴스 확인 중"}\n${q1MemoLabel} 실적(억원): 매출 ${formatFigure(selectedEarnings?.q1.revenue ?? null)} / 영업이익 ${formatFigure(selectedEarnings?.q1.operatingProfit ?? null)}\n${q2MemoLabel} 실적(억원): 매출 ${formatFigure(selectedEarnings?.q2.revenue ?? null)} / 영업이익 ${formatFigure(selectedEarnings?.q2.operatingProfit ?? null)} / ${selectedEarnings?.interpretation ?? "검증 대기"}\n시나리오 대응: ${selectedSector.actions[scenario]}\n※ 산업 분류와 상대평가를 위한 정리이며 개별 종목 매매 신호가 아닙니다.`;
+  const memo = `[성장산업 투자지도]\n시장 시나리오: ${scenarioText[scenario].label} / 위험예산: ${riskBudget}단계\n섹터: ${selectedSector.name} (${selectedScore}점·${scoreLabel(selectedScore)})\n세부 산업: ${selectedSegment.name}\n핵심 종목: ${selectedStock.name} [${selectedStock.style}]\n밸류체인 역할: ${selectedStock.role}\n핵심 투자모멘텀: ${selectedStock.note}\n왜 지금인가: ${selectedSegment.catalyst}\n실적 근거: ${earningsEvidence(selectedStock.name, selectedEarnings)}\n모멘텀 훼손 조건: ${selectedSegment.risk}\n다음 확인 지표: ${selectedSegment.check}\n최근 리포트: ${latestReport ? `${latestReport.broker} · ${latestReport.title} (${latestReport.date}${latestReport.goalPrice ? `, 목표주가 ${formatFigure(latestReport.goalPrice)}원` : ""})` : "공개 리포트 없음"}\n최근 관련 뉴스: ${selectedSources?.news ? `${selectedSources.news.title} (${formatNewsDate(selectedSources.news.date)})` : "관련 뉴스 확인 중"}\n${q1MemoLabel} 실적(억원): 매출 ${formatFigure(selectedEarnings?.q1.revenue ?? null)} / 영업이익 ${formatFigure(selectedEarnings?.q1.operatingProfit ?? null)}\n${q2MemoLabel} 실적(억원): 매출 ${formatFigure(selectedEarnings?.q2.revenue ?? null)} / 영업이익 ${formatFigure(selectedEarnings?.q2.operatingProfit ?? null)} / ${selectedEarnings?.interpretation ?? "검증 대기"}\n시나리오 대응: ${selectedSector.actions[scenario]}\n※ 산업 분류와 상대평가를 위한 정리이며 개별 종목 매매 신호가 아닙니다.`;
 
   async function copyMemo() {
     await navigator.clipboard.writeText(memo);
@@ -309,8 +310,8 @@ export default function InvestmentAtlas() {
 
             <aside className="source-stack">
               <article>
-                <header><span>BROKER REPORT</span>{selectedSources?.report && <em>{selectedSources.report.date}</em>}</header>
-                {selectedSources?.report ? <><h4>{selectedSources.report.title}</h4><p>{selectedSources.report.broker}</p><div><a href={selectedSources.report.url} target="_blank" rel="noreferrer">리포트 요약 ↗</a><a href={selectedSources.report.pdfUrl} target="_blank" rel="noreferrer">PDF 원문 ↗</a></div></> : <><h4>공개 리포트 없음</h4><p>기업 IR·공시와 최근 뉴스 중심으로 확인합니다.</p><a href={selectedSources?.reportListUrl} target="_blank" rel="noreferrer">리포트 검색 ↗</a></>}
+                <header><span>BROKER REPORT</span>{latestReport && <em>{latestReport.date}</em>}</header>
+                {latestReport ? <><h4>{latestReport.title}</h4><p>{latestReport.broker}</p><div><a href="#broker-reports">리포트 모아보기 ↓</a></div></> : <><h4>최근 1년 공개 리포트 없음</h4><p>기업 IR·공시와 최근 뉴스 중심으로 확인합니다.</p><a href={selectedSources?.reportListUrl} target="_blank" rel="noreferrer">리포트 검색 ↗</a></>}
               </article>
               <article>
                 <header><span>LATEST RELEVANT NEWS</span>{selectedSources?.news && <em>{formatNewsDate(selectedSources.news.date)}</em>}</header>
@@ -321,6 +322,25 @@ export default function InvestmentAtlas() {
 
           <footer className="momentum-source-note"><i /> 리포트 제목·뉴스는 공개 원문으로 연결하며, 투자모멘텀 해석은 산업 구조와 확정 실적을 함께 반영합니다.</footer>
         </section>
+
+        {selectedSources && <section className="reports-panel" id="broker-reports" aria-labelledby="reports-title">
+          <header className="reports-heading">
+            <div><p className="eyebrow">BROKER REPORTS</p><h3 id="reports-title">증권사 리포트</h3><span>최근 1년 안에 네이버 증권에 공개된 리포트를 최신순으로 최대 5건 보여줍니다.</span></div>
+            {selectedSources.consensus && <div className="reports-consensus"><small>증권사 평균 목표주가</small><strong>{formatFigure(selectedSources.consensus.targetPrice)}원</strong><small>{selectedSources.consensus.date} 기준</small></div>}
+          </header>
+          {selectedSources.reports.length ? <ul className="reports-list">
+            {selectedSources.reports.map((report) => <li key={report.url}>
+              <div className="report-main"><p>{report.date} · {report.broker}</p><h4>{report.title}</h4></div>
+              <dl>
+                <div><dt>투자의견</dt><dd>{report.opinion ?? "—"}</dd></div>
+                <div><dt>목표주가</dt><dd>{report.goalPrice ? `${formatFigure(report.goalPrice)}원` : "—"}</dd></div>
+                <div><dt>작성 당시 주가</dt><dd>{report.priceAtWrite ? `${formatFigure(report.priceAtWrite)}원` : "—"}</dd></div>
+              </dl>
+              <div className="report-links"><a href={report.url} target="_blank" rel="noreferrer">요약 보기 ↗</a>{report.pdfUrl && <a href={report.pdfUrl} target="_blank" rel="noreferrer">PDF 원문 ↗</a>}</div>
+            </li>)}
+          </ul> : <p className="reports-empty">최근 1년 안에 공개된 증권사 리포트가 없습니다.</p>}
+          <footer className="momentum-source-note"><i /> 목표주가와 투자의견은 각 증권사의 의견이며 이 사이트의 추천이 아닙니다. 자료: 네이버 증권</footer>
+        </section>}
 
         {selectedEarnings && <section className="earnings-panel" aria-labelledby="earnings-title">
           <header className="earnings-heading">

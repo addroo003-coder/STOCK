@@ -1,8 +1,11 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-const UPDATED_AT = "2026-08-27";
-const RESEARCH_URL = "https://finance.naver.com/research/company_list.naver";
-const NEWS_URL = "https://m.stock.naver.com/api/news/stock";
+const kstDate = (time) => new Date(time + 9 * 3600_000).toISOString().slice(0, 10);
+const UPDATED_AT = kstDate(Date.now());
+const REPORT_SINCE = kstDate(Date.now() - 365 * 86400_000); // 1년 넘은 리포트는 목표주가가 낡아 싣지 않는다
+const REPORT_COUNT = 5;
+const RESEARCH_URL = "https://finance.naver.com/research/company_list.naver"; // 화면의 "리포트 목록" 링크용
+const API = "https://m.stock.naver.com/api";
 
 async function fetchWithRetry(url, attempts = 3) {
   let lastError;
@@ -53,22 +56,33 @@ function decodeEntities(value = "") {
     .trim();
 }
 
-function parseReport(html, code) {
-  const compact = html.replace(/\s+/g, " ");
-  const escapedCode = code.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const pattern = new RegExp(
-    `<tr>.*?code=${escapedCode}[^>]*>.*?<\\/a>.*?<td><a href="([^"]*company_read[^"]*)">([^<]+)<\\/a><\\/td>\\s*<td>([^<]+)<\\/td>\\s*<td class="file">\\s*<a href="([^"]+)"[^>]*>.*?<td class="date"[^>]*>([^<]+)<\\/td>`,
-  );
-  const match = compact.match(pattern);
-  if (!match) return null;
-  const readUrl = new URL(match[1], RESEARCH_URL).toString();
-  return {
-    title: decodeEntities(match[2]),
-    broker: decodeEntities(match[3]),
-    pdfUrl: match[4],
-    url: readUrl,
-    date: match[5].trim(),
-  };
+const toNumber = (value) => Number(String(value ?? "").replaceAll(",", "")) || null;
+
+// 종목별 최근 증권사 리포트. 이미 받아 둔 리포트는 다시 받지 않고 이전 값을 쓴다.
+async function collectReports(code, previous) {
+  const list = await (await fetchWithRetry(`${API}/research/stock/${code}?pageSize=${REPORT_COUNT}&page=1`)).json();
+  const known = new Map((previous ?? []).map((report) => [report.url, report]));
+  return Promise.all(list.filter((item) => item.writeDate >= REPORT_SINCE).slice(0, REPORT_COUNT).map(async (item) => {
+    const url = `https://m.stock.naver.com/research/company/${item.researchId}`;
+    if (known.has(url)) return known.get(url);
+    const { researchContent: detail } = await (await fetchWithRetry(`${API}/research/company/${item.researchId}`)).json();
+    return {
+      title: decodeEntities(item.title),
+      broker: item.brokerName,
+      date: item.writeDate,
+      url,
+      pdfUrl: detail.attachUrl || null,
+      opinion: /^(없음|N\/?R|Not ?Rated)?$/i.test(detail.opinion?.trim() ?? "") ? null : detail.opinion.trim(),
+      goalPrice: toNumber(detail.goalPrice),
+      priceAtWrite: toNumber(detail.priceAtWriteDate),
+    };
+  }));
+}
+
+async function collectConsensus(code) {
+  const { consensusInfo: info } = await (await fetchWithRetry(`${API}/stock/${code}/integration`)).json();
+  const targetPrice = toNumber(info?.priceTargetMean);
+  return targetPrice ? { targetPrice, date: info.createDate } : null;
 }
 
 function newsScore(article, company) {
@@ -95,45 +109,50 @@ function pickNews(payload, company) {
   };
 }
 
-const earningsSource = await readFile(new URL("../app/earnings-data.ts", import.meta.url), "utf8");
-const companies = [...earningsSource.matchAll(/"company": "([^"]+)",\n\s+"code": "([0-9]+)"/g)]
-  .map((match) => ({ company: match[1], code: match[2] }));
+const companyList = JSON.parse(await readFile(new URL("../../data/companies.json", import.meta.url), "utf8")).companies;
+const uniqueCompanies = [...new Map(companyList.map((item) => [item.name, { company: item.name, code: item.stock_code }])).values()];
 
-const uniqueCompanies = [...new Map(companies.map((item) => [item.company, item])).values()];
+const OUTPUT_URL = new URL("../app/market-sources.ts", import.meta.url);
+const previousSource = await readFile(OUTPUT_URL, "utf8").catch(() => "");
+const previousJson = previousSource.match(/marketSourcesByStock[^=]*= (\{[\s\S]*\});/)?.[1];
+const previousRecords = previousJson ? JSON.parse(previousJson) : {};
 
-const results = await parallelMap(uniqueCompanies, 16, async ({ company, code }) => {
-  const researchPage = `${RESEARCH_URL}?searchType=itemCode&itemCode=${code}`;
-  const newsPage = `${NEWS_URL}/${code}?page=1&pageSize=12`;
-  const [researchResponse, newsResponse] = await Promise.all([
-    fetchWithRetry(researchPage),
-    fetchWithRetry(newsPage),
+const errors = [];
+const results = await parallelMap(uniqueCompanies, 12, async ({ company, code }) => {
+  const previous = previousRecords[company];
+  // 하나가 실패해도 나머지는 갱신하고, 실패한 항목은 이전 값을 그대로 둔다
+  const keep = (label, fallback) => (error) => { errors.push(`${company} ${label}: ${error}`); return fallback; };
+  const [reports, consensus, news] = await Promise.all([
+    collectReports(code, previous?.reports).catch(keep("리포트", previous?.reports ?? [])),
+    collectConsensus(code).catch(keep("목표주가", previous?.consensus ?? null)),
+    fetchWithRetry(`${API}/news/stock/${code}?page=1&pageSize=12`).then((response) => response.json())
+      .then((payload) => pickNews(payload, company)).catch(keep("뉴스", previous?.news ?? null)),
   ]);
-  const researchBuffer = await researchResponse.arrayBuffer();
-  const researchHtml = new TextDecoder("euc-kr").decode(researchBuffer);
-  const newsPayload = await newsResponse.json();
   return {
     company,
     code,
-    updatedAt: UPDATED_AT,
-    report: parseReport(researchHtml, code),
-    reportListUrl: researchPage,
-    news: pickNews(newsPayload, company),
+    reports,
+    consensus,
+    reportListUrl: `${RESEARCH_URL}?searchType=itemCode&itemCode=${code}`,
+    news,
     newsListUrl: `https://m.stock.naver.com/domestic/stock/${code}/news`,
   };
 });
 
 const records = Object.fromEntries(results.map((record) => [record.company, record]));
 const output = `// Generated by scripts/update-market-sources.mjs on ${UPDATED_AT}.\n` +
-  `export type BrokerReport = { title: string; broker: string; date: string; url: string; pdfUrl: string };\n` +
+  `export type BrokerReport = { title: string; broker: string; date: string; url: string; pdfUrl: string | null; opinion: string | null; goalPrice: number | null; priceAtWrite: number | null };\n` +
   `export type StockNews = { title: string; office: string; date: string; url: string };\n` +
-  `export type MarketSourceRecord = { company: string; code: string; updatedAt: string; report: BrokerReport | null; reportListUrl: string; news: StockNews | null; newsListUrl: string; error?: string };\n\n` +
+  `export type MarketSourceRecord = { company: string; code: string; reports: BrokerReport[]; consensus: { targetPrice: number; date: string } | null; reportListUrl: string; news: StockNews | null; newsListUrl: string };\n\n` +
   `export const marketSourcesByStock: Record<string, MarketSourceRecord> = ${JSON.stringify(records, null, 2)};\n`;
 
-await writeFile(new URL("../app/market-sources.ts", import.meta.url), output);
+await writeFile(OUTPUT_URL, output);
 
 console.log(JSON.stringify({
   companies: uniqueCompanies.length,
-  reports: results.filter((item) => item.report).length,
+  stocksWithReports: results.filter((item) => item.reports.length).length,
+  reports: results.reduce((sum, item) => sum + item.reports.length, 0),
+  consensus: results.filter((item) => item.consensus).length,
   news: results.filter((item) => item.news).length,
-  errors: results.filter((item) => item.error).map((item) => item.company),
+  errors,
 }, null, 2));
