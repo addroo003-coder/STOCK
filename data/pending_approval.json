@@ -3899,32 +3899,6 @@
     "stale": false
   },
   {
-    "company": "큐로셀",
-    "stock_code": "372320",
-    "sector": "바이오",
-    "category": "바이오",
-    "direction": "긍정",
-    "confidence": "확정",
-    "is_mere_mention": false,
-    "headline": "투자판단관련주요경영사항(임상시험계획변경승인)              (CRC01(안발캅타젠오토류셀, 안발셀)의 거대 B세포 림프종 제1/2상 임상시험계획(IND) 변경승인)",
-    "source_type": "dart",
-    "sources": [
-      {
-        "press": "DART",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901950",
-        "pub_date": "20261216"
-      }
-    ],
-    "source_count": 1,
-    "is_correction": false,
-    "rcept_no": "20261216901950",
-    "id": "372320-바이오-b1b4846c-20261216",
-    "first_seen": "2026-12-16",
-    "last_updated": "2026-12-19",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "테크윙",
     "stock_code": "089030",
     "sector": "AI 반도체",
@@ -4088,30 +4062,6 @@
     ],
     "source_count": 1,
     "id": "356860-기타-990239a2-20261216",
-    "first_seen": "2026-12-16",
-    "last_updated": "2026-12-18",
-    "status": "일반",
-    "stale": false
-  },
-  {
-    "company": "디아이",
-    "stock_code": "003160",
-    "sector": "AI 반도체",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "[특징주] 디아이, AI·HBM 검사장비 수요 확대 기대감에 12%대 급등 - 와이드경제",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "와이드경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91X3FpaHpteEx1YUlsWHVxQ2VYVzg1djhYd0hEbk9MaHlqSktXUkJXdGV5WHh0WWdZbWJCeWdZM1lrX1V2MzVEbjk4RHN5Q3JXTG15aTBxQjcwLVp0SzRDSXVZa0xFWEpqZ1JCUA?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 04:48:29 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "003160-기타-c33d1dec-20261216",
     "first_seen": "2026-12-16",
     "last_updated": "2026-12-18",
     "status": "일반",
@@ -16664,7 +16614,7 @@
     "source_count": 1,
     "id": "095610-기타-8096dc33-20261226",
     "first_seen": "2026-12-26",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "status": "일반",
     "stale": false
   },
@@ -17143,6 +17093,54 @@
     ],
     "source_count": 1,
     "id": "009150-기타-bbb63862-20261227",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자, 냉방·난방·온수 하나로…가정용 히트펌프 라인업 확대 - 메트로신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "메트로신문",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UME4wejhYOGFOdlBQMUJsNDhUTzBSMjIzSUlaSnBCVDlFUUwzMlNzUFJ3LXM4a05HS0Y4VzVJdE96dElhaTRpV2VaQjVIcDE0WDQ1QzJIUUJxN20xVFI3YQ?oc=5",
+        "pub_date": "Sun, 27 Dec 2026 04:34:25 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-f3c437c7-20261227",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자·LG전자 가전 구독 확대…매출 합산 4조원 눈앞 - 자본시장뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "자본시장뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12U3BCQnJIVkxaM0dlejNoejloRHRkQ0NIWEg3ZlJvaFhpQkdDRndKbnVhWUw4a1BzWWlrZUZobkQ4TGpCc2txaUhWcG5WSkhPYm1nWmVYNzA5VjNCWUwxY1lPMXBqb3dU?oc=5",
+        "pub_date": "Sun, 27 Dec 2026 05:45:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-실적-4164a8f9-20261227",
     "first_seen": "2026-12-27",
     "last_updated": "2026-12-27",
     "status": "일반",
