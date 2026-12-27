@@ -17145,5 +17145,29 @@
     "last_updated": "2026-12-27",
     "status": "일반",
     "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성SDI, '전기차 대신 ESS' 승부수 통했다…1.7조 적자 딛고 올해 6300억 흑자 전망 - 소비자가 만드는 신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "소비자가 만드는 신문",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QTDdnSmJjem13NWRXRS1EUnNXX3RJWE9kdmpLNHFGLV94Sy12YkM1NmVKd2laeF9iQ3RsMzI4SE9LRWk2bnhqNFJ6VzRkWTVjZ0VIRkp2S1laajFqYk9zNUxya2E5eUhGYURYb0hOU09LV2c?oc=5",
+        "pub_date": "Sun, 27 Dec 2026 21:10:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-리스크-f3bce413-20261227",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "일반",
+    "stale": false
   }
 ]
