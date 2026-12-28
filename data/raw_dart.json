@@ -1,1 +1,93 @@
-[]
+[
+  {
+    "company": "한미반도체",
+    "stock_code": "042700",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기업설명회(IR)개최(안내공시)              ",
+    "rcept_no": "20261228800075",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075",
+    "is_correction": false
+  },
+  {
+    "company": "ISC",
+    "stock_code": "095340",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "실적",
+    "title": "[기재정정]연결재무제표기준영업실적등에대한전망(공정공시)              ",
+    "rcept_no": "20261228900043",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900043",
+    "is_correction": true
+  },
+  {
+    "company": "SNT에너지",
+    "stock_code": "100840",
+    "sector": "전기·전력",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261228800037",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037",
+    "is_correction": false
+  },
+  {
+    "company": "디아이",
+    "stock_code": "003160",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
+    "rcept_no": "20261228800116",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800116",
+    "is_correction": false
+  },
+  {
+    "company": "스피어",
+    "stock_code": "347700",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261224000666",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000666",
+    "is_correction": false
+  },
+  {
+    "company": "스피어",
+    "stock_code": "347700",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "주식등의대량보유상황보고서(일반)",
+    "rcept_no": "20261224000665",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000665",
+    "is_correction": false
+  },
+  {
+    "company": "에이치브이엠",
+    "stock_code": "295310",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "실적",
+    "title": "[기재정정]영업실적등에대한전망(공정공시)              ",
+    "rcept_no": "20261228900090",
+    "rcept_dt": "20261228",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900090",
+    "is_correction": true
+  }
+]
