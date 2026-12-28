@@ -12065,12 +12065,17 @@
         "press": "잡포스트",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41R2Q4OWRGQzZReVI2SnJvOFk1Q2szOUU4eFVCTmhEeGh4eGRaMEhFSGtFUklLaG1JckJOcEE3WWwtbWJIM2dFOXUySExReUhKd29JSDNGWHFmTk81VUdfYlJ3N2I2S3czSFlaQTV30gFyQVVfeXFMTm5DQVJYdzlkQ19LVktnMUNReDJJX1FLMTdQaFg0Y19SYlV4X2Q2MGp2aTh5aFRLYk9WbmVzVkxSZWZ0UXdQRk92dmpfekFuQXVncW9nNWxwVXp6MnlkUjNIb1hJbFNFcVZoMFRIRE5ZV3R3?oc=5",
         "pub_date": "Wed, 23 Dec 2026 05:51:36 GMT"
+      },
+      {
+        "press": "더바이오",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uNXl5enYwbjlnTTEtTWt6SWlCd1p5N25CbVdsVUlPYmdTSWEzcG54TEV1cS1kUEdEdU5qNEE3V1RiYlg5dUZscFNnWDRvMm5XZUNjclZuX2NUR3VIRmdrZDhqWGUxcHVoSVptV9IBcEFVX3lxTE5rRTZXWHdHSVpXRGdkZzg1dndtcFphRVRxajlyRW9DSlBNTDN3b2x1MFVqQTVTM3VYVkQxMFhjRkVPREtBdnJxUjA2UVJiZWxKb2FNZFFXa25GWHlTWDFZNFRVOEdrMjZhUDZEQ2ZOZnM?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 07:04:24 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "207940-기타-575151db-20261223",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-28",
     "status": "일반",
     "stale": false
   },
@@ -15502,9 +15507,19 @@
         "press": "팍스경제TV",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xNXRxS3JJMWV6dGZBR051V0dDVzR2VlFXVU9Bc3hGUERmdlV6UGhfNG5BeTZBSm8xMHA1MzRuYUVXZkFyaHR1cTg5c05tZ1ZKSHNQUno5cXBOakZfWDlUYjJqOTZWckE?oc=5",
         "pub_date": "Mon, 28 Dec 2026 08:41:27 GMT"
+      },
+      {
+        "press": "팜이데일리",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12SWNGWWdBQ1YtLVZhVzdha0hETVUzZi1JMmZOeEpEZ1VMNXpEN1ZscVZJQXdpQ28wLXZwbFo2TUtSd0lSZklaeGJhdkZGb2pRZXJld3NITU5FelB1dTZaY3V0b3lUbDJLanprSVpn?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 00:58:39 GMT"
+      },
+      {
+        "press": "팍스경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VcGNyUUtrVFAzWnhSQXFCcm5hWkFWb2s5TDczQVAteEJ1OFB0TzBRVE1aYUZ0UEU2R2g5am1pMVY4dk5BSWFuU3hnbmpVUmRXaFV1U19TZ2lpSXdNTy13bk1pMTUxeUdJ?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 08:42:35 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 4,
     "id": "060280-기타-fc1a9cce-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
@@ -15760,9 +15775,14 @@
         "press": "알파경제",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUZkpNY250UXdIeURMM1BpdThQZ3EtYXI2ZjBVUmZIZlFQQkd0eTBaRnRFTUtoZHhDSFJpOGtyR2cycFd6YURPQmVzZjlBcU1ocDJxWFFkcVJLSmt4ZVU4eWRzc1ZwYUFqWjJJVlZ3?oc=5",
         "pub_date": "Mon, 28 Dec 2026 07:19:34 GMT"
+      },
+      {
+        "press": "비즈트리뷴",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kc0tLZzhVVjh1c2IxNVJfNk9DZzg5cWF4S0V2Z2lXVmZha1BoZ2FDRTBacWNqcjNmRmQwbVNkSVpONTJ1aTBLQTMtM3lkUzB2N0lwNnQ5NXBpdFRqVGtEeUp5UFQ5UDRZNEZfVEpMQjA?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 13:24:16 GMT"
       }
     ],
-    "source_count": 15,
+    "source_count": 16,
     "id": "068270-바이오-8c371629-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
@@ -15794,9 +15814,14 @@
         "press": "뉴스더보이스헬스케어",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DZ1lZLUtUVzFFQTAwOENSZWpER2VabF9VUHRhd3BnblRlSXliUEplV1h5UVhQZjlMZW9ZMmUzWkhJUDAzMW1RVFJhSGVlSjQycUZUZFNBbW14UHk1SnFOSTJ6bFZ5WXp5WDJtMnE3aw?oc=5",
         "pub_date": "Mon, 28 Dec 2026 00:13:19 GMT"
+      },
+      {
+        "press": "팜이데일리",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGSlR1ZUpBYmF5eC1Bb0FLOWRMNlBia2d6UkZ0eFB3QVZUSHVPclZ0SWRWQnNHdlVkcWhqcG0zT0Y1T0VLcmh2N0p4b29xV0FXR0xSYnBwNTdKaUFjZDVUX1JBZmJtY2JDeHAydVZ3?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 01:03:52 GMT"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "id": "068270-바이오-edc44d22-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
@@ -16369,7 +16394,7 @@
     "sector": "AI 반도체",
     "category": "기타",
     "direction": "긍정",
-    "confidence": "미확인",
+    "confidence": "교차검증",
     "is_mere_mention": false,
     "headline": "한미반도체, 임직원 암보험까지 책임진다…최대 1.5억 보장 - 블로터",
     "source_type": "news",
@@ -16378,9 +16403,14 @@
         "press": "블로터",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uaDFoYVF2Wk51X1Y3a3JsZmdEdWFReUFDcjdBUzRoWGIxdFVMWDJaZDVOTUxoNDROenRUWUIxMm1wd2pzbGVmTDJBeHNrTWJiQW1MaTl0X1d5b3J1bUcxN0dIUjdZR1JC0gFsQVVfeXFMTTRsNUh2ZF9oZDJKSEFwS1JIUGNDMVpOQWtoYlpBdUh3azg1MWxNb2g1VjU4QjhKN0o1Sk5Oa016S2J2RG44TzRwN0I2Y3J1S2FtZnVadC1HUXc2M2VsdnJ5SXk2WjRjVTE0UjZI?oc=5",
         "pub_date": "Mon, 28 Dec 2026 07:42:59 GMT"
+      },
+      {
+        "press": "Daum",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2SnRUdzBfRFRTNUVWd2oyX0RkbUtHLXlHVkR2U2xSblctNEMzMWVEemR6aFBqakZuYUZxM0E4Q216OWlTclE?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 11:09:34 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "042700-기타-eef1e26f-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
@@ -16426,9 +16456,14 @@
         "press": "증권경제신문",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HLUxDeTQ0dXJ3SmNLSzhlN3htcHQtS2hHMlh2U2ZTTDJkdzFqUS1WZFRRZGFzNVFwVUZ6MjlSb09iYlFHYmpiTHRZWVlTUHcta1hJU2NKQk0xN3d5b040QWM4RElzT1pXZGp3aHlUenVjeTjSAXZBVV95cUxPVzF4dGRaaS01UEpoblZLSXFRam5kVWloeHh6THV2VGp4ckl0ejVadEkxUHRpLUoyUThqanNEZDhOQm9sTmYxelhtd2VDYnBSeFlfQ282ZG9MMFo3djZCOGttV0dBRmtZaWt5TjZ2X2hLZG8wQ2N3?oc=5",
         "pub_date": "Mon, 28 Dec 2026 07:38:43 GMT"
+      },
+      {
+        "press": "증권경제신문",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XMXh0ZFppLTVQSmhuVktJcVFqbmRVaWh4eHpMdXZUanhySXR6NVp0STFQdGktSjJROGpqc0RkOE5Cb2xOZjF6WG13ZUNicFJ4WV9DbzZkb0wwWjd2NkI4a21XR0FGa1lpa3lONnZfaEtkbzBDY3fSAXZBVV95cUxPVzF4dGRaaS01UEpoblZLSXFRam5kVWloeHh6THV2VGp4ckl0ejVadEkxUHRpLUoyUThqanNEZDhOQm9sTmYxelhtd2VDYnBSeFlfQ282ZG9MMFo3djZCOGttV0dBRmtZaWt5TjZ2X2hLZG8wQ2N3?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 07:49:55 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "064760-실적-5cbd7b97-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
@@ -16786,9 +16821,14 @@
         "press": "아이뉴스24",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMzVlMEZDeFcwb3ZrM085Vl9jdklRcDJDYnlHT0RuX2tzajROVk9KeWlLM24tbEVBRkg0SmY0T0Nuc1g4bzRUcmhVdw?oc=5",
         "pub_date": "Mon, 28 Dec 2026 08:27:39 GMT"
+      },
+      {
+        "press": "아이뉴스24",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FMm5KV0M0dEJjdkZGWndxVW1ERVlEX1dkVk1iM0dJc1V3WjI1YXR2TWk1Vkx6U1BzSFhzSk9wNmFjRTR1SDln?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 08:27:39 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "006400-리스크-28526034-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
@@ -17126,6 +17166,300 @@
     ],
     "source_count": 1,
     "id": "053800-기타-5707b805-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "로보티즈",
+    "stock_code": "108490",
+    "sector": "피지컬 AI·로봇",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "로보티즈, 흑자전환 전망…우즈벡 공장 가동 '분수령' [종목e슈] - 이데일리",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUZfcUJ2ejlwcWJhbWpTNE1MdG5hZVhuRFhRbkNfbWZybzFZM05mSVRfdnpwbEJRUE1Ccm1kUmsyVWNNRXk0Tm9fdWZFRDFFdlBMblNaNm1EUTlncTRRTWwwSEpUVmpTS0c0WUk0OG9vMnIxd3E5eHl5cnA0NHVYVw?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 15:00:03 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "108490-기타-fb2ca146-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성바이오로직스",
+    "stock_code": "207940",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성바이오로직스, EU 제약사와 CMO계약 \"1억弗로 확대\" - 바이오스펙테이터",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "바이오스펙테이터",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aVHNVQUxLNzVhWEtmYV9tdzBMOWcwOFhzMlZ5aE1pemR4MlBJU1F4WXZyUWJuZllpLUswSGxhVG9KRTRINmJQa1o1R0hTOGdiSWFob09jYw?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 08:21:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "207940-기타-094b298a-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성바이오로직스",
+    "stock_code": "207940",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "삼성바이오로직스, 2027 JP모건 헬스케어 콘퍼런스 참여 - 기호일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBicEJ2c3JHNVJrT29PZHZ6QW1MQmQxQnVySzYxUDRDejlDRHE2Ql9IUTVVZkZLamRhREsyLVNTTWtPX3JrT2V0aVNRdE1kZnVsaWNvNS1FMVdNZ3phdUFNOUpXbFYxX0JTdnRpMkg4WQ?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 05:30:00 GMT"
+      },
+      {
+        "press": "경기일보",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVHFDd3h6N1VseVRXSnhQSDdvbVdYNGZhX2szcXduaXVhY0R6bmM4OG90dUdTRm5adWg1dWdiQ2NpclpoTEs3MkM4NEFFSl9qX1B2YURHQm1Cc1E?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 05:49:46 GMT"
+      },
+      {
+        "press": "MEDI:GATE NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nSnk2UndGZE9SQWZNT0NKRXYzNkxjdU81cXZ6WFhBdVN3Q1FfU1AwWl9yYlpza2JsZWo3dVRpMHB5ZFZCM2xZMmFGMV9oTnlxeWZUZjljdw?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 05:07:05 GMT"
+      }
+    ],
+    "source_count": 3,
+    "id": "207940-기타-77979b10-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유한양행",
+    "stock_code": "000100",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "유한양행, 지아이 알레르기 신약 3종 5035억 규모 도입 - 데일리팜",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "데일리팜",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yVHNGeHlJdTNVOTcxbDNiTHQ5ejRyMlVjbTRxOXN4RDdMZkRRUThXMDhDNUNlekVkdElNWGNTY25oWHQtMkFINkxudDV5V1ly?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 17:02:50 GMT"
+      },
+      {
+        "press": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00ZGppM3ZtZ0pFV0ZTa0w1RlNNUE5uZ2hyeExTVDV0bExoa2IzbE9taUxEWU1kYVJDcko0LVdmTm42bW91OWlROHN0OFU3dnQ5OUJxRGE1WWVkcTRjMUxPUG50RXQ0elhhOWFrV2diaWs?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 09:27:58 GMT"
+      },
+      {
+        "press": "서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MbjYydjVFQVAwLU5odWM0clA5d3Z0eG9wei1wa25aSUI5MHpRVHFCdTNVejUyTG1yalRDREI5d1BMVFczX1RGUGxpYXpVVTliR0HSAVNBVV95cUxPZnlhc3dUZmtzaUFnNUNBS2ZSLUhGcjZfSXFfb0dCYzFURGk3SDhIVkVXcG1OMjB2N1RrckxGVWtqUGd0YmdmdlVJRnBleVpyd3owUQ?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 09:42:25 GMT"
+      },
+      {
+        "press": "아이뉴스24",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aZVNwWWIxckJRa3lNMk9HYkdMMldoeThqUzNYWFBtblhaOVFGUTR1QmVydFhJRE5QUDhYZl9yT243TWxkSnhKVkQ2WQ?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 11:26:00 GMT"
+      }
+    ],
+    "source_count": 4,
+    "id": "000100-기타-9645ebf4-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유한양행",
+    "stock_code": "000100",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "유한양행, 지아이이노베이션 알레르기 신약 후보 3종 도입…최대 5035억원 - 메디포뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "메디포뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUR0E3ckJ3MUpDVmFWVzEwXzNodGJuT3BPaTIwN1paTXM5bDhVcVVyNWFSYkpWWDVOMHhETXk5Ty1PdHloekNIdl9GT011M3FOejJicUVOd2d5WW1XbUd2NERSRXo?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 12:14:13 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000100-기타-728492df-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유한양행",
+    "stock_code": "000100",
+    "sector": "바이오",
+    "category": "바이오",
+    "direction": "긍정",
+    "confidence": "교차검증",
+    "is_mere_mention": false,
+    "headline": "지아이이노베이션, 유한양행에 알레르기 신약 기술 이전…최대 5035억원 규모 - Chosunbiz",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVpWc0JmLWNhSHpnODBfR3hMaE5rUnAtVl9nOGwwMmRxOTJKVXgzeVMwQXozSThwTVp3SWlJUkRQcjhBVy04Y2V3YVdYZThYRXBiMS1pblBSRWttcWNYekh3S1N5OWJxNXJ4RVVQRXZqdEhraDduMXl1em9QNXl0QXVQNEdXUkHSAZsBQVVfeXFMUGJsamNkRExEd3N2UjY5U0V2dC1NM2VfLXhlVkNhcmIzNDZEQ1lPRkZmd0FoTEFnUnpOcWRuWlYyUlc4eEh6b3VxVmRaUlo2M01JR0RMbWVnSGlBVVRXZDVoSm1UR1NWbVBnakFXLWVUY0ZZLTFLUTVTZlZfeWs0WUI0b0RPcmpQZzRLd0VIb3ZfeF9mYzR1ZGl1R28?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 09:17:00 GMT"
+      },
+      {
+        "press": "파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOG81QU12Q0pBdk1ZT2ZHaVJZMG5FdzRtV0w4bV9KVHBaNW81eW9SYzVaZ242a29QMkVHVG03TmJLVzZrb01UTXF5OVpmNURuS0hCTW5oeVN0QQ?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 10:10:44 GMT"
+      }
+    ],
+    "source_count": 2,
+    "id": "000100-바이오-e2c03b25-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유한양행",
+    "stock_code": "000100",
+    "sector": "바이오",
+    "category": "바이오",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "지아이이노베이션, 유한양행에 또 기술이전…최대 5035억 - 서울경제TV",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "서울경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YU0RfT2xOOWVReS1hNmR0bWRpWDFCWUQ4aU1WdUZITVhLdW5UQW9kMFN2NXNTRlR6Uzd0alBGYlhMc0dSNUtuY2gyZ3NnaEw1WnFPWThIWVVBa3pyLWI0YzN6MV8?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 09:21:30 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000100-바이오-fcf4c07f-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유한양행",
+    "stock_code": "000100",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "지아이이노베이션·유한양행, 알레르기 신약 협력 확대…‘GI-301’서 후속 3종으로(종합) - 더바이오",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "더바이오",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZ1ZyNjNkUmxFdmVtUkZkbmZ3eXpsX3hXSXN2T3dEQnBMa2JiU2NuZVQ1SmJJX09TVXU2Q05uUkxmZndzem5YYmt2T29RRFhXNjZDOTFfNFpnMTRKWWFOVTdyQWYyZW4xSXNubtIBcEFVX3lxTE1EbTU1eG9LOG9vMmY3ZFl5ZzIxaUU4VmtqOUF5cXRsSlp1NEVmSXdIcnZkU0xQemFmcDJLYklSQ1YzVFJ0Y05EeE1NUFBJR19KRFlMaEtOWWFhQWpldWNlOWdEMTdVTzBEYU8zWElPT08?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 09:21:54 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000100-기타-e7758b41-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SKC",
+    "stock_code": "011790",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[SKC 리스크] 동박·화학 생산시설 축소에 국내외 법적 분쟁 - 뉴스클레임",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "뉴스클레임",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xT0FMTENXWjU4b2Jjd2tKN1dsNURzMVFzY2FJa0plZ2FGdUdPOGQyQnAtUnRKNVhReklvTGJqbXhOTG1PMFl6NnhYWElxZF95WWFETDhPUEV2eGlrOU5seVZrR3YxcnR6T1hsdHlhYU7SAXRBVV95cUxPbC0wOXNRVEhORWV3Y0Q2WmpOejlPWDhJR2V5ek9QRlY4THFTTXRIR2V5V1hoMDVCVXhPVUp3bXBKZTlUREQ4TWlKeWlsRDRTRkliaGV2NEl5MHU4M3ljUEpiZFprLVg1QThjWDNvV2xTWlRYZA?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 04:38:07 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "011790-기타-709e0303-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "넷마블",
+    "stock_code": "251270",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[넷마블에프앤씨] K-OTC 입성…기준가격 403원, 첫날 호가는 최대 2015원 - 프리스탁뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "프리스탁뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzV21BT3dLWTBhQm04aGQ1cHg0bXQ1cjMwVVVGU3lDdTlvQ2R3VncwYzJjRzNJZkZEZThVa3oxbWE3QnZhTE5FSjhsSHdpSzhRbmpxRVhzaXBqTEJSNnpwZ2NZdmhyWXF4NTBZVjJkNA?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 09:30:38 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "251270-기타-b0ca029b-20261228",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "안랩",
+    "stock_code": "053800",
+    "sector": "보안·소프트웨어",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "안랩, 투자경고종목 주가 급등 시 거래정지 예고 - 톱스타뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "톱스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwbjhSMDVDdmJRQ2Nod295YTZjdEs5UHdfVnVZWGZ1S00zdUZCRXJOeFViaUp4R2thQjhGbEN3cUNsM29Nc2NPNG5udEwtc1pxUGZkYTRtMlAxNzlLcDYtekZuR2I0clpDMVZGYkEtcHJjZw?oc=5",
+        "pub_date": "Mon, 28 Dec 2026 11:07:57 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "053800-기타-92d26089-20261228",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
     "status": "일반",
