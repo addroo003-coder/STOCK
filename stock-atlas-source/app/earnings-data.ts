@@ -971,6 +971,41 @@ export const earningsByStock: Record<string, EarningsRecord> = {
     "sourceUrl": "https://finance.naver.com/item/main.naver?code=049950",
     "dartUrl": "https://dart.fss.or.kr/dsab002/main.do?autoSearch=true&textCrpNm=049950"
   },
+  "바이오니아": {
+    "company": "바이오니아",
+    "code": "064550",
+    "basis": "연결",
+    "unit": "억원",
+    "q1": {
+      "period": "202606",
+      "status": "확정",
+      "revenue": 962,
+      "operatingProfit": 12,
+      "netIncome": -11,
+      "operatingMargin": 1.22
+    },
+    "q2": {
+      "period": "202609",
+      "status": "확정",
+      "revenue": 833,
+      "operatingProfit": -40,
+      "netIncome": -74,
+      "operatingMargin": -4.81
+    },
+    "comparisons": {
+      "q1RevenueQoq": 17.6,
+      "q1OperatingProfitQoq": 340,
+      "q2RevenueYoy": -5.4,
+      "q2RevenueQoq": -13.4,
+      "q2OperatingProfitYoy": -237.9,
+      "q2OperatingProfitQoq": -433.3
+    },
+    "interpretation": "손실 구간",
+    "verifiedAt": "2026-12-28",
+    "sourceLabel": "공시 기반 집계 · 네이버증권/FnGuide",
+    "sourceUrl": "https://finance.naver.com/item/main.naver?code=064550",
+    "dartUrl": "https://dart.fss.or.kr/dsab002/main.do?autoSearch=true&textCrpNm=064550"
+  },
   "비나텍": {
     "company": "비나텍",
     "code": "126340",
