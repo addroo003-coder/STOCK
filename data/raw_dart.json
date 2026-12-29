@@ -7,6 +7,19 @@
     "confidence": "확정",
     "category": "기타",
     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "rcept_no": "20261229000121",
+    "rcept_dt": "20261229",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
+    "is_correction": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
     "rcept_no": "20261228000181",
     "rcept_dt": "20261228",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
@@ -182,6 +195,19 @@
     "is_correction": false
   },
   {
+    "company": "한국항공우주",
+    "stock_code": "047810",
+    "sector": "우주항공&통신장비",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "수주",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "rcept_no": "20261229800191",
+    "rcept_dt": "20261229",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800191",
+    "is_correction": true
+  },
+  {
     "company": "제노코",
     "stock_code": "361390",
     "sector": "우주항공&통신장비",
@@ -309,6 +335,19 @@
     "rcept_no": "20261228900264",
     "rcept_dt": "20261228",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900264",
+    "is_correction": false
+  },
+  {
+    "company": "디아이",
+    "stock_code": "003160",
+    "sector": "AI 반도체",
+    "source_type": "dart",
+    "confidence": "확정",
+    "category": "기타",
+    "title": "기타경영사항(자율공시)(종속회사의주요경영사항)              ",
+    "rcept_no": "20261229800199",
+    "rcept_dt": "20261229",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800199",
     "is_correction": false
   },
   {
