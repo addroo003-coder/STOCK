@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "ai-sector-investment-compass",
+  "name": "jangstock",
   "compatibility_date": "2026-08-26",
   "compatibility_flags": ["nodejs_compat"],
   "main": "vinext/server/fetch-handler",
