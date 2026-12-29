@@ -9,6 +9,16 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "code": "005930",
     "reports": [
       {
+        "title": "4Q26 Preview 눈높이를 낮춰도 역대 최대 실적",
+        "broker": "교보증권",
+        "date": "2026-12-29",
+        "url": "https://m.stock.naver.com/research/company/98946",
+        "pdfUrl": "https://stock.pstatic.net/stock-research/company/62/20261229_company_650108000.pdf",
+        "opinion": "Buy",
+        "goalPrice": 500000,
+        "priceAtWrite": 178700
+      },
+      {
         "title": "타이밍보다는 밸류에이션으로 접근",
         "broker": "iM증권",
         "date": "2026-12-28",
@@ -47,28 +57,18 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
         "opinion": "Buy",
         "goalPrice": 400000,
         "priceAtWrite": 174000
-      },
-      {
-        "title": "4Q26 실적 기대치 하회 예상",
-        "broker": "키움증권",
-        "date": "2026-12-14",
-        "url": "https://m.stock.naver.com/research/company/98746",
-        "pdfUrl": "https://stock.pstatic.net/stock-research/company/39/20261214_company_938629000.pdf",
-        "opinion": "Buy",
-        "goalPrice": 270000,
-        "priceAtWrite": 175900
       }
     ],
     "consensus": {
-      "targetPrice": 460000,
-      "date": "2026-12-24"
+      "targetPrice": 456190,
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜...",
-      "office": "매일신문",
+      "title": "“삼성전자 목표가 50만원”…교보證, 내년 영업이익 56% 증가 전망",
+      "office": "디지털데일리",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/088/0001048293"
+      "url": "https://n.news.naver.com/mnews/article/138/0002253616"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -129,14 +129,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 2920952,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "“스페이스X, 엔비디아 특별 대우 파트너사”…반도체 우선 공급·가격...",
-      "office": "이데일리",
+      "title": "젠슨 황, CES서 대외 행보 본격화…삼성전자·SK하이닉스 메모리 협력...",
+      "office": "뉴시스",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431969"
+      "url": "https://n.news.naver.com/mnews/article/003/0014411933"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
@@ -197,7 +197,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 110833,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=240810",
     "news": {
@@ -235,14 +235,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 145000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=036930",
     "news": {
-      "title": "주주가치 높이고 신뢰 강화… 소부장 기업 주주환원 확산",
-      "office": "파이낸셜뉴스",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625596"
+      "title": "미장 휘청였는데 삼전닉스 '껑충'...\"쿠바 공습 영향 제한적\" 왜?",
+      "office": "머니투데이",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461234"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/036930/news"
   },
@@ -303,7 +303,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 72800,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=403870",
     "news": {
@@ -320,7 +320,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "reports": [],
     "consensus": {
       "targetPrice": 180000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=084370",
     "news": {
@@ -388,7 +388,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 154500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=095610",
     "news": {
@@ -456,7 +456,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 168333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=319660",
     "news": {
@@ -473,7 +473,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "reports": [],
     "consensus": {
       "targetPrice": 240000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=042700",
     "news": {
@@ -511,7 +511,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 46400,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=067310",
     "news": {
@@ -624,7 +624,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 197833,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=095340",
     "news": {
@@ -692,7 +692,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 132714,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=131970",
     "news": {
@@ -730,7 +730,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 47000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=330860",
     "news": {
@@ -812,7 +812,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 33000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=200710",
     "news": {
@@ -860,7 +860,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 28000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=394280",
     "news": {
@@ -928,7 +928,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 17400,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=094360",
     "news": {
@@ -996,7 +996,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 11500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=054450",
     "news": {
@@ -1078,7 +1078,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 485714,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=357780",
     "news": {
@@ -1160,7 +1160,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 318571,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=014680",
     "news": {
@@ -1228,7 +1228,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 61667,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=104830",
     "news": {
@@ -1295,8 +1295,8 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
       }
     ],
     "consensus": {
-      "targetPrice": 324167,
-      "date": "2026-12-24"
+      "targetPrice": 313571,
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=064760",
     "news": {
@@ -1364,7 +1364,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 87250,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=166090",
     "news": {
@@ -1432,14 +1432,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 2094737,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=009150",
     "news": {
-      "title": "[미리 보는 2027]내년 이익 6조…AI가 바꾼 전자부품 성장 공식",
-      "office": "비즈워치",
+      "title": "오늘의 메모[12월 30일]",
+      "office": "서울경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053852"
+      "url": "https://n.news.naver.com/mnews/article/011/0004697527"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/009150/news"
   },
@@ -1500,14 +1500,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 133000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=007660",
     "news": {
-      "title": "제이오, 이수페타시스 인수 무산 소송 1심 승소…계약금 반환 청구 기...",
-      "office": "이데일리",
+      "title": "제이오 측, 이수페타시스 매각 무산 소송 1심 승소",
+      "office": "헤럴드경제",
       "date": "20261217",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427049"
+      "url": "https://n.news.naver.com/mnews/article/016/0002738464"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/007660/news"
   },
@@ -1568,7 +1568,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 167500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=353200",
     "news": {
@@ -1636,14 +1636,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 193636,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=222800",
     "news": {
-      "title": "태성, JWMT와 글래스기판 하이브리드 에칭기 공급계약",
-      "office": "뉴시스",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/003/0014409024"
+      "title": "미장 휘청였는데 삼전닉스 '껑충'...\"쿠바 공습 영향 제한적\" 왜?",
+      "office": "머니투데이",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461234"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/222800/news"
   },
@@ -1743,7 +1743,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 831158,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=267260",
     "news": {
@@ -1811,14 +1811,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 3370588,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=298040",
     "news": {
-      "title": "초쏠림의 시대, 실적을 넘어 미래를 선점한 CEO들 [2026 올해의 CEO]",
-      "office": "한경비즈니스",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/050/0000114976"
+      "title": "파업 풀고 협상 재개했지만…효성중공업 임단협 연내 타결 불투명",
+      "office": "지디넷코리아",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/092/0002451190"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/298040/news"
   },
@@ -1879,14 +1879,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 253895,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=010120",
     "news": {
-      "title": "“AI 혁명 앞으로 9년 더 갈 것… 새해 IT·헬스케어株 유망”",
-      "office": "조선일보",
+      "title": "LS일렉트릭, 블룸에너지發 누적 수주 5억달러 돌파",
+      "office": "헤럴드경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018005"
+      "url": "https://n.news.naver.com/mnews/article/016/0002742779"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/010120/news"
   },
@@ -1947,7 +1947,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 112600,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=103590",
     "news": {
@@ -2015,7 +2015,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 256333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=062040",
     "news": {
@@ -2083,7 +2083,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 333182,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=006260",
     "news": {
@@ -2151,7 +2151,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 36429,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=001440",
     "news": {
@@ -2219,7 +2219,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 300000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000500",
     "news": {
@@ -2287,7 +2287,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 67286,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=229640",
     "news": {
@@ -2304,7 +2304,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "reports": [],
     "consensus": {
       "targetPrice": 40750,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=060370",
     "news": {
@@ -2362,7 +2362,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 53667,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=119850",
     "news": {
@@ -2430,7 +2430,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 90000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=083650",
     "news": {
@@ -2498,7 +2498,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 98733,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=034020",
     "news": {
@@ -2566,7 +2566,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 53000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=100840",
     "news": {
@@ -2624,7 +2624,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 81000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=107640",
     "news": {
@@ -2652,14 +2652,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 625000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=277810",
     "news": {
-      "title": "[정구민의 톺아보기] CES 2027, 피지컬 AI와 AI 에이전트 상용화 경쟁",
-      "office": "아이뉴스24",
+      "title": "미장 휘청였는데 삼전닉스 '껑충'...\"쿠바 공습 영향 제한적\" 왜?",
+      "office": "머니투데이",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/031/0001087657"
+      "url": "https://n.news.naver.com/mnews/article/008/0005461234"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/277810/news"
   },
@@ -2720,14 +2720,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 353000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=108490",
     "news": {
-      "title": "[ET특징주]로보티즈, 휴머노이드 양산 기대감에 상승세",
-      "office": "전자신문",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/030/0003501390"
+      "title": "CES 2027 관전 포인트는…“로봇 손·관절·센서 주목”",
+      "office": "이데일리",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432099"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/108490/news"
   },
@@ -2788,14 +2788,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 65333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=454910",
     "news": {
-      "title": "두산로보틱스, CES서 스스로 연마 작업하는 로봇 솔루션 첫 선",
-      "office": "이데일리",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431812"
+      "title": "두산로보틱스, 새해 AI 디팔레타이저 출시…로봇 포트폴리오 확대",
+      "office": "지디넷코리아",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/092/0002451238"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/454910/news"
   },
@@ -2817,10 +2817,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=348340",
     "news": {
-      "title": "뉴로메카 휴머노이드 '에이르', CE 적합성 평가 완료…글로벌 상용화...",
+      "title": "뉴로메카, CES 2027서 휴머노이드 부품 취급 기술 공개",
       "office": "전자신문",
-      "date": "20261223",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500145"
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/030/0003501759"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/348340/news"
   },
@@ -2926,7 +2926,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 131667,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=058610",
     "news": {
@@ -3019,7 +3019,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 52000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=389500",
     "news": {
@@ -3048,10 +3048,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=464080",
     "news": {
-      "title": "[빛을 담는 기업들] 에스오에스랩, 로봇 라이다로 수익화 돌파구 찾을...",
-      "office": "블로터",
-      "date": "20261211",
-      "url": "https://n.news.naver.com/mnews/article/293/0000094630"
+      "title": "에스오에스랩, 9억 규모 양자통신 라이다 장치 공급계약",
+      "office": "뉴시스",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/003/0014412262"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/464080/news"
   },
@@ -3082,7 +3082,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 63000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=437730",
     "news": {
@@ -3258,7 +3258,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 45125,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=098460",
     "news": {
@@ -3399,14 +3399,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 131182,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000720",
     "news": {
-      "title": "미분양 쌓인 지방…대형 건설사 공급 2년 새 최대 85% 급감",
-      "office": "뉴스1",
+      "title": "지방 새 아파트 씨 마르나…대형 건설사 공급 2년 만에 최대 84.6% 급감",
+      "office": "한경비즈니스",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369055"
+      "url": "https://n.news.naver.com/mnews/article/050/0000115049"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000720/news"
   },
@@ -3466,8 +3466,8 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
       }
     ],
     "consensus": {
-      "targetPrice": 130727,
-      "date": "2026-12-24"
+      "targetPrice": 128000,
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=052690",
     "news": {
@@ -3535,7 +3535,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 51083,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=051600",
     "news": {
@@ -3597,7 +3597,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 23000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=105840",
     "news": {
@@ -3757,14 +3757,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 1189000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=012450",
     "news": {
-      "title": "“AI 혁명 앞으로 9년 더 갈 것… 새해 IT·헬스케어株 유망”",
-      "office": "조선일보",
+      "title": "AI·자율주행 무인수색차량 Block-I 체계개발 완료…기계화부대 선두서...",
+      "office": "동아일보",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018005"
+      "url": "https://n.news.naver.com/mnews/article/020/0003773153"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/012450/news"
   },
@@ -3825,14 +3825,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 157000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=047810",
     "news": {
-      "title": "지난해 국내 우주항공산업 매출 13.4조…전년比 19.9%↑",
-      "office": "전자신문",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/030/0003501322"
+      "title": "[우주항공 룩업] 아스트, 수주잔액 3조…현금 확보·CB 대응 과제",
+      "office": "블로터",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/293/0000095523"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/047810/news"
   },
@@ -3893,7 +3893,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 654000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=079550",
     "news": {
@@ -3951,7 +3951,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 97500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=099320",
     "news": {
@@ -4134,7 +4134,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 97833,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=189300",
     "news": {
@@ -4192,7 +4192,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 12000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=361390",
     "news": {
@@ -4300,10 +4300,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=067390",
     "news": {
-      "title": "[대한민국 AI 혁신 리더] 아스트, 생성형 AI로 공연·축제 산업 혁신…...",
-      "office": "전자신문",
-      "date": "20261207",
-      "url": "https://n.news.naver.com/mnews/article/030/0003494206"
+      "title": "[우주항공 룩업] 아스트, 수주잔액 3조…현금 확보·CB 대응 과제",
+      "office": "블로터",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/293/0000095523"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/067390/news"
   },
@@ -4403,14 +4403,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 1944444,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=207940",
     "news": {
-      "title": "존 림 삼성바이오로직스 대표, 생산능력·포트폴리오·글로벌 거점 확...",
-      "office": "한경비즈니스",
+      "title": "'세계 최초' CDMO 특별법 31일 시행...K바이오 수주 경쟁력 높인다",
+      "office": "파이낸셜뉴스",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/050/0000115028"
+      "url": "https://n.news.naver.com/mnews/article/014/0005625885"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/207940/news"
   },
@@ -4471,14 +4471,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 296316,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=068270",
     "news": {
-      "title": "빅파마 약 만들던 셀트리온, ‘매출 5조’ 눈앞…운명 바꾼 한 수",
-      "office": "중앙일보",
+      "title": "셀트리온, 자가면역질환 신약물질 한·미 임상1상 시험계획 제출",
+      "office": "더팩트",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575810"
+      "url": "https://n.news.naver.com/mnews/article/629/0000565979"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/068270/news"
   },
@@ -4488,14 +4488,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "reports": [],
     "consensus": {
       "targetPrice": 48000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=302440",
     "news": {
-      "title": "SK바이오사이언스, 영아 감기·폐렴 막는 항체약 글로벌 임상 돌입",
-      "office": "이코노미스트",
-      "date": "20261221",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107452"
+      "title": "SK바이오사이언스, 폐렴구균 백신으로 글로벌 시장 선점 기대 [Why 바이...",
+      "office": "서울경제",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/011/0004697408"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/302440/news"
   },
@@ -4556,7 +4556,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 150714,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=237690",
     "news": {
@@ -4624,14 +4624,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 391667,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=196170",
     "news": {
-      "title": "\"내일이 두렵다\" 배당락일 기관 매물 와르르?...美 쿠바 공습 영향은",
-      "office": "머니투데이",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460984"
+      "title": "면역항암제 '키트루다 피하주사'에 내년 1월부터 건보 적용",
+      "office": "연합뉴스",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525252"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/196170/news"
   },
@@ -4692,7 +4692,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 167500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=141080",
     "news": {
@@ -4760,7 +4760,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 125000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=298380",
     "news": {
@@ -4842,7 +4842,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 51000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=347850",
     "news": {
@@ -4975,14 +4975,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 141875,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=326030",
     "news": {
-      "title": "AI 신약개발 새 시장 열린다…JPM 헬스케어 기대감에 바이오株 '쑥'",
-      "office": "머니투데이",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460965"
+      "title": "[거버넌스 리포트] SK, 보폭 넓힌 총수일가…무게추는 투자·R&D",
+      "office": "블로터",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/293/0000095524"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/326030/news"
   },
@@ -5043,7 +5043,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 117500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000100",
     "news": {
@@ -5111,7 +5111,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 277000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=145020",
     "news": {
@@ -5179,7 +5179,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 417600,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=214450",
     "news": {
@@ -5247,7 +5247,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 60786,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=195940",
     "news": {
@@ -5278,7 +5278,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "reports": [],
     "consensus": {
       "targetPrice": 45000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=372320",
     "news": {
@@ -5342,10 +5342,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=064550",
     "news": {
-      "title": "바이오니아 \"신약 개발 투자로 3Q 영업손실…\"기술이전 논의 구체화\"",
+      "title": "치료에서 미용까지…바이오니아, RNA 기술 '영토 확장'",
       "office": "머니투데이",
-      "date": "20261116",
-      "url": "https://n.news.naver.com/mnews/article/008/0005441417"
+      "date": "20261218",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457433"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/064550/news"
   },
@@ -5406,14 +5406,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 507571,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "[정구민의 톺아보기] CES 2027, 피지컬 AI와 AI 에이전트 상용화 경쟁",
-      "office": "아이뉴스24",
+      "title": "\"사방이 다 뚫리는데\"…국회 '반쪽짜리' 대응 점검(종합)",
+      "office": "뉴스1",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/031/0001087657"
+      "url": "https://n.news.naver.com/mnews/article/421/0009369980"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -5474,14 +5474,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 761762,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=006400",
     "news": {
-      "title": "삼성SDI, 1.7조 적자 딛고 올해 흑자 전환 전망⋯ESS가 '효자'",
-      "office": "아이뉴스24",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/031/0001087593"
+      "title": "의지하던 日 최대주주도 자금난…WCP, ESS 사업 성공 '절실'",
+      "office": "블로터",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/293/0000095518"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/006400/news"
   },
@@ -5542,14 +5542,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 197700,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=096770",
     "news": {
-      "title": "업무 효율 넘어 수익 창출로… 총수들, 새해도 AI로 승부수",
-      "office": "세계일보",
+      "title": "[거버넌스 리포트] SK, 보폭 넓힌 총수일가…무게추는 투자·R&D",
+      "office": "블로터",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/022/0004186487"
+      "url": "https://n.news.naver.com/mnews/article/293/0000095524"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/096770/news"
   },
@@ -5610,7 +5610,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 225150,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=003670",
     "news": {
@@ -5678,14 +5678,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 130786,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=247540",
     "news": {
-      "title": "이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발...",
-      "office": "조선비즈",
+      "title": "미장 휘청였는데 삼전닉스 '껑충'...\"쿠바 공습 영향 제한적\" 왜?",
+      "office": "머니투데이",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214479"
+      "url": "https://n.news.naver.com/mnews/article/008/0005461234"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/247540/news"
   },
@@ -5746,7 +5746,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 159438,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=066970",
     "news": {
@@ -5794,7 +5794,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 34000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005070",
     "news": {
@@ -5852,7 +5852,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 151667,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=078600",
     "news": {
@@ -5934,7 +5934,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 32000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=278280",
     "news": {
@@ -5992,7 +5992,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 100000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=011790",
     "news": {
@@ -6060,7 +6060,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 12000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=393890",
     "news": {
@@ -6108,7 +6108,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 47000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=137400",
     "news": {
@@ -6136,7 +6136,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 10500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=222080",
     "news": {
@@ -6218,7 +6218,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 29333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=365340",
     "news": {
@@ -6247,6 +6247,16 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "company": "서진시스템",
     "code": "178320",
     "reports": [
+      {
+        "title": "투자 매력 높아진 지금이 비중 확대 시점",
+        "broker": "SK증권",
+        "date": "2026-12-29",
+        "url": "https://m.stock.naver.com/research/company/98938",
+        "pdfUrl": "https://stock.pstatic.net/stock-research/company/64/20261229_company_929387000.pdf",
+        "opinion": "매수",
+        "goalPrice": 70000,
+        "priceAtWrite": 27050
+      },
       {
         "title": "노이즈 캔슬링",
         "broker": "DS투자증권",
@@ -6286,21 +6296,11 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
         "opinion": "매수",
         "goalPrice": 70000,
         "priceAtWrite": 32150
-      },
-      {
-        "title": "악재 충분히 반영한 주가, 다시 내일을 논하다",
-        "broker": "SK증권",
-        "date": "2026-08-27",
-        "url": "https://m.stock.naver.com/research/company/95894",
-        "pdfUrl": "https://stock.pstatic.net/stock-research/company/64/20260827_company_754814000.pdf",
-        "opinion": "매수",
-        "goalPrice": 55000,
-        "priceAtWrite": 37200
       }
     ],
     "consensus": {
-      "targetPrice": 62333,
-      "date": "2026-12-24"
+      "targetPrice": 58500,
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=178320",
     "news": {
@@ -6403,7 +6403,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 141000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=126340",
     "news": {
@@ -6471,7 +6471,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 113333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=007810",
     "news": {
@@ -6539,7 +6539,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 62091,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=356860",
     "news": {
@@ -6597,7 +6597,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 23333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=252990",
     "news": {
@@ -6665,7 +6665,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 58500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=003160",
     "news": {
@@ -6733,7 +6733,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 257500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=031980",
     "news": {
@@ -6815,7 +6815,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 47500,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=138080",
     "news": {
@@ -6883,7 +6883,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 68667,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=327260",
     "news": {
@@ -6951,7 +6951,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 35000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=043260",
     "news": {
@@ -7019,14 +7019,14 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 184227,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=090430",
     "news": {
-      "title": "화이트 머스크·24시간 잔향 ‘금목서 바디로션’ [2026 하반기 히트상...",
-      "office": "서울신문",
+      "title": "AI 교육부터 현장실습·채용까지…경총, 청년 취업 지원 사례집 발간",
+      "office": "헤럴드경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/081/0003712998"
+      "url": "https://n.news.naver.com/mnews/article/016/0002742726"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/090430/news"
   },
@@ -7087,7 +7087,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 457708,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=278470",
     "news": {
@@ -7155,7 +7155,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 226111,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=483650",
     "news": {
@@ -7237,7 +7237,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 165762,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=161890",
     "news": {
@@ -7305,7 +7305,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 393238,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=192820",
     "news": {
@@ -7373,7 +7373,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 142867,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=241710",
     "news": {
@@ -7506,7 +7506,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 265250,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=352820",
     "news": {
@@ -7574,7 +7574,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 57053,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=035900",
     "news": {
@@ -7642,7 +7642,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 114000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=041510",
     "news": {
@@ -7710,7 +7710,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 60750,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=122870",
     "news": {
@@ -7727,7 +7727,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "reports": [],
     "consensus": {
       "targetPrice": 3800,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=037270",
     "news": {
@@ -7844,7 +7844,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 36600,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=253450",
     "news": {
@@ -7957,7 +7957,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 301905,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=259960",
     "news": {
@@ -8025,7 +8025,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 321750,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=036570",
     "news": {
@@ -8092,8 +8092,8 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
       }
     ],
     "consensus": {
-      "targetPrice": 45722,
-      "date": "2026-12-24"
+      "targetPrice": 45471,
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=251270",
     "news": {
@@ -8175,7 +8175,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 45800,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=078340",
     "news": {
@@ -8243,7 +8243,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 13909,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=293490",
     "news": {
@@ -8311,7 +8311,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 81400,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=192080",
     "news": {
@@ -8380,10 +8380,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=194480",
     "news": {
-      "title": "‘쿠키런’이 밝히는 청계천의 겨울밤…데브시스터즈, 서울빛초롱축제...",
-      "office": "디지털데일리",
-      "date": "20261204",
-      "url": "https://n.news.naver.com/mnews/article/138/0002251021"
+      "title": "'쿠키런'으로 한국 세계유산 알린 데브시스터즈, 대통령 표창",
+      "office": "연합뉴스",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525182"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/194480/news"
   },
@@ -8444,7 +8444,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 35000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=347700",
     "news": {
@@ -8512,7 +8512,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 72000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=295310",
     "news": {
@@ -8605,7 +8605,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 20929,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=232140",
     "news": {
@@ -8673,7 +8673,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 48000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=032500",
     "news": {
@@ -8741,7 +8741,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 18750,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=050890",
     "news": {
@@ -8809,7 +8809,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 55333,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=073490",
     "news": {
@@ -8827,10 +8827,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=053800",
     "news": {
-      "title": "'파죽지세' 안랩, 시총 100위 진입",
-      "office": "한국경제",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370583"
+      "title": "[ET특징주] 해킹 위협 속 안랩 연일 강세… 시총 100위권 터치",
+      "office": "전자신문",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/030/0003501789"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/053800/news"
   },
@@ -8970,7 +8970,7 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     ],
     "consensus": {
       "targetPrice": 60000,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=456010",
     "news": {
