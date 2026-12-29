@@ -65,10 +65,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=005930",
     "news": {
-      "title": "“삼성전자 목표가 50만원”…교보證, 내년 영업이익 56% 증가 전망",
-      "office": "디지털데일리",
+      "title": "삼성전자 DX, 업무용 AI 에이전트 '스피카' 도입",
+      "office": "전자신문",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253616"
+      "url": "https://n.news.naver.com/mnews/article/030/0003501900"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/005930/news"
   },
@@ -133,10 +133,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000660",
     "news": {
-      "title": "젠슨 황, CES서 대외 행보 본격화…삼성전자·SK하이닉스 메모리 협력...",
-      "office": "뉴시스",
+      "title": "SK하이닉스, 첫 태양광 PPA 2년 만에 종료…146억 정산",
+      "office": "아시아경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/003/0014411933"
+      "url": "https://n.news.naver.com/mnews/article/277/0005862037"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000660/news"
   },
@@ -1436,10 +1436,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=009150",
     "news": {
-      "title": "오늘의 메모[12월 30일]",
-      "office": "서울경제",
+      "title": "AI가 가른 부품 업계…삼성전기·LG이노텍 '온도차'",
+      "office": "블로터",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/011/0004697527"
+      "url": "https://n.news.naver.com/mnews/article/293/0000095535"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/009150/news"
   },
@@ -1504,10 +1504,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=007660",
     "news": {
-      "title": "제이오 측, 이수페타시스 매각 무산 소송 1심 승소",
-      "office": "헤럴드경제",
+      "title": "제이오, 이수페타시스 인수 무산 소송 1심 승소…계약금 반환 청구 기...",
+      "office": "이데일리",
       "date": "20261217",
-      "url": "https://n.news.naver.com/mnews/article/016/0002738464"
+      "url": "https://n.news.naver.com/mnews/article/018/0006427049"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/007660/news"
   },
@@ -1883,10 +1883,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=010120",
     "news": {
-      "title": "LS일렉트릭, 블룸에너지發 누적 수주 5억달러 돌파",
-      "office": "헤럴드경제",
+      "title": "송전 이어 배전까지 번진 AI 특수…LS일렉트릭 수익성 '껑충'",
+      "office": "파이낸셜뉴스",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742779"
+      "url": "https://n.news.naver.com/mnews/article/014/0005626022"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/010120/news"
   },
@@ -3048,10 +3048,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=464080",
     "news": {
-      "title": "에스오에스랩, 9억 규모 양자통신 라이다 장치 공급계약",
-      "office": "뉴시스",
+      "title": "에스오에스랩, 9억 규모 양자통신 라이다 장치 공급 계약",
+      "office": "이데일리",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/003/0014412262"
+      "url": "https://n.news.naver.com/mnews/article/018/0006432291"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/464080/news"
   },
@@ -3761,10 +3761,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=012450",
     "news": {
-      "title": "AI·자율주행 무인수색차량 Block-I 체계개발 완료…기계화부대 선두서...",
-      "office": "동아일보",
+      "title": "한화시스템, 233억원 규모 '자율전투 AI' 개발 착수",
+      "office": "매일신문",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/020/0003773153"
+      "url": "https://n.news.naver.com/mnews/article/088/0001048405"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/012450/news"
   },
@@ -4628,10 +4628,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=196170",
     "news": {
-      "title": "면역항암제 '키트루다 피하주사'에 내년 1월부터 건보 적용",
-      "office": "연합뉴스",
+      "title": "키트루다 피하주사 내년부터 건보 혜택…암 환자 투약 편의 개선",
+      "office": "서울경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/001/0016525252"
+      "url": "https://n.news.naver.com/mnews/article/011/0004697544"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/196170/news"
   },
@@ -4696,10 +4696,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=141080",
     "news": {
-      "title": "리가켐바이오, 다발성골수종 치료제 美 임상 1상 신청",
-      "office": "이데일리",
-      "date": "20261221",
-      "url": "https://n.news.naver.com/mnews/article/018/0006428754"
+      "title": "[미리 보는 2027]바이오 투자 나침반…삼성·셀트 대형사가 채운다",
+      "office": "비즈워치",
+      "date": "20261225",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053797"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/141080/news"
   },
@@ -5047,10 +5047,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=000100",
     "news": {
-      "title": "유한양행, 알레르기 신약 후보 3종 도입⋯최대 5035억 규모",
-      "office": "아이뉴스24",
-      "date": "20261228",
-      "url": "https://n.news.naver.com/mnews/article/031/0001087632"
+      "title": "차세대는 알레르기?…유한양행, 잇단 기술 도입",
+      "office": "뉴시스",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/003/0014412423"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/000100/news"
   },
@@ -5410,10 +5410,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=373220",
     "news": {
-      "title": "\"사방이 다 뚫리는데\"…국회 '반쪽짜리' 대응 점검(종합)",
-      "office": "뉴스1",
+      "title": "與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해...",
+      "office": "전자신문",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369980"
+      "url": "https://n.news.naver.com/mnews/article/030/0003501894"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/373220/news"
   },
@@ -5546,10 +5546,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=096770",
     "news": {
-      "title": "[거버넌스 리포트] SK, 보폭 넓힌 총수일가…무게추는 투자·R&D",
-      "office": "블로터",
+      "title": "삼성전자, 첫 업무용 AI 에이전트 도입...DS부문도 확대 예정",
+      "office": "아이뉴스24",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/293/0000095524"
+      "url": "https://n.news.naver.com/mnews/article/031/0001087880"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/096770/news"
   },
@@ -5682,10 +5682,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=247540",
     "news": {
-      "title": "미장 휘청였는데 삼전닉스 '껑충'...\"쿠바 공습 영향 제한적\" 왜?",
-      "office": "머니투데이",
+      "title": "코스피, 장 초반 1%대 상승…미·중 반도체 전운에도 삼전닉스↑ [투자...",
+      "office": "헤럴드경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461234"
+      "url": "https://n.news.naver.com/mnews/article/016/0002742684"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/247540/news"
   },
@@ -7023,10 +7023,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=090430",
     "news": {
-      "title": "AI 교육부터 현장실습·채용까지…경총, 청년 취업 지원 사례집 발간",
-      "office": "헤럴드경제",
+      "title": "AI 에이전트 ‘글로우비’ 운영사 바이엇, 올해 매출 약 17억 원 전망...",
+      "office": "동아일보",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742726"
+      "url": "https://n.news.naver.com/mnews/article/020/0003773156"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/090430/news"
   },
@@ -7646,10 +7646,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=041510",
     "news": {
-      "title": "AI가 노래에서 가수 목소리만 쏙…마인드로직, 듀에타 출시",
-      "office": "매일경제",
-      "date": "20261222",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781305"
+      "title": "메가MGC커피, 손흥민과 모델 계약 종료…4년 4개월 동행 마침표",
+      "office": "연합뉴스",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525682"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/041510/news"
   },
@@ -7961,10 +7961,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     },
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=259960",
     "news": {
-      "title": "크래프톤, 올해 투자처 살펴보니…모빌리티부터 AI 데이터센터까지",
-      "office": "지디넷코리아",
-      "date": "20261227",
-      "url": "https://n.news.naver.com/mnews/article/092/0002451018"
+      "title": "AI·게임 개발 실전 교육…크래프톤, 미래 인재 육성",
+      "office": "파이낸셜뉴스",
+      "date": "20261229",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626031"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/259960/news"
   },
@@ -8827,10 +8827,10 @@ export const marketSourcesByStock: Record<string, MarketSourceRecord> = {
     "consensus": null,
     "reportListUrl": "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=053800",
     "news": {
-      "title": "[ET특징주] 해킹 위협 속 안랩 연일 강세… 시총 100위권 터치",
-      "office": "전자신문",
+      "title": "정치 테마주에서 AI 보안 대장주로…안랩, 코스닥 시총 37위→6위 [이런...",
+      "office": "서울경제",
       "date": "20261229",
-      "url": "https://n.news.naver.com/mnews/article/030/0003501789"
+      "url": "https://n.news.naver.com/mnews/article/011/0004697547"
     },
     "newsListUrl": "https://m.stock.naver.com/domestic/stock/053800/news"
   },
