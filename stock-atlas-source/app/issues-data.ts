@@ -617,6 +617,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "005930-기타-54e1348e-20261225",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[증시 PICK] 삼성전자 고점에 산 주주들 어쩌나…본전 찾으려면 2029년까지 걸릴 수도 - 데일리25",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
+          "pub_date": "Fri, 25 Dec 2026 15:05:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-25",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "005930-기타-286111cf-20261230",
       "category": "기타",
       "direction": "중립",
@@ -752,31 +774,36 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
-    },
+    }
+  ],
+  "한미반도체": [
     {
-      "id": "005930-실적-a58970a7-20261231",
-      "category": "실적",
+      "id": "042700-기타-6674afea-20261224",
+      "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": false,
       "needs_review": false,
-      "headline": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다 - 머니투데이",
+      "headline": "[마감분석] 한미반도체, 1.84% 내린 16만5100원 마감 - 재경일보",
       "source_type": "news",
       "sources": [
         {
-          "press": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 07:36:00 GMT"
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50MGJNMTM0VEhHZmNkS2czY2dZcHp3VzlqcXZpY2l4eEw4X21WRGtzamlGYUN2alFNM1lYcUN6Zk01YjloRGJ2R3Q5UQ?oc=5",
+          "pub_date": "Thu, 24 Dec 2026 06:57:10 GMT"
+        },
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zR0h5aEFoRWRCS24zN2hFTHBhRGJNdXVuSlFfM0VFODFNbGJYWElhNUhQOHA5eDVwX2hUQTJuR3NNUXktQ2lENGZEVQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:55:05 GMT"
         }
       ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
+      "source_count": 2,
+      "first_seen": "2026-12-24",
       "last_updated": "2027-01-01",
       "stale": false
-    }
-  ],
-  "한미반도체": [
+    },
     {
       "id": "042700-자본-10b56d1d-20261230",
       "category": "자본",
@@ -1005,28 +1032,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-30",
       "last_updated": "2027-01-01",
       "stale": false
-    },
-    {
-      "id": "042700-기타-9f0bf7b4-20261230",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "한미반도체, 300억 약속 733억으로 지킨다 - 더스탁(The Stock)",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "더스탁(The Stock)",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMXdsdWtnUloydlliTkVqa1cwcXJhNnVMU1FhcjJsREJpQUZfVnEzTFh3UXlMNDhDalFLYnk3QTJVWHJ5TVhFZ3BpTkU5Vll1ckhRVXlLOFI0VFAtaTFEcVREZ0I2bEhpd1E?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 07:25:12 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2027-01-01",
-      "stale": false
     }
   ],
   "하나마이크론": [
@@ -1146,539 +1151,69 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "067310-기타-113-20260827",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "하나마이크론 주가 상승 중 - 아시아뉴스통신",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DV09GR0JJVzJ3RV9DS1hoZnZlM204Szc3MmRtMm5tXzdSTlhBX1pSY1FkbHg4X2RBUW41cG9ST0w0M0U4NENYR0duaVd0UXVjYUVzeDRsYkVVU2xfZERBMjM4QXFHUWhLZ1lkOU1CWWpWbUVy?oc=5",
-          "pub_date": "Thu, 27 Aug 2026 00:18:57 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83d2lTMTU1c05LQ1pubTFDdDFRT0o3U29iT1V0ZGUtUkZxZU8zZk14TEhSZkVVdVVPUUhRLXRZWnRnNDMzWm9XVTVwZ3FNLU5jaWVRMVNRcjg5bXI4Y1pXN2RR?oc=5",
-          "pub_date": "Wed, 26 Aug 2026 00:16:10 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZktreE13TVhUeVMzdTZyeFNmVmxzU3lHSEJkZ0hGZW9nR2stWU1sVGU2ZTlmdEdrNDFUY2NDUFNSLUlGVERlWlAyaUctUmJoa0E4cTNhdVhIeUxO?oc=5",
-          "pub_date": "Fri, 28 Aug 2026 00:17:02 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5NnQ4QmpJX05qSmNTQ3dFb25QT3VvV2xPYXYwdFJqeWZUS2RvV0hWd3ppTU5jVUZkUW1yWkxYV1pKMlkxMG8wVHFQU19icFUwVTZxVmRRQU1qc1dw?oc=5",
-          "pub_date": "Mon, 31 Aug 2026 00:10:22 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GemVSMG9GRVY2RHpialZDXzZ4ZnpQbkF6aF9aekdxQXlOd3JMc3ZGSGJFS3BtWUN6QWIybXg2QzU2RUxURTFPaXZ1LWd5VFUyVW50aE5xd0VadHBo?oc=5",
-          "pub_date": "Tue, 01 Sep 2026 00:17:56 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94b09hQ1FyN2xrVXRMUG8tcGxGLXhxRjJiNlB1YV9adU4tSWFjNlVmaTRzNkVXcWpYckRzS21jaXYxdWloU3llOE1QaVNXbUJqVC1lak44QW5SelYwalEzd0xGTVVVMmJiSW5hNmxjVzVabWV2?oc=5",
-          "pub_date": "Tue, 01 Sep 2026 00:17:56 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHSWJ4T1NoMlk3RG5QTE1VZGlyZEJnN1ZLc2paMW53SzRXNEh1R2lPNmpLTU1uN2VFeW5QSV94XzdUSnhrbmNoakdjOGtVQy0yTHlLQTMtUlpEUmlPVmFock9kcm5SdmgyM2pnblc5bUZzMXlG?oc=5",
-          "pub_date": "Wed, 02 Sep 2026 00:12:11 GMT"
-        },
-        {
-          "press": "anewsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfODkycW1STTdFeEFmZl9ySXhvTVRaRWw4S0J1TjJrem5RS3M4QTdRNFdicVpNclVnMTE3LVhPMEVHN3NPOEVZRmhoUDhOLWZWLVZ5WmVRV2RIWjhr?oc=5",
-          "pub_date": "Thu, 03 Sep 2026 00:22:45 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jaVNkeDVMQkFOdVBSeEtqZE1CcFhrSUJ1Nzg3UVBNS3J3UUxYRlBwVnNZZnNiWFNYTzh5eHFabHYxaGdfS2VfSkg5Sy01RTg2ZDFQLUlVVEY5THRZWXAzWld4Z0ltTnl6eV9vVWg0bkloRkFH?oc=5",
-          "pub_date": "Thu, 03 Sep 2026 00:22:45 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jc2J3NnkzcnV5Z3gwWWowd3FUY0NqV3ZBYmZ6ODFLcTJMdlpYT2g1ZWF5aXlxdTVhMkpzMTNiVEhlWTE1VWRQTGsxeGNiNGZHWU1fUTM5V3RQeldx?oc=5",
-          "pub_date": "Fri, 04 Sep 2026 00:08:30 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DRG1mdGVGWUlTMV9uUWZlbUZNUFJOeEdTUjVGelJmX2NFa0Nha1pOeFBEbl8teFAzQTFpMGtiUnphUlVoU0MwYlhrYXBLZlZudjhhZnZvV0RLWm1McFcwNmtqMUdZTS1qbXRlRmtDYkhuQWlY?oc=5",
-          "pub_date": "Wed, 09 Sep 2026 00:19:07 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uVWF6TzVLcFdkWDBmSVRxYlVUUVR2UlJnbzhsZVZyOUpjVXllNS00SGRJVHpmdFV4NEF0SDBCUmdNNHdfOFRTNjh4SEVKb3poY1Y1M2ZMYUtQNGRBZnpxcmtkOWJwZXp2bUpEZG5BRVN3TXlS?oc=5",
-          "pub_date": "Fri, 11 Sep 2026 00:17:34 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MSEs4Y2d6ZkJKc21CYjJJcVJvM3oxWVROWmcwaFlxaXBKc1ozbnlDMEZOYmxOMlFlQU50VjdxY0kwckxVcFE3MWtDVThUMjJhT0xxZW5TMTNzWVZKOFBCZXJB?oc=5",
-          "pub_date": "Mon, 14 Sep 2026 00:15:09 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ISDVMN3VLT0xLSUIzcUNjb1pIeHJtYjdfT2xzQmZTQjV3d3ktRjNqS0xJaWxmbm9ZMlBFY3ZzdUw2VEhxMVpVYUlXMkhsdnpaMk1QejhnSkpiNWxx?oc=5",
-          "pub_date": "Mon, 14 Sep 2026 00:15:09 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KVDFtc1gtaTVuSnRLWl9mYmI3Nm5tSXJwcjVxVlJ3a1NvemRPdXBpRXR5NG15MFBzZWQwNU9OV1RWQWhoOEROMDVzYXVybG94OVp1VHdBM3UwMGZF?oc=5",
-          "pub_date": "Tue, 15 Sep 2026 00:14:26 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrNXFOLVF5em8xcllRTW5GS1ZoRk45dGlWdEhaN2hPcTYwM3FTRWZFZjZLUjdfZnJLaTNhOGN0eWFkUVR3U21EZDZ3WEpuSk91eVhTczdrVkdRZjVX?oc=5",
-          "pub_date": "Wed, 16 Sep 2026 06:55:29 GMT"
-        },
-        {
-          "press": "anewsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yWExrbzhPYXk0ZXZiY3FseHIybUx4ZzZVNy1xT3NWaElUeFNBUzkwU0haTndfWkNYTy1ERHJuVGVIQ3k2V25mYUZwYTV4ZW94S3lPT3pTTU9LZVRy?oc=5",
-          "pub_date": "Thu, 17 Sep 2026 00:19:09 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lc28tMnVkSzFRT0xHTDJiZmNnMlF2ZmJnQWkzUHlYdmNUYWl0RWJYTE1waVRvNXFrVVllcUNZU2EwUHJESG9rWVZTMEwySVNBV3hSN2hhMnNRSXot?oc=5",
-          "pub_date": "Thu, 17 Sep 2026 07:15:25 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fV3plbnIxWl94aHlrZmRSc1hDaUVHeklQa3Fpb0E4SHA4YXktc3pCbnRuYXJ1ZERqQnN3aFhLd2ljX0Zqam5xZHpRblgzaXl3UUZiZzk4eERRdUlk?oc=5",
-          "pub_date": "Fri, 18 Sep 2026 00:14:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nLTd3cE5BX1FCbmRUOW5lMzdId21VMU1VOVpDdmhTQVhuVDItZlhqbTg2NmF3SEthZHE3d3V1RnRPd1pJSWZFeThpbEZXV0otQ3BrUWN2U2hGQlJwaEtaaXk0UVZhX0VKX1pxeUZ1eHBObUIz?oc=5",
-          "pub_date": "Fri, 18 Sep 2026 00:14:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCd2pLRllUc3l0SC1yVFZmc3lzdURmNlBHZUxraXdOMXBsaUwzZklLWUhKR0ExTWl2MklLb2ZfRWNPYXVnM0xmTnlUUTFybmR1MFpWWFFQMWYyd1B2?oc=5",
-          "pub_date": "Mon, 21 Sep 2026 00:14:45 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VVlNXUTUtc21La2xRb2FEdm1UbmpOWmNTNF9nR2lLemluVXVBMG03THRYWVA3c2VaOVNEMk1tSkY1S0FHZnVwa3VBNHk0SWJDOXZYYXJQNG5ycmFT?oc=5",
-          "pub_date": "Mon, 21 Sep 2026 06:39:19 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZVmlDdWx5RkQ3cUpTaThCaF9SMUVONzhzS0J2TGxWOFFaSUFwbW82OVlhUHM3X2NqbjI0bVlaTmx3Zk1PUTlfYzE5MlJwaGN4ekZ2MnhueU1fdFoy?oc=5",
-          "pub_date": "Tue, 22 Sep 2026 06:55:42 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMHFmWG5pQXVHWUVpMWVXQXFfV0U0OU5PMXB5cHRiNjNiSWJoSV9FLWk3emtWdzRyVlNoM1ZRZnl6cUFOdEZucDNjekRCamNaTk8yakRYQlNsaHV2Nl91X085b2FIQ2Qyc3NUTXVhdEpSbERn?oc=5",
-          "pub_date": "Tue, 22 Sep 2026 06:55:42 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GQ29QOEM1MWhtc1JHTGJodzJZY0NqeFhxZ2hQcFB2ck5Hbl9FZWd0VUFpaU92Y0lqXy1aY0FoMDZWTktPX3VoMnVIWHdLQnZ4YTVEMXlPRGRheWZR?oc=5",
-          "pub_date": "Wed, 23 Sep 2026 00:10:52 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VdDdiZldhNnFuWEdtOV90WHZNbV9mWjF4Z29BUGhpUk84YWZ5R3o5T19GLTlfMVlkUkhVWU5wWFo1WldRM3VoczJhY1ZBbXBQbkVfcXZEazM2clNN?oc=5",
-          "pub_date": "Wed, 23 Sep 2026 06:42:17 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyeUFuWWg4Y253V1EwZE9IRnpRTE5QRlRVZEJlTUVsbWN1bTVUNDNFeTE0RHozV1FvYnBaMnBsOXhkWEFkMUlWMkJtVHd2aG1iRW1DUFlCY09aMUlLeVlTSEZtSGFGX1NaZDRBSTg1djNqWUt6?oc=5",
-          "pub_date": "Wed, 23 Sep 2026 00:10:52 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sY1NqQ1pCN05kQjVCTks0TEJoc3AxQnRaRnpjQnFqLVpfUW16M2FxZnFoeUFoelExVDB4Mm9jZl8yREhQVjZZY1FsOHBtYmZpcnZOUUFyU01DZlEtQzVENUZwOW9sblgtc1RvZ0RZMG1oWlZU?oc=5",
-          "pub_date": "Wed, 23 Sep 2026 06:42:17 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTzhlZVlzZXBlWmozSDIwdlhpM1hpVk0wNFJ5ZnhHZnFuay1GbmNpeldzYnl5RnI0aGktRV9QUFdjMVpaSG1jSEpfY0x3bDVPbUhITkRueVpCVkZw?oc=5",
-          "pub_date": "Mon, 28 Sep 2026 00:22:49 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPZmVQeHBCZ1NDNTlIcEpxM2djV3hyc3hhTmp3MGV3c2JHVVhQOExBSTdQQTRWS19VQ0VQQ09sUGN2YmdfTkQyRkdRWHp3a2FfYmQ3dkl4b3ZjeDdB?oc=5",
-          "pub_date": "Tue, 29 Sep 2026 00:07:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Nc0kzclY3Z2lLZVZzUTdLQkl4S0VYSnU0V1BaSElZMnktaHZ3dXVfQjA0d1lqd1BQcUJybC0yYldYUjhwQ19BbnoxeVJtbF9aNkw1bFJGakpQb1NGV3N0Yy1Mbl9PYy01anBrclNiU0xxWnBY?oc=5",
-          "pub_date": "Tue, 29 Sep 2026 00:07:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXOWx0bEdIZDVxZFhFTVZJRE5VTHFpb2JJUk5GcnU1Umk2Rk5aLWJ6Y0RwdVZuTHVXZGFzU0M5TXF4c2tkM0llczJkTy01cE5QLUNKOUdFZW9EeVZY?oc=5",
-          "pub_date": "Fri, 02 Oct 2026 00:07:59 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WbjRfOGVTc0NwM1NUSm54RzZza3JfWWFxMkYxQzUtSDAwMFJUSTRYQXZmRjdKRDNaMWMyb2MwYkZDVlF2Z1FpNGhkbTFZekJVTnNRcGJabnJoNlhuR3F1LUd3aFZwYzNZSjEtdEUxbEJpclZz?oc=5",
-          "pub_date": "Fri, 02 Oct 2026 00:07:59 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSFoxSXRkT3RtZWtsbU5YQUdoVzVvLWJwbmo4TmtpcXdobXMyT0l2YkpwMzVsaGVTV1RPSGpjUDBBQmtOZkRyS3lRTkt4Q2FrQjdwazd3cU5kUk9V?oc=5",
-          "pub_date": "Tue, 06 Oct 2026 00:16:23 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01QWlpcERzMnFGWTlSSGNWdGd6QnBQQzJwMmJjRGxqVzRpS2VjZnhfWUpXQl8tSTFieWY3X1h6SThILUxZc3R0NTlMd01RT3luYWo4TlFocDZ0cjl6bVo4SGtRUW0taEM4RDZxNkNjUnNoZzRT?oc=5",
-          "pub_date": "Tue, 06 Oct 2026 00:16:23 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XWE52cjZYLTZhdTVCVEdjTDRoSHpDZDZ0LU5nOU1RaS1fUktqem9lQmNXSEdZREo4b0x4bGxMekRqalNtYThPSGhxSWszczhZajIzbVA5ZFFBZEFE?oc=5",
-          "pub_date": "Thu, 08 Oct 2026 00:23:10 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12a2E1XzItbm9QX013a3pKU1cxS0w4ZUlmWU1OZDVwaFVfR3FHV28wVlRqTlBmS1RmR3JaMXVpWDF0RVljSGZBMTFPUWxxa0lTX0ZGU2RCZ2NPd2NFU3I4WXRR?oc=5",
-          "pub_date": "Wed, 14 Oct 2026 00:18:45 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jaFVUaEt3NldFdVdsWFd1UGUtSUVSR19WS2wxNGl5dS1zbFFaYWdlUVJldXFYRmlLRWNLbnZmYzdQZHZhV0xfTDNfYWNVNkRmVVNkSnJiQjJLZV94?oc=5",
-          "pub_date": "Fri, 16 Oct 2026 06:36:21 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44cXlpX1N0NUJzdGEwcHhRMDFCWGRWUF9ac05lQTVuSFVMV3hEYjlVVHlmWU1qQlliY2pCUWVmZnFOY29hUmxCUDhTVFFzbHMzWTBZN2VVbXpDbDk1OG1jdHROMndZV3dkTGNoeGw2cmdoZTJ4?oc=5",
-          "pub_date": "Wed, 14 Oct 2026 06:54:37 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YckE1UWhkeXJrQXFLQktVV2p4UmNhZjlfZnZDdnhSWUwxMGtaaFdjSHFOTVNiNFhXSVVZMEVQZ2F6S0JWN2VSdjhZdEE2bnJrSWxWM3BNb3JFRW52WEZwZU1Cd2FHOF9KT0tMYlVpcXNLaVkx?oc=5",
-          "pub_date": "Fri, 16 Oct 2026 06:36:21 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CVXJSMGtCR01aOHp2dlR0SC1hWThiYVUxTGtSRUNFLVlNUm5HSmZMdHo1YjNKS0dUTXJPT1A1VjN2RF9GSWNEZC12SkNweFQtQS1vVWhRcmhwOW5S?oc=5",
-          "pub_date": "Tue, 20 Oct 2026 00:18:15 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQSDJoU3NIQTVKTTVndENKYkh6aWpSVkQ1UWVvM1U2UDRnN05UZEJ5dUZ4VUp0UDJRNjA0Y29vY0ozTjVyTXlQb1lRb1l1Q1dTMlpQRFhRQy1rYmZRY0t6Q1lFRDk2U0JtbXdyS0dwNGI3MHZm?oc=5",
-          "pub_date": "Tue, 20 Oct 2026 00:18:15 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XWnRNeUluZ0xzWWpxay1zc1ZJQTRxNUk1ZnFxVWtsTVdqMXVvejVHTjk5dVB5dWg2R3ZGRkFFM1RlTVkta2h5eXVVMEtNRTJ0a2xHbks0OVJFZWdo?oc=5",
-          "pub_date": "Wed, 21 Oct 2026 00:16:44 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83UW1JMk5wM1pxSmE5aDIwNzQwZUo1bnVwaldpRjJHSHBaTGhwdUgyT1JJSGhCdUIzbGZhOTJXT0VNVWxGUW9pcm02NXhvN1g5RElXaVhjcEhRamZJ?oc=5",
-          "pub_date": "Thu, 22 Oct 2026 00:16:15 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRmJJX2RBRGNQWlA2d2dhWllNRDBLV1doVDhrWmxPY3hmY29rWXZUWjA1VC1pLWFkaTVhbGUzeXhFOXNUcU04RG03aEc5T0ZGZTUtOWI1NFoyRU5h?oc=5",
-          "pub_date": "Tue, 20 Oct 2026 07:41:14 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05MzVFY2JsYXgzVXNFUGEyOUhuUUE1LUI1dlRBMmFwSUtHY2s5UU15TFJrdjVaMGVGM0k3ZV9KX1QwMk44bDlmaUV0UEcwT0dDQlJJMVh6ZEQtX0d5V1V0dTN3Tl9SbWUzNGt5cVp5S3lBNEEw?oc=5",
-          "pub_date": "Thu, 22 Oct 2026 00:16:15 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NVmR6Y1hqYUVYWWNwUGoxSEN5dTdlRXhzd0VaVk1zRHVLSWxZMWpESE02akp0amlnMVAyajM0RmtzYklLQ1FDQUY3RXhjVGFqaG4yTFBYUDNpN1lY?oc=5",
-          "pub_date": "Fri, 23 Oct 2026 00:13:57 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PVnpmb2pkV3RPdnNsdlZuTjR4RXFWVTRPNUlIdnMzQUFTYWgySWtQc29oRlBEd1NlS2ltMEFUSkY1MDBSeE9CYVFiU29va3JhcTBIc3pVUlNSb3k0?oc=5",
-          "pub_date": "Mon, 26 Oct 2026 00:20:27 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xTi1EUjg5YUQ2MnF6V0tmalhXdFB1TWdRM2RrYlRrM29fX19vcGRCUG54UHdXUjdhcS1tSmNKd0tyc3d4eTNBVXNOanpzb2VvTWsxVHZHaExOUG9x?oc=5",
-          "pub_date": "Tue, 27 Oct 2026 00:12:08 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VTFOeG5TNWltdkl4QjNjSElQS3h4WWs2LV9SRlBrRmhZWWl4NmtDbjRlX2R1c3NkWHpVTkhZUVg3NUpmR3FPTnliNXZVd1Q1dC1CWW5SeURGSXRtVGw2QllBRXhQRzVvYWNNYXNyS0ZETVly?oc=5",
-          "pub_date": "Mon, 26 Oct 2026 00:20:27 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUMk9OdTI4ZlFkdDBsOGszWUNLX1EyQjEtYW9LLVYzcXNNdXFhemd5X0Jjc0NMZHNBQWpqYnU5WUd2dDJ4MHhtRVZaRk5VNFptTkZSTXlNTVMzdlZJN2I4dlBua1BUZGs2VGFKUzBzSF9CSzdn?oc=5",
-          "pub_date": "Tue, 27 Oct 2026 00:12:08 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sSTdnTGlIaUFXT3BlaUJlZW9uZWphdDB4bmVKZGFObHdUTTlQRGZoZEp1UGN6dWV5UHQyNDVVSldjQktwUjNZU3RURTRDRFhCaVdWUzVfX1lVRGRn?oc=5",
-          "pub_date": "Wed, 04 Nov 2026 00:15:11 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iWV85cTk5SFBfbWhDMENteExXNHoxVGc1Y200TXRKQ0djSWRvTnljUHFoTkpnb1N1ckQ1RzduQjd4WnR2bUNUeVkwTW85OXBiVmZaZDMzQTBhRGFNQS0ydmpIbDczZ0NwOTNIMFBiQnMyUElo?oc=5",
-          "pub_date": "Wed, 04 Nov 2026 00:15:11 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DQ3VUUXFkUGppdXR5bXJwck5pYXdvM3NtS2gxM0E1VEVnZ0gxWHc5VmxZSTRpODI3T2liVXNwNnMxUkRSd0M2blBHazFua0JxZjI3dmF0U0JlNWVI?oc=5",
-          "pub_date": "Fri, 06 Nov 2026 00:18:58 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xY2xHSndNUGNuV0xtQ1FTVk1aVWhlUHAtb2U4OWphRHJiRWlvSTkwV0ZMcmx0Rngwejh3RHRXajkyOFh4NzRQMlhqZGNlZUVSNjU5cXBrNWFUSG9NVVRyTGtn?oc=5",
-          "pub_date": "Fri, 06 Nov 2026 00:18:58 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DV2ItY1FabVQ2b2NXd1hFNzNTVDZXY0ZyclRFeEhmTC0zczlnQmVnYWVVanFpTENBTWhISnZjQzJ2OGM3MllLVlA5elZzQUNXQjRRaE0wbTFOcm11MHU1V3ZLMzk5Ql9zZ2RLUWZHTHdPNDJW?oc=5",
-          "pub_date": "Mon, 09 Nov 2026 00:15:21 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JbnBaZGNZdVVMMW9wdExtblRHWHZlSVFPdFVWVDd3VXB4WUpWZVcyelg4NTRaVEMtQUtqb2ExUlp6eWVJUGFCYjlNQzZRd0FxUFdnamRNUGVaX1Vl?oc=5",
-          "pub_date": "Tue, 10 Nov 2026 00:22:28 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RcTE5ZnRDdExHWUFsYzFjWEpQT1E5SlM1VnRiMjBNeHBlYjNKeldFU1pXM2otUERfeDVoM2pWTnZmaVljajJVamJZNlB5VktkY1hlUVJqaGxudjlQ?oc=5",
-          "pub_date": "Mon, 09 Nov 2026 00:15:21 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IbDVOOUlwUmxuc0taZWZmRDdLYlhROHpNczlKam1fakZxVDE0d0VRZkVIck04b05GRW9ac0xpWTlGQU4tYmFRYkMzNXRpOHBxRE1YUlRnZ1pJWkNheE1oeDN2M1RZWmFaZ0tLcngxMGV1ajlk?oc=5",
-          "pub_date": "Tue, 10 Nov 2026 00:22:28 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13Z2xJZEd4cy1oZHh3WVVtalg3VlhqRVBhOTdZZDhZb3Vwem5WcFFuU0lRaDZKaW5wQVJjcUpJTnd4Uk00QXRISkNjWjN4NlM2QXRkM2VuY1J3U2ZS?oc=5",
-          "pub_date": "Wed, 11 Nov 2026 00:14:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ob1BOVEtSZGxldHJjQWdYQWVCUkRVY2NqY05MUTUtSWFqVDE4aWFCMDM5ajEzM2JrTjlyUkhyTFpXTVBfZzhNeXlxbFhfSGIzX0NOMkdRWWkyVVRnUDlOTkg2R1lYN3lKQUdZYmVxVHR2SWti?oc=5",
-          "pub_date": "Wed, 11 Nov 2026 00:14:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkUWlMTmVpNWFqUmJDYU9ka3lvaGZzRlJIb1VCTlZzYkxrSERqanVpVjhFVGluSnl2OWtfcjNsc0kwNk9ER0p0dEFCM3A3ZTN3cHJSNklHTG93ckVn?oc=5",
-          "pub_date": "Thu, 12 Nov 2026 00:21:37 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zU3VsdVVXcUhnYTdsR29XVUVsZ0VzWlYzc2JpUDVKUjhYdHMyeGlndVh5WVJsTzlUSFktU2l4MkFOQzFZZmtoOU9rLUstanVjSTJlRnFhdlRqajI3eWxFUGd1SXg4MjhyR1g1RThEWlk1ZEhP?oc=5",
-          "pub_date": "Thu, 12 Nov 2026 00:21:37 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSnVzN3BrdnpSUnNaZ094OXJKMjc3b3R3SjRCMlgwMlc3RXlUVjVDTXZGWExldllrNDZFMEFKM3JKbTRvVzBJRTB6UWRvX2ZueWVUYm1PQXlERU43?oc=5",
-          "pub_date": "Fri, 13 Nov 2026 00:14:58 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PMlRGdkwtRUlWdDAxdm4zUjFGY1BaeUNNRWIyRGRfNVJlZEx2ZEdtcXRvS0NOQkdiRENVVzZnZHFpVWhablJHYVZxZXBuUnZPRmVrcVp4SjZkZ3dfSEx5Z1JMVnZLWmRYakw3ZW9XQktKM2c3?oc=5",
-          "pub_date": "Fri, 13 Nov 2026 00:14:58 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96RXYtdjhhbVY5ZGxkTVE0MFFONUhTbE4zVThfWVBaZXc1Q0VGcVhTRFlVblk0U3YyaGNCVWlRSnlhZVFsQjk5dnotam9HVHJQaWhnak13SUdMV0NB?oc=5",
-          "pub_date": "Mon, 16 Nov 2026 00:14:03 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42RUJVTFN1V1g4Tmg2RXdJdzhTVFJ1Q0hkYjc1VjVqeE5pb1pnNkp5aVhIWkNkMGZ1bmROUDFkRjJiZjB5ZlJoVXYzVGxQaHQ0bTQ2UExuTlFmaTVwalcxdVY4SUpqbi1Va2hYa1hQdUhYWnB5?oc=5",
-          "pub_date": "Mon, 16 Nov 2026 00:14:03 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FRmdHR2RDMWczNEtyLWdqT05DckN5QWFZSXFoVnl5a21BWmhoMG83VFdqeXpYMTc2SlVZckpqRlE1emFSTFpLZ0JCMFlZUlU3dGhPbUpjXzhfdmRT?oc=5",
-          "pub_date": "Tue, 17 Nov 2026 00:16:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42c194VUNqWHh6QWFGQWFDX3MtNjNjdS1pMUx4OFNpOXR6MFBZeTBsdGRGWWd4cHIzMUY3X3pYa2xuUVprcVZTLUxjbW10YkIyNjI3aDRGc3VxVHhHNzNiZ1FQZmprbGRLMUxUall0X1FnYnRq?oc=5",
-          "pub_date": "Tue, 17 Nov 2026 00:16:39 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84X0pxc2hUQ3hMOGpTQnhUckU0OVlKNmRVY2k1cVpMTlFYYXl2MkpaZ0N0alp0cmpaVVNFRGUzeVZnWmhhZHhQcnhDX3ZfVDdyTXBIcTRReEJza2pp?oc=5",
-          "pub_date": "Thu, 19 Nov 2026 01:12:53 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2a0tmUzVwVmx2aFZTZ01yTV9OR0ZTVl8xMFVOdTBfMDBlUFoyWE1XTHM4aTdfcmlzUFJORTBGNi1WRWRSSkIzdlFQZDVJSERhSHV6ckV3YVZndTV2?oc=5",
-          "pub_date": "Mon, 23 Nov 2026 00:19:27 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZM3pVUGtuT0dVZEE2RW90NEtyZ0F2cmxDLV9TWmFsVWF4SVpFSnM2ZmlJcFlfcnBwX0NKUExEZnJpbUFyRzlra1N0S3BYQ0p2UU5rS0RGYzVjM2pQSWlzVW9TSXpYdUVYM2NkcVNfaFZQNG1s?oc=5",
-          "pub_date": "Mon, 23 Nov 2026 00:19:27 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXRlhnVkF0UTlsUTd2S3UwY1Nud1JvYmxoNEIyNDIzQ3k3YldyclRIYjBtQ2l6azA4ZkU5UHdLQVFxMWNTNjBTSEtwRzR0NHdrSmJRUW5Ua0lQaHZ0?oc=5",
-          "pub_date": "Tue, 24 Nov 2026 00:10:01 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UODc3aEVDT2dnSlZ6UHpQYlJsNWlPZGVhd0lLcmlQWVlISlFSU2FYYlBBODF4OGEzSURfaXBuazJZaGRPUGp3aTUxdWxyVm82UDBLYl96OXlPQ1hhVU5Zb0JlNnpuQ24zWll4V0VhSEdYQkZl?oc=5",
-          "pub_date": "Tue, 24 Nov 2026 00:10:01 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VLUZHa1dUdkxUdl9zT3lBal96WUVRbTdRUWltTHIzUjZ0T2k1YjlDSlZrRHVIdktnTGRCTG9aRVh3YnhjakwyR2NDdlFPZTlXd3BOSlhNWVl4dXNy?oc=5",
-          "pub_date": "Fri, 27 Nov 2026 00:11:18 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjQXAtQkZqMmtKeHlFYjgwVG9XcWdUV0cxOEtJclNYMUhPekhCZzhiVnVrenpRQ2FadFdoNm9yR3BQSWFMZHNIWGZMd3JKbmI1QlVZdnlvYUwyMHJwcjA0OEFLc0Q4OHd5Y0dKbjNwdEFxZVo3?oc=5",
-          "pub_date": "Fri, 27 Nov 2026 00:11:18 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSW9oX1F2MkxVLVNnMGZQT3JzLTBaR21EVHVSdWFLRm1GckZIQi1aZGNWRkxoaUdNa1hBR3B6d0ZCaVJWQkFRWWlTQnJ0bXNOcjdwUHRXZmVWa0ZR?oc=5",
-          "pub_date": "Thu, 03 Dec 2026 00:16:35 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0temNVNjVlbVNNdS1nUjNUT0E1WElacmJRTTZOWGxWaVFXM19MbEp2aVB6bE95X2ZGWHd4djROVmc2MW50WmRYeVJuYzZ4Z05tUERkeFRzMWhReGwzMzdyRzJxTXFtOF9oUC03eHRBS2VncGRF?oc=5",
-          "pub_date": "Thu, 03 Dec 2026 00:16:35 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFc0JZU2hMVVVTUjR1MUQ3bzBMSG9KSWtaZ0ZfdXNObXZyeHJUa3JEdk14bWdwNUFnTk1KMjdlM2t1SlNicy15V0tXYXlfWmQwaXYxQ2hkcE02MVBV?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:18:25 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QM0VzYUdtZmg1LWhpdVhfMXBLT1Mxd3FOR18xM1FfSW52R3JYM0d5MXM0UURHSS00YVd6ZDVzbEV4WU0xaDd1WDJScDdFamNCdGlOZmpYTUc3eU40ckpvVHFBb29TMGUySVFRUXFNVmNuYS15?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:18:25 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12UnJ1YlI1TmZ2aVdxUlYwbWlfVTZrM1dJX2lIOHBXd3hlVEgzS0ZOSDFBX1dQNEhwd2g5cVM0ZlJJOFp2OGIwZDI4X1gtRTd0ZVNhaHBfUTVJV2FvUDRvOTJB?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:18:25 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fVTJRQzY5blRNTUFnQWZVcTNOaGF5cVNkX3N3T3I1bUItTnN3WVNjajRlRXlaM2dJeVpFckNTRk5NeWlIdXB5dXh3SjE3cG9PRDhSU0poQVctWlkzT09zQ2E5Yy1LbWprV01Qa1Zuc3lYYkNx?oc=5",
-          "pub_date": "Wed, 09 Dec 2026 00:09:47 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oRVVJdXZQMnl1cTc0LTByQmVXSC03SEpCdlN5NWxwalJkdnFoSXpVM0hzcWgyOWpUdmxaSmhDSWFZaVdQWHJJQmxvekotejBCNENINFFrTjU2ZUNOVEZVTHJRcUVtWVNJcVMyTFotUHFmNGto?oc=5",
-          "pub_date": "Wed, 16 Dec 2026 00:17:41 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkdE9ZRVFJSE5SRTNudXhualBUTGZwZXNWRnROX011SDduNDltN3NNYVZNUllFUWdwMXJmdlI5MndhODExcGdWdHdUZ29BMGx4WGxOdDhXQlZQS29tOHBMRDJPU3V2bEREQjk0b25xNFdmQnV0?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 00:18:14 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1icnRqeGVYM0o3RUhINUszcjMzdnVYS1M0aUtJbVN0NzZ5V1JHV3BHbmp6emg0ZjNjMlVveTdJR1lQTzBsR093WjV4aG0yUU45UDJBcEJCMG1oZVRV?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 00:14:36 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfQW5JY3lCZ2ZEZ3JvUnM1WFpCZjJvSHFWUmdyU3hnaFdOTG9VRTNvYUprYUJsUlRRamRpdk1lbEVjamRSdVZkVmsxdUJBbWFwQ1JzOTl5Y0hEUWxKQmZUX1ZIc0VMTDkzbjhYdGxTRUUwdzdU?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 00:14:36 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPaFdEN240NFd0LUtHS2c1WlBnX2FOX1h3c3YteUtQZGlQOUt1clNsRm1CMWoxYzJDUnZYb3Nvd2pOSlpSWTVrcjJMV3JOSGpQTnVMVHRkWVc1cVpm?oc=5",
-          "pub_date": "Wed, 23 Dec 2026 00:20:36 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRTmdEcVltOGRycEFrLTNfUHBfRWtyZEtubS1QQVdhQy1fWVZjUUp0dklJWEt6QWpNcEo3N2kzb1IwQWQtYldWdk5aZGdfX0h3aXJTa1hJRVJaZV9QaE9sY2lvb2NlNHlUcElYaHhMWDh0cDNP?oc=5",
-          "pub_date": "Wed, 23 Dec 2026 00:20:36 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Edmw1dUhZY3RtWmVhTGh6bjJTNVQyVmM3aFJ5ZGNLdmN4NlFPMWo4azZyU0NlbWd6ZE1ZZEVuUzFrWHJfTWJvUS1ZOFVXS3VzanNJeXFUSEZkX3RP?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 00:17:08 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VeVpSVU9KSGpIdDNYYWxvVmlNbzZUMXNyS3NLQ1ZsY0hpR2hRMUVRbEpzMmcyNnFrOGp4MkZ4X3lQbWhmcUh3c0xiYWNfaUViX0pOLVJISlQtRFYtQVVNS2tKWUdacEdQdkgxaG9fRnFfaTdI?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 00:17:08 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FUnhwZUltUTVTbDY3R0t0UlE3WjFlaDdJRTU5OGZaQ1pIdUZxMzY1M0o1T1BIZndJRG5NaEVOV2htRWozTUMteEdldHVvNFZxQm1oS2pXRUZCZ21x?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 00:18:21 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MdkF6ZkVBTlRnUzlEaFdIOEZSd2wwUnVVREtVOHpHd2hJOHFOSDdBc0s0d3NCTEszWllObGZKN2FZbTJIVnRkOHhpS2NsOVZYM2dKY3d4cVBqS2VlZUFJLW5QSjNEWUN3azRvZTZ4Q1E5aVdf?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 00:18:21 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tbXJNOUlMTzMyTXNrUzFnWG5kd0huS25LOU1SNzFHNXNrTFhjX0JyX2JRS2Z6QmJ5bnliTHlKQ09HX1J3OURJa1kzQVdzMEFzMU42bFhlZnhwWDFs?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:22:34 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTHp1Wjd3T2FpQ0xLMU1iQjRJbWlZc0NaNkxxMmpXdDJ1NE5tMlBVc1RRLXl3R1NtdzZiYndvSW5fWEN0V2RKMFVYa3V0b2F4S19qUkpQXzYxTGNZNmM0R0w2VGRkc2MwQjVRZ3pEZGVMci05?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:22:34 GMT"
-        }
-      ],
-      "source_count": 94,
-      "first_seen": "2026-08-27",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "067310-기타-b89bbcb9-20261229",
+      "id": "067310-기타-f11feaa4-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "\"자금난 해소 100점·이자 절감 98점\"…아산시 소상공인 금융지원, 충남 1위 - 아산뉴스",
+      "headline": "[초기술강국 α 알파코리아] \"D램칩 다음 승부처는 패키징 생태계\" - 매일경제",
       "source_type": "news",
       "sources": [
         {
-          "press": "아산뉴스",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yTnhseGlYUU9fQmlVNlp3Y04zbGhERmFtYzBfeHRkdnZLWmNiTm9HbUxMZnItZmYzRHYwRHUyeDZYVTN2Q1ZIQjcydDk0ZDZyMHo1bDhVTE5CTDdTLWo1NDZPSXRKVFVlN2xLN3N2b05LeTlWV2tVLVR4OA?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 01:58:00 GMT"
-        },
-        {
-          "press": "아산뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MNFI1MHc5R1JNMU54OXEwOVktdm5YdXlLNG5JZFc4Um9pSFhpZHpaSFRlaGpvTkIyclE0MWFKRDRKMzI1U1E?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 01:58:00 GMT"
-        }
-      ],
-      "source_count": 2,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "067310-기타-603888b7-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "확정",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "주식등의대량보유상황보고서(일반)",
-      "source_type": "dart",
-      "sources": [
-        {
-          "press": "DART",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000708",
-          "pub_date": "20261229"
+          "press": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uYzBlUDVXMlRjWVFlVWlPcDFVSERhTWs0TDhGdDlQcDVqcFBfS1o3YWRoNktKa2dUY1hSSUFyalg1aFlPRWxsRGRsRTlEX0JDc0NsdFR3?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 08:36:20 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "067310-기타-d43ae736-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "AI 반도체 후공정 투자 경쟁 가열…대만 아덴텍 1조 원 조달 - KPI뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQkdEblZYeTd0Z3AwTGtydkVBY1N2Y1hFbWhHTXoxa0pEZGd0ZmJHWi1ZMnFMRnZBaE5JRUhpM3Q4dDAtOWNuMWZTY3BRNmdPdlFDVXFmc9IBU0FVX3lxTFBNSmJSdmJhOEQ3TWtBS2ZNTGJVRG1GWXR2dUw2dmlMcGwwUTJqdGtSZjBXTlkzYmNPZUxjNGdqbU1MWFZyTEw4SXFGeUpUUXVIZ3ZZ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:18:15 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "067310-기타-0ced0c3e-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[오늘의 IR] 제일기획ㆍ아이티센글로벌ㆍ피엔티 등 - 서플 뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "서플 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wOTRvd0s1a0JGTWVKTHRyZFJHcTdrOVFWelpxMDdQalRyVTJLUV8wb3lTZFZidTRLZ3dRcWE2MEZhRjU1OHN2aGFQRnlpd1d0Z3g2QU1lM1czcW80?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:00:02 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -2807,87 +2342,47 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "007660-리스크-98d2b4d8-20261217",
-      "category": "리스크",
-      "direction": "부정",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "이수페타시스, 제이오 인수 무산 소송 1심 패소…\"계약금 158억 반환 의무 없다\" - 디일렉",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "디일렉",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBueDBmTHJNNmxzZERHWTBDMzZtM0RGSTlVcUgtTDBUQnlYam4zMWVIUXl6bVlVYWpSSmU2bnRraGw2SktQems5OEtoTjVpejZKLWpUVEJ2eHV5WnhfZXlYNGllSlpjQQ?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 07:46:54 GMT"
-        },
-        {
-          "press": "이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVExmVTN3SElzS1lfNExicDl5UVI0RmltaUVVTFkwQUxSd2VSbmExSjJzc2RtZ29yZnRCd0ZFYlhBdDFPWFk1UmhUYzhSd2NhR2lVOGJYdURVSlptQ1haZzlfU2ItR1UxanFpdnRfOXFxdThERHAzM0x4TVQ5RlREYQ?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 05:44:21 GMT"
-        },
-        {
-          "press": "팍스경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ldWhndEI0eHFXYUxQVWxqLUdMaXRjYkRkOFc1ZUgxd3NHNGRTd2U4NUhOODFSN191M05RemRaWXo4VWRwcy1lUzFIMlhUejAwLUY1QWdYbWptU2ZCZzNyT1hQVWk3aDA?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 06:25:14 GMT"
-        },
-        {
-          "press": "컨슈머타임스",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Wd2hEd0FsQUpWV3I1V09OUzRnMFNtSUpDV0lJNEZjeWZicThHenZnVS1HRlBvQWF0LUFuYk5RNlRLTnNDR09TWGVKV2xuMlZ0cFhwMFFwNjlKc0NYWTRYODhweUtHaDUzTVE?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 07:20:36 GMT"
-        },
-        {
-          "press": "헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YNEJkVm9uZHRrUDNDQ0VCZVA1Zm5fN1E4cVBOUDhrYUhpYV9UNHZSY0pVellibDZKdG53WDBDZnFzTlZZTGtob1lTd2VOelI1UUUtbzNR?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 05:45:24 GMT"
-        },
-        {
-          "press": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RZnBIYWNkZzdRUWU5RnRaYllld3FfLWZMbzVVOTdpaDM3eGdCRnVRbEdWVGJ2Vk9pelhvRk5McTdUYS0zVkxYMzl4OC1aUXA2eG9KQW9vaUNpQQ?oc=5",
-          "pub_date": "Fri, 18 Dec 2026 06:28:44 GMT"
-        },
-        {
-          "press": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFk1cmVIQUlocGpnbUNPZlNid3dyR2NJTG5nTnJuVnNxRVdjcV84SlJGc2kzZnRjc09qZUJUVnY4VVhRckJlVkpSSk9kUWNGMU9mQ2NMcWQyb2d0NFp0MUR0M0xET1ZDR1lBZ3FSd2l4WnlyZ2lfbVRzQ3pNMlU3QXg4SdIBlwFBVV95cUxON1ROTzhRUy01alc0WVpjbDBHblFUNkJEdjItRUxmeGRraXBtQndZa09IRGMzQ2tJeFdmM28ybmd6UnBaa2p1TUNHaDBDMjVjd1czVFY5N08xRHhxUlRqeVdWai02NFd6VzBVQmM1Q09CM1diNGN6U0g0Yk9sRUhCdDgzN3c5UjdZcjNsU2x5bGJBRGRUM25n?oc=5",
-          "pub_date": "Fri, 18 Dec 2026 00:44:00 GMT"
-        },
-        {
-          "press": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBITDl0N05TcnUxZnhWMjc1UDRkNUoyb1Rmdnd1aHhabUY1OHY5aTBzVTgyMzAxUmcwVUpsczJ2cnlPX2MwQWxVVVFtcEdncEVadnpVQy1LZzZVVEFKM2hWSGctejAtTS1Rb1Fn0gFwQVVfeXFMUEFqNzJsMXdncm9ZVG9EVnpwbHJQRFFfZlQzQlFaSWt5Z2l0dWRnOHYxSXhJeGswaEJrWXhDMXdVUDl3NzFoU1QwWC1FTkpYT1lnaG1mdWkyeGdDVzZRTWRCYzJqX2d2VEh6OVV4Z2taZw?oc=5",
-          "pub_date": "Fri, 18 Dec 2026 04:50:58 GMT"
-        },
-        {
-          "press": "디일렉",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13Y2R3QjB0aXJRXzlRMkxnM1dlbWUtajc2TzhTUVZ6WEVrb2swX2pJZ09NVFdlTXpudTlrUlJnOFZlT0otai1DeVAyUTB3QWpKYy01OEx3VkV2SFJvaGFqWmZ3MzYwdw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 14:28:26 GMT"
-        }
-      ],
-      "source_count": 9,
-      "first_seen": "2026-12-17",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "007660-기타-c3902a92-20261229",
+      "id": "007660-기타-6c0ac557-20261231",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": false,
+      "is_mere_mention": true,
       "needs_review": false,
-      "headline": "[장중수급포착] 이수페타시스, 외국인/기관 동시 순매수… 주가 +2.38% - 뉴스핌",
+      "headline": "데이터센터가 바꾸는 하드웨어 시장…대덕전자·서버 부품주 주시하라 - 핀포인트뉴스",
       "source_type": "news",
       "sources": [
         {
-          "press": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91T0VrTjZEVG1zUkhHcXhZX0NuT245Z2w0U0FFY1h2cFQ2T3VvZkdDMGVoRVJaNFE4ZXJ5eWRhWlpZelVuUW8xemtteWZrVV9Ga1MyQ2tIRS1RRWZI?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 01:17:00 GMT"
+          "press": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aV2luUnhEZkJxZUxUcEV3dExkZl9Zcjl2eTVXYVZZdmpwcFFmWWx5dldFT214SWZkRnc0a1htMkJIb2lFQnFkcHFoaktFcWNyMTBHaWtfd2FENkswQzVjdGZZUlMzOVdrMjdMNm15UTktUlE?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 23:11:47 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "007660-기타-1ed45fa1-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[주간 거래소 외국인] AI 열풍에 전력기기까지…효성중공업·HD현대일렉트릭 거센 러브콜 - 핀포인트뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDRJMGQ5eVRpNnJYeFFHM29HUHR5emJORjE2Z0YzQ1dIcXBRanB6aVVJbUZNQ04wclRxeHlKMHVpUFcxTm5fbHZOakdrOGtiTkJWRFB1SW45Qlpwa0FaOHZENk8yTHhzZ0hEMVppZWdRY2M?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 20:10:45 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -4113,6 +3608,53 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "130660-기술-6560fc36-20261231",
+      "category": "기술",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "한전, 공기업 유일 ‘지식재산 투자 선도기관’ 으로 선정 - 에너지코리아뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1YmREak80bTNnYlVWVXdIOGdPb2pkemtrV3BMSXZJaDVwalNFZWJlZjZ0MVcyelY2Sklib2Z4X3FROWJ4XzdaeHQxZFlzVVg5RkltNHhQb3VWQ1NUTnBaN1dkR1V5Q01aMmg0Ym1FWmg?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:06:41 GMT"
+        },
+        {
+          "press": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90TEY4SHRzZkppd0tWS2xvQ2Vva2IzZk5KOGtDWF9JRWg4aTRiRURHZ1FkalFkT3p3QnFUNkFrd1hSN3ZEdVZRa1Q0dXJIb3JRQmIxb29IQ3FaN0M1RGVtR1ZWcHV6TWphX1VWSG56NNIBckFVX3lxTE04VEI0TDRpMnFKSk0tY0IzcUlTa3JDLVRWVFdobDgyT3B1MTN4UTdiaGxqR2RCN0pYcmJ5YktVckViLXh6Sm9aT1NMVXJMVlVab29wUElHWm5uaHVENk5XUVJTVmxVMFVSY0N3OTh0UG9ndw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:05:31 GMT"
+        },
+        {
+          "press": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVHkwbVJVR0J2OWJvRVNNOXRqTl9fRTVtcGRCWXJrelJKNFVlUlh5MDRjbmtNY3ZnWGJsNS1lbU5sTkNtbnhla0FkVTFSblR3U3hWbnRkc0RsV0dhSXpnZ1czX1FmanNTa0NSbg?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:06:53 GMT"
+        },
+        {
+          "press": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03VUdvaXY0Y0hXVnViRFh5d0NVZWpuWUpvZjNoRGxBc2thRlJvbDZIU0ZLTEMzTEo5OWNOWWlHb3QzbFlTejVETzVXUnN4MHpWbUxIb3NEWHc0YkU3ZWpMb3ZBZDJjVnNuQkhn?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:19:34 GMT"
+        },
+        {
+          "press": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6ZzlKdzNkYVlLZWQ2V3dMQXRUMEFRQXRTSEVqX3dqWExlSFE4ODNiY2tia3RVaVZzdFdqYzJhN2RNbzVETWNQU2VEZGszR2tnblNscFhhMmlLeVNMbXNRdzV2Ym4?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 04:14:16 GMT"
+        },
+        {
+          "press": "현대경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMEVubDlKY1NmVWM4MW9xSHQ0MXFvWkFGUDYyR0lzOUE4ZEZSVXc2b0pVdHg1dkdhczh5ODQ1bFUxTzZUeG5NX21qajFhQkV2RmlqQjk3bzJ4YnU0UWMybWF0d1NuSGfSAWtBVV95cUxQSWtSeU1TdVg3aXA3UVgtbzNUTjNBdjktT2d5bG5UUEtwVnRNRzdPZGE0N1k2STNoWjlHRmdTWUxuZWVzV05GXzIzaTR0S1J4WXZPNXpkSWdFaGplVzh0alZCUW92dU9yOWZDTQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:23:28 GMT"
+        }
+      ],
+      "source_count": 6,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "130660-기타-e9f45990-20261231",
       "category": "기타",
       "direction": "긍정",
@@ -4231,38 +3773,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "130660-기타-c11e6299-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "양기욱 전 산업부 실장, 한전 사장 취업심사 통과…인선 급물살 - 전기신문",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "전기신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00WEtOOVVHbnhxNzZIdmlwdWNkOUZqYWRPOENRRjhTMHE2Mmc0MGV6bTRMZlUxYmgycEQxYUJuTmZnUTg2NVRSaEFHWmpTNWQ5VjNGakpYZ1Z5eGpnUUd3UzJMV0FUSFZwcF94MdIBcEFVX3lxTE9hSWVXMHZqMk9LSVNEZjU0STAtUi1JRzBSQlBWV0JmVDdMWVhfSzBrdk12RU9mRFdwMHF0TjRWbmRSdEJlVUxDMzdoTlU0YXUzQzlrcmtVNVdkWGVwVzJTaG5wMFlDUGJFSzdoOW14Wmo?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 05:08:19 GMT"
-        },
-        {
-          "press": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGhSTGFyT1NCeEJtdnJXOF92VVNGSE5xY3B4YVUzWExRTEUyZ255VjlSdkd0NWVQd2xjNURnRi01azdNZEtzSmI0ay1uVEFrMzlycEVmTkQ0OFI5WGkxNUpIcEJwdzdrMUNNZXJmQlhCUGxGV21HRmxwcVJNd216RzhCRGtsam5OZnp3QktR?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 09:23:23 GMT"
-        },
-        {
-          "press": "이투뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RMU9YQmJKYmxVWnA5VkZjWmpsUk1MUEo1eEpRWkZ3V2Q5Q0pSTWJBOXkzcUJPSllpb3ZBVnRYb0pMSGVHWklia0EwZ19kV3hkZHptYmRvcVZubzJFdFZGc25seG1rd03SAWtBVV95cUxQajFKb2JPV0hRYjNqemtRVmJTcFh2MWVSREZSSWo3XzNZTkxaaXFCc2Z0TE96cHhab21fbHlLUnpFUHc5X29Fd2xWbjk1V2ozS2FadlZzcFl5am9Zb01hNWxBRDAtRlhoWXFlSQ?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 15:31:18 GMT"
-        }
-      ],
-      "source_count": 3,
       "first_seen": "2026-12-29",
       "last_updated": "2026-12-31",
       "stale": false
@@ -4787,6 +4297,83 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "207940-기타-82ae926a-20261228",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "삼성바이오로직스 노사, 갈등 1년 만에 임단협 잠정합의 - 전자신문",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QWGVlUlppd09DcGxTcUREV0ZKdy1ob29oellNQnZ2dlJ6QjI4bVRPNmo2RUlCNUhMNDNMcjdncmxRYXlFQWpFZDl6aUtKdw?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 09:58:34 GMT"
+        },
+        {
+          "press": "히트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14X1NfR2h2aVhScE5xYjBOV2V2RFJ5SFlMbU16T2hHYTRubG5PM3dWNmFqb1ZhWG13a3dzN2dNWlk2Zm1kZUJKa0VkbWY5c0hoM1dvMGQtUmN5UzN6cXpLWktqNzRiMWY2di1N?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 09:53:37 GMT"
+        },
+        {
+          "press": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Uckw2d1M2dVVlejM1Sks4SjZmSkJCZlphb0x5eW5FclQ0YVFmVFBxeEVzYjNHWlNEdm81UFZXc0ZOZWo2ZUhwY0IxZko0cEdxSEgzYjhDOE94cFN6TDZkR3p5R0dGdG53NkQ4OU8tZ0PSAXRBVV95cUxOdkFORzVpT3JNZ3BUclRzbFJlTklSQ0JSenVUSzEzeUdzNjBteUVQVFNVRE1LSXFMUDQ1NlBxXzR1Q2w4ZTJYMVY0VWYxemJwVDBhUkM1ZzZoQk5VSFliSTZyNnJsUmZ5bkxlNl85OTJ3ZkxPNw?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 11:26:20 GMT"
+        },
+        {
+          "press": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85RzQzcjk1NWxTYnpwc3lYQ2o5a0FMRTNpay1kWWYtZVg1Ui16eGZDdnNwVDNVa2ZUQkg2UmJwVFhGeDhjSXNWWVhJMA?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 11:25:42 GMT"
+        },
+        {
+          "press": "서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92aEJ4X3BXTGxYdWRrS0xuSFlwcVhjVlBkX1ZiWUZiajNGQ1pVZEZlSXNvQ1JzUC16aWI2MnpMUDZhY0FfVV9lUU1SN2V3YmJQSHozandhREhCQWZWdWhEVGlzMHk?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 09:25:07 GMT"
+        },
+        {
+          "press": "뉴스웍스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rM08za3A2T09zQkZTOXhEVVpHbjVZX053TWo0N3BqU1haaWw2THFEQmYyTHRXNkpiNVVHOUhFdFBhRy1uZ0FLSXJuY20zXzVLdm1hbHYxVGttV3ZCZ05kRUhtRWRoM1RtTGNJNkZad9IBc0FVX3lxTFBSS1gzNnZPNUMwd0NlWl9KOC1CQ3NYLTdVRHA2eFFIeGkzSlpTR053Wl9kRGp1UFRleHZ0cVQ5SUtwUzlzLURCUkZtb0hxMDdsVk1ZaXhzMjBta2JDRHBFSVlHdVBHOU5qbUhtT2NYLUQ5NVk?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 09:28:19 GMT"
+        },
+        {
+          "press": "인사이트코리아",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CbEctQnJEY0FJVEdLbTBJV1FadHA2VUJibmFWSjlrODVYejFnNDBGS2RCcGZnOTloZDhsc0hHenp6X3BrMkVmTENKdGN6bnQ5OEtRYUZZb1lMWnNWRUNReW45Y2xhY3lqSEdCSm55QTBpSU3SAXdBVV95cUxNSUFsY0FaeXlia0dMV3NvWTdmRU8tcXpha0hYTGdDV0FBV3VveTBGaGFoZjQyZThYOU52bWNhSUkySEktWDlaSjR2ZTljNy1Tc1dqSTZya3VIbVZDUm1UZ2ZSeHNTNWpkTE9aa0x2R3dEU0gtNENUQQ?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 09:26:57 GMT"
+        },
+        {
+          "press": "메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlTGhSMkN1QkpoRUFwTm5CNTlrMWFaNGlaRlBQSHpaN21WWkNmdjdEVUtiSzI4RzBIU0U1Zkt3RGJGbE9GX0ZQZExVY1Z1T0tpRU9MamI2N01vTlhkRk1LTzRjSmFKTUh5cDE2Yw?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 09:22:06 GMT"
+        },
+        {
+          "press": "PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UQU5xcmM4U0FTTG9GUnQ1OGxHTEw3aUdCZ3VORnNsZEF5ejY3anBnNFdoOTJGTDBpQ2o0RzNSUlA5dkJKdUY2NXU3X2xFcUxDTEk5T05oTDVsVUViQUR0dnlwTTZOZw?oc=5",
+          "pub_date": "Mon, 28 Dec 2026 23:15:14 GMT"
+        },
+        {
+          "press": "쿠키뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yMFdUV0o1OWdnd3FQQ2Mya2NjdWRYMHIzWUlmM283WHowTUpaa1NBcFVyT3VUcHBtSkc4WUpoZVZCSmJrWGk2ajVuclhYQlRNbVFQcXZoV3Q4T3FnMHpfc2tnVQ?oc=5",
+          "pub_date": "Tue, 29 Dec 2026 00:24:52 GMT"
+        },
+        {
+          "press": "메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pb24xQzlJdTRLMll4aF9hX3BDZ0UwMkxmbVhtV2t5S3ZPTVo4b25QNGdGSXI0V1licU5HZmlBcDBIWVdBNzJCVUQ4X2JOUVFRckRlZk4xdFA0dDFLQUhzeTFqZUduSExRX2U5NA?oc=5",
+          "pub_date": "Tue, 29 Dec 2026 08:43:13 GMT"
+        },
+        {
+          "press": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jckt6UTJBUTVrZ2VUTDFQUU41OFh1bGdtMzZ4d0tSb0ZyeXZfRmdhUHk4alY0LXpnSDBTR3ctVXZ2djlyRVBfMXF3NEp2WXBUZGpnSVc4ci1CZDF4eHV6UkxVWXdKZ2xq?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 02:02:44 GMT"
+        }
+      ],
+      "source_count": 12,
+      "first_seen": "2026-12-28",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "207940-기타-630f84ce-20261230",
       "category": "기타",
       "direction": "중립",
@@ -4915,33 +4502,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "207940-기타-c272602a-20261231",
-      "category": "기타",
-      "direction": "부정",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "[데스크칼럼] 삼성바이오로직스, 비 온 뒤 더 단단해지길 - 한스경제",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPcVM2T1JkVmlZd1pXeTk1OGRHdFh5WVQ4QVBFb05FSjRoM3ZGdkN4SjFDTFhWc1V2Nm0tNGY1ZFVYLXVkOGNlSHZFMGlWdy1jY2hld0YtejN3QXY0VXNEQUdya2wyU00xSXpN?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "press": "한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPcVM2T1JkVmlZd1pXeTk1OGRHdFh5WVQ4QVBFb05FSjRoM3ZGdkN4SjFDTFhWc1V2Nm0tNGY1ZFVYLXVkOGNlSHZFMGlWdy1jY2hld0YtejN3QXY0VXNEQUdya2wyU00xSXpN0gFvQVVfeXFMTk43QXYtcVZORmpPN0FzUE5zelRFUHNnSWsteDNMLTdEQ3QzN2t3bjBfYWJ5TFdWVjYtbnBEdmNGZFVWYWNERmRXSW1FMEhjLTRocEFqYmVudm9pcEJaQkNNNDhHODAzd3NWQ0NtYm1F?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 21:00:00 GMT"
-        }
-      ],
-      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -5208,6 +4768,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "096770-기타-221fbf19-20261230",
+      "category": "기타",
+      "direction": "부정",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[대기업 새 자금줄 PRS②] SK이노 파생부채 1조 급증…롯데케미칼은 조기정산 경고등 - 뉴스저널리즘",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "뉴스저널리즘",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUFlaUDY4OWZLZEViMTBkWFNCZ01XVUMwTW9vWnJ1QW01bmpybUxOeXpuN0xJdE00d2xuZE1iVjBySWQ3Z3dhV0YwNHhIZE1GRmtDcGpjMlNUVThyQnJzOFdmSHNPSXZMT0Nr?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 16:45:42 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-30",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "096770-기타-823a26c9-20261230",
       "category": "기타",
       "direction": "중립",
@@ -5298,28 +4880,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "매일일보",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZW0xd2s3OElFcTlweFNUZkxXVV9JTFRRZ2EwLU9DaTNLcGc2cHZxTXc1UlJhZ3RWdzJPRXVKZlZwcVBQZ21yUEVnSWtSb0tCTzk4dkdvdy1hd1V1UXI0bEg4cWM?oc=5",
           "pub_date": "Thu, 31 Dec 2026 06:53:52 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "096770-실적-ff6a0e43-20261231",
-      "category": "실적",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[데이터 뉴스룸] 국내 대표 기업 50곳 영업이익 1년 새 415兆 늘어…삼성전자·SK하이닉스가 증가액의 92% 차지 - 녹색경제신문",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "녹색경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vV1dlbzVxTTl6aFZxTTVOcDVyZ2x6anpma0gyQ2NjS1VwTUxzQ0tGUWxQQ2ZQNTFqaXY3aVg0QlI5RVZCdnd6WjJtUGo4QUtYSU42LXF6cnZrRGFvcjJtek1nVmNqNnkz?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:53:06 GMT"
         }
       ],
       "source_count": 1,
@@ -6147,6 +5707,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "001440-기타-1b1fec96-20261230",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[주식마감] '이차전지 소재 사업 경쟁력 강화 기대'에 강원에너지 상한가... 바이넥스, 제이케이시냅스, 뷰노, 소마젠, 제논, 파라택시스이더리움 등 급등 - 금강일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "금강일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04eXZBb3ZZVnVSaVBpdUo4Y25oci0xeS1MWHRNbmp0Z2pLUGJpdGtGY2l1bUtiX25pODMxc3dhWWZHX2psMEN5b2g2R3dBZFVOSlBjRGpkaHpQZjl3LUgzakVNM0UwUnNKalE?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 10:40:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-30",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "001440-기타-643853e7-20261231",
       "category": "기타",
       "direction": "중립",
@@ -6260,31 +5842,36 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
-    },
+    }
+  ],
+  "유한양행": [
     {
-      "id": "001440-기타-2edaaa6b-20261231",
+      "id": "000100-기타-6f8afe39-20261226",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": false,
       "needs_review": false,
-      "headline": "대한전선, 2만 1천 원대 회복…주가 1.88% 상승 - 재경일보",
+      "headline": "유한양행 버들장터, '환절기 토탈 케어 루틴' 기획전 진행 - 약업닷컴",
       "source_type": "news",
       "sources": [
         {
-          "press": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56U3ZsVGZXQnBHU19odU1sQndCcTZ4M05ILUlubVEzOUg4R25RSG9rbXFQeGt4Z1BuNDJGem82WUhtRDh0aklrR2tQbw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:29:31 GMT"
+          "press": "약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVdoZHFMdENHbHhtUUhiU0kzRWJPSkRLTW9oMWpXWWFPbk16b3Q0M0U0TnVtMUhTZTh2aDlmWDl4bDFFVUI5UkhfWWtPVFNITUIwOEMtMEZCSlNKSFJRTk5lRmJaMTAxbE5PalVqQUIzRWlUSE9oVU1TTHIzYUpWSlhLd3FxQWxBbjA1VVk5YzFxYmc0MzFUaXQxeFY4VElackYzMDdrU1VocHJFTEdNb2dR?oc=5",
+          "pub_date": "Fri, 25 Dec 2026 14:13:48 GMT"
+        },
+        {
+          "press": "약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlpwdllkZzlsWUlxRndEdTJJTzN2aW5BZFVnRmRPN2NyWm5RVk1iZmFLVkVpTmpVZGVfT09mV2Nzb2ozLXFwTVE4U2QtZlQ5aEhSd3ZGQ3RtZm9fWkVWSVpJZ0h4SVpLbjFQWjV4Y0UzVm9SZG5peXRiYWEzd3hpUmtMVUpHN0g1VVhHbjlMa2xsR0ZVMG1JbUYxU3Zub0NEZ3NTN2hfZFI3OHktZzJkNmdLR00td1k?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 02:30:43 GMT"
         }
       ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
+      "source_count": 2,
+      "first_seen": "2026-12-26",
       "last_updated": "2027-01-01",
       "stale": false
-    }
-  ],
-  "유한양행": [
+    },
     {
       "id": "000100-기타-f1258155-20261230",
       "category": "기타",
@@ -6637,28 +6224,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "서울경제",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OdWNhNDNXS2hrVHQ5M3JVaERoaWNnN0NYLVdpcWN2cFNKTFEwSldlcGhHSmFYc0M1bEJWTzZrUjdHZmtzMzZfRE9VVWRzWXI4TFHSAVNBVV95cUxOeG5XdnRMS2lOMDhHYnl3MEFvSXE0akZoTUFfdG1wTnpJLWpLaGJqRnN4SmdqWUI1ZW54akZudTJ5cTZXdUFuWFBKQWVLZjlMek1BMA?oc=5",
           "pub_date": "Wed, 30 Dec 2026 23:36:49 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "000100-기타-dcfcef5c-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "인턴·약사·의사·CEO…대웅그룹 신임 부사장 4인 4색 - 데일리팜",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "데일리팜",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUUpBZFRsSWhldUMxSTJrVFlFWVVvLU8tYTJSemxvT0dxYjZtODJYMlRiaF93Sy1MRW44a0QtbFQxNG9NMkFSZnQ5a3h1S0xyYWNHekRB?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:30:24 GMT"
         }
       ],
       "source_count": 1,
@@ -8210,6 +7775,28 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "한화에어로스페이스": [
     {
+      "id": "012450-기타-e5f939b1-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "한화에어로스페이스, K9A2 전투용 적합 판정…사격 과정 완전 자동화 - 스트레이트뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54OU5KRjQ2S244NWw4UjVuUDhld2stQm1mT3NYQU1MMko0WWRQZzhUM2xwdy14OGlybmxUdkpYWlhFZVIzcE5oaVlmY3oxRGU1TDZFU0VORFFwUEQyZU1LYjJ1aUJ1a0xIamlMUndPelNBV3fSAXdBVV95cUxPV3JsUjBxYkNOSWRrQjY5c1llbHAzRThKd2FGUHd2S2c2MExoX01BR2VXM2k2MDF6UlU1TVVXSUh3OVdSVXFVT0NEM20yWUVXbkxzWkVJaWhIdl9PaWtMdnU1UHJFdFNqTFVUb1cwUV9DbzBtYlNnOA?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:16:15 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "012450-기술-c295e840-20261231",
       "category": "기술",
       "direction": "중립",
@@ -8365,9 +7952,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "국민뉴스",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vRmp5Vi1VRHQ5MEp5dUZkR19MQW04TUdGb3A0RUlJVF9sVVhGOTJPX0V2VFQyRzZaM2hpOU91WkJBWVZGbVQ1d0NR?oc=5",
           "pub_date": "Thu, 31 Dec 2026 15:02:00 GMT"
+        },
+        {
+          "press": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByNmRHMmlVOWRaVHU2cl9iUG5tM3lnWWhYS0I1WmV3a21SU0dvallNVnpWbXdOMDd6N1NBSUJFSE5aVlhfQXlPd3kwMlFDdUZLRTB4X25aSi1YMDjSAWBBVV95cUxPUjI5V1I5V3BlZ2Y4Z1NPZnZ3Q3d2N0NvTUktcFFta2RWTEVlRC00NXFOV0tGejJyVlFXMjVmX2ZfeGZHWlJtSEd1SHpnLVZhR2x2d0NfbjkzR3I4OThub3o?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:29:03 GMT"
         }
       ],
-      "source_count": 11,
+      "source_count": 12,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -8446,28 +8038,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "파이낸셜뉴스",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4bmZIb0pITDQ0cG9vQncyckpFMnNrcXluRkRhbThCMk1kM3JyUkRnQW5mMkprNGZFWGowV3RuM0R0anl6TmVXYjJCbVkxaGR6aEM4WGsxM0lDQQ?oc=5",
           "pub_date": "Thu, 31 Dec 2026 08:34:01 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "012450-기타-f9f17ec2-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "한화에어로스페이스·한국항공우주 내림…방산주서 엠앤씨솔루션만 10%대 강세 - CBC뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "CBC뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55eVZMLXZ0cWlKWGZfS2otNU80b29fVEJxNGU1cE0zSWdoaTk5Z0d6LW1UQVpFVzZwc0dsUHg4ZnI5Sll3djJMNWFleWNIc2U2anJOUm5iSE1pOXpLME9HbzNabjgzTGpp?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 21:02:00 GMT"
         }
       ],
       "source_count": 1,
@@ -8661,6 +8231,28 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "네패스아크": [
     {
+      "id": "330860-기타-d43ae736-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "AI 반도체 후공정 투자 경쟁 가열…대만 아덴텍 1조 원 조달 - KPI뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQkdEblZYeTd0Z3AwTGtydkVBY1N2Y1hFbWhHTXoxa0pEZGd0ZmJHWi1ZMnFMRnZBaE5JRUhpM3Q4dDAtOWNuMWZTY3BRNmdPdlFDVXFmc9IBU0FVX3lxTFBNSmJSdmJhOEQ3TWtBS2ZNTGJVRG1GWXR2dUw2dmlMcGwwUTJqdGtSZjBXTlkzYmNPZUxjNGdqbU1MWFZyTEw4SXFGeUpUUXVIZ3ZZ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:18:15 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "330860-기타-d1f583c6-20261229",
       "category": "기타",
       "direction": "중립",
@@ -8807,28 +8399,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "핀포인트뉴스",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DZGMwTkpjOWgwZTJzTmtyVjk5MU9VcFpuOXZCd0ZSMXJfX0RlZ1Jtd0lGMGV3bjVnU1FlSjJlWDBIVW41eDhGcE5pZV9wbnpEVzhqY2V4bUtpa2xtYXBrbzl3TklTOUdyNU94VkgtZ2tTMFXSAXdBVV95cUxNaE9aZnBpZDBSemxMV1ZyVUtBQnJValV0TXJyaVpiZy04OFRJY0JMZmk1UnBsT3pUSE84ZkxzeEMzN3lfU2N1QVFTM21yUVctT3c4eWF3emFyTHdXVEZoLWExQWpZSm9pVXBLMkkwZ1ZvRHVqeWkyZw?oc=5",
           "pub_date": "Mon, 21 Dec 2026 05:08:49 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-21",
-      "last_updated": "2026-12-23",
-      "stale": false
-    },
-    {
-      "id": "330860-기타-2ed1a803-20261221",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "삼성전자·SK하이닉스부터 팹리스까지…시스템반도체 투자 열기 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wNmR3M255YThmYWFlNzU0MGlvSmNxU0Y1RjNRbXlNbDBIU0hBblZGMkw5VnB3YTlNSDhBblZHV3VYdFZVQk9YMGdBQlluLWpFMWhpT1dKNXVaYllxbFAwZlItTktaeFBJeEw4X3R1TEhWX2PSAXdBVV95cUxPZC1JOUpJRE5icS1XU3B3NGNpWkR2Z2sxYW4wWDlkaFBHWTc4U1ptQnAxbFNlWmZ1NEJSb2MtXzRWZm9NdUs2UFM1S2cxRnJGV29UYnVUa0pRanE5VVhPRkpVcHVON3FkbWpzQ3lXbDQ4VDZTWUdhSQ?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 06:51:45 GMT"
         }
       ],
       "source_count": 1,
@@ -10167,6 +9737,43 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "000720-기타-4373c8aa-20261230",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "현대건설, 2027 안전품질 전략회의…현장공사 하루 중단 - 연합뉴스TV",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzakoya0pTLUhNNEtxRk1sdXN0SWZERXk2VXVseDNaWVZ3NUJUdEZSUjdVVVZVZTUtVlhWUmE3NWVpZVJiUTVsdk1OTlN6ZzU1YnFCZ0pwQlhVS18wZUZXLXlGaWI1RGc?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 07:57:00 GMT"
+        },
+        {
+          "press": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVWFma0MxMjJKVFNOeHFzTWcyLWc0eXRQamRuZWwzdll6NENpRDhSRXdBRmlORVc1VWprYmlxb1hOMnFLaUtFM0YzUU4xUHZ5MWVYalFWWlBOZzDSAWBBVV95cUxNRS1UVVBBenZVMUp1R2Y2U3V2LXR6ODZ4MnBtMVU5bGRrbVJudkVXdjdhM0xsa1BxWW1IdlJ6S1djUUd4SHhzejVnZnZDcldkbEZNMVdiNDlfbHllSmdsNTk?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 07:43:46 GMT"
+        },
+        {
+          "press": "데이터뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fblpGZDJqMkkzNHpELVFSME9pbGhBYXNTazBYMDQzYjlsclRkb3FFMUgzai1EZkllMHJYdmlVd3E5aHRrbGpub1g5djc1U01hY2xSYWxrOVBWNFpEUlRaTkZLam0?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 08:17:09 GMT"
+        },
+        {
+          "press": "한국주택경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlMXFsVVJmUXpuZVByNFZMSjhjZVJhcmMya19tY0liTGtWY2QtbTZDUmQtSXBUSTJkaHJGU3lmeFpCY1RKdng3YU1VSFpYbFZkVzhsTFZQOXNVY04ydTVTY2c5ekdwMG1j?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:59:38 GMT"
+        }
+      ],
+      "source_count": 4,
+      "first_seen": "2026-12-30",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "000720-기타-6ca00c1b-20261231",
       "category": "기타",
       "direction": "중립",
@@ -10184,6 +9791,33 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "000720-기타-6b9d3bac-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[사진]현대건설,'황연주 고생했어' - 조선일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkpLUURORDZrMEhLX1RReEtnV0t0WDVob1I0OVAxUGlmcE0tWDZvRVB6V2cwOXNQZmxoeUhNS1dndHl1bkl2YWUzNTFRWTluWmdkZG85U21wa29uMXBzM1ZGTW9MTVpzVHFQSE5KcFJYdlNFU0RxUWJvQl9HUmlhSS1WeG8wRnpY?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 13:27:00 GMT"
+        },
+        {
+          "press": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXpjeG9xYkhENVAxcFJNZmVsWXNtQUJfUVpCUERxUkxMa1Iyal9GdUFBcDNrMk5UYml4NV9CZ2NHRk9PTC1BMnRYX3oybmdWVmNjX1l1Sy1FQUJtQTItbmlKb05qMDh3R2lROUVSSW5vVVU3aF9RM19xNmVoSVR4QjB1Y204amRV0gGcAUFVX3lxTFAwY3JPVDVWZWVXY2UwUGNaRmpBeHFJc0ZCaERDaHg2MEk4dEVfMWkxT1VzZS0tRjkwQTRUSEJWQnN3MU5vMmVVMnlrVzVVOGdkYjBQQnlSZlRtTGpTQUd5ZllGbTZNM2Y0akc3OXJvcTRhZlBCcFBaZmRVcVd4RDhvWUhiRGZ4c1Btc3VOMDVKejZOWnd6SzRuWkhleQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 13:27:00 GMT"
+        }
+      ],
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -10247,50 +9881,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "저스트 이코노믹스",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sWGlTbUxGOWlIa1JsTHczMk1kLVNMWnIyNks1RkJtZkJCQlh0dWM2eHRudzJhN2tyV3RkaV92cTVSSkxoenpfdUVBcVFqME1yMlNVV1NzR1E5ZVR0WndV?oc=5",
           "pub_date": "Thu, 31 Dec 2026 15:08:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "000720-기타-22700fab-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "[포토] '현대건설 선수들과 코트위 마지막 기념촬영' 황연주 - 스타뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNlhwci13am90Wl9NUWtLS0hFMWladjZtSkIxV3pKRTlCSndaSmNQT3hfZUlrZ0g4ZmxpU3VBQXBHVE5TU0pCcWZRVldkLWxDUTVZbVd1cWRUWHg0Wm5BaUFUTFpEWjNNc2ZJUXFMUXVXajg1V3c?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 13:16:09 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "000720-기타-c85aa912-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "[AI그래픽] 31일 KOVO 현대건설-한국도로공사전, 모마 28득점·조던 25점 - 뉴스핌",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80N1NCZzBWWU5laGhELWNkc013QnVnempsQnhEbnl1SWNRWVJ2ODdna21ncldGMnh1ZXJKUVdnNDRtZ1VzZzRWRVc5eUprWFFkZWtTTVJDRnVaR0Ja?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 12:46:00 GMT"
         }
       ],
       "source_count": 1,
@@ -10577,9 +10167,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "CBC뉴스",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PdVl5SVplMXE3a1I3SkZDb2o0dDlYME5JVEd5NzFSZGNDdGVpN2d3d3g3MUJmRXByYUVaX2t4LWV0WEVLSXJPNHZrYlktZnk4MGR5ZERkMXpNZnhsWW1oamJxODExeEg3?oc=5",
           "pub_date": "Wed, 30 Dec 2026 15:01:00 GMT"
+        },
+        {
+          "press": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PWXpFMEFsWlJGMWI3SUVCblhTZmlkcTFkNUNtT09rSDRsVGpFWUFCUU9FZlVkclZVamI1aDdoZWpIVVlWNzRyNXRaNTZzMkJ2anlwcWlLT2dtZUJpaDBSei1hMA?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 15:01:00 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-30",
       "last_updated": "2027-01-01",
       "stale": false
@@ -11166,9 +10761,19 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "로이슈",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4ybExRRDUwLUgwSEtrdUJoUFg0UGtQckRwZmxCRFc2RFNvVE9nZ2JNVjhkUGg4VWtLOGV5QUZmTTBvUmpieWVicVZvazUxVUx1NUpNbm81blA4OS1sSUZ3eEUxZjE1V1diclZiLUVYbDVmZTlOQXJuR0Fn?oc=5",
           "pub_date": "Thu, 31 Dec 2026 01:47:35 GMT"
+        },
+        {
+          "press": "현대경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMEVubDlKY1NmVWM4MW9xSHQ0MXFvWkFGUDYyR0lzOUE4ZEZSVXc2b0pVdHg1dkdhczh5ODQ1bFUxTzZUeG5NX21qajFhQkV2RmlqQjk3bzJ4YnU0UWMybWF0d1NuSGfSAWtBVV95cUxQSWtSeU1TdVg3aXA3UVgtbzNUTjNBdjktT2d5bG5UUEtwVnRNRzdPZGE0N1k2STNoWjlHRmdTWUxuZWVzV05GXzIzaTR0S1J4WXZPNXpkSWdFaGplVzh0alZCUW92dU9yOWZDTQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:23:28 GMT"
+        },
+        {
+          "press": "코리아 이슈저널",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15UDQ5YTJGWVJjRWpsaGRBbW9uOElfM3IybFFXZG1qRTVKaHB1c3V3YXJlYzRtNE5ZY3N3WVlobS15RVo3OXJnM01VcXhFMWJwMG1lM3VBX29VNUJxYjdxUUpJOG5HaFRiT2JXWnFKNzdWaFFBTGJqT0wzYjjSAXZBVV95cUxPM2VHZ3JLc0RJb0tySTNPeWFvZDhNRkNzbDN0dTN6WWRxdHczbGtEWlU0dTdqSGE5V0tINGQ3UnZiMnZBeVpuWGw1dUVRT0NqSk1TNmhCS0g5SjhVeGpfSnlWaURMcGhEYWxia0FJMXRMa3o4N0JR?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 02:40:21 GMT"
         }
       ],
-      "source_count": 8,
+      "source_count": 10,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -11269,6 +10874,50 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "189300-기타-d28b4027-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[월간국장] 주도주가 돼가는 삼성SDS, 무럭무럭 성장중인 시장을 이기는 포트폴리오 (26.12.) - 네이버 프리미엄콘텐츠",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "네이버 프리미엄콘텐츠",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkIzd2w1V3A3c1dkUjA2VHNCaVJ4c1dUdHdJbU5lXzBDaGVGZHdwUUVMUWJ2RVV3QUx1WXN1UExwcUw0ME16MnQwcmY0NnNNUFR5a0NRdXJjN0NNSy1jdjRCb3IxRklLWUlueG1jWXZVME9XbmRrLUprMVNRbmhpUS15bjUxUkRvMWh6X1dKSQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 07:48:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "189300-기타-dedcce32-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "‘소부장 으뜸기업’ 7기 20곳 안팎 뽑는다 - 와우테일",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FRHNfWDA5bTR6d0FNQll1TEJJNmVmQTlKYVdyb0JqT1JXWWFUZmppdnpiLWxpSWZ5dS1HUWZVNVRxRXBSQkdPVjRsRG5oOU0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:06:10 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "189300-기타-42adcca0-20261228",
       "category": "기타",
       "direction": "중립",
@@ -11338,50 +10987,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-29",
       "last_updated": "2026-12-31",
       "stale": false
-    },
-    {
-      "id": "189300-기타-5569dab2-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[코스닥 기관] 알테오젠·에코프로 쓸어 담았다…안랩은 매도 1위 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TV0xWV2VZejdEQzJKRUJBMDQ2Y3BDV096X3dzM1RSMXE5VnpFeHdtS3BFbUtPZExzMEVwRU5ISlJ4c0RkaGdscjNtUmk4SHBwNkZSbkUwSGJ1dWxEc1l2TXdEZ2ZiVDA4NFFZRkRCNm4wVm8?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 06:55:24 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "189300-기타-039a8278-20261230",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "스페이스X, 달에 위성 605기 띄운다…인텔리안테크·한화시스템 노려라 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BSVFTeWg3ZmxIVnRzLTRIeE1LUExRRHZfREhYSC1CZDI1ZDZCRU1jeHRmejlCS08tUFZVbUNVclY2aFV1bzJnVl9feWV3ZmI0NU5xcnREUzRLSms0dFV5c1BXbEF1XzNUS2ZCdmEteHo3RTA?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 20:15:22 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
-      "stale": false
     }
   ],
   "엔켐": [
@@ -11404,6 +11009,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-30",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "348370-기타-3eeb01e9-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "엔켐·하나기술 회생 신청…지난해 이차전지 10곳 넘었다 - 자본시장뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "자본시장뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JR2JoWDl0Ykxpb1k5eWlWNkw3YUIwd3N2VHR4c2pQV3g4WFVRSV9LQUUxVHdIS0Q3WUdrSVBHYndNNlZGUWRtN0s3b2tIYndqa2NPRTJ6RmM4YU1JTFphOTg5NEpJdUNz?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 04:30:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
       "last_updated": "2027-01-01",
       "stale": false
     },
@@ -11568,33 +11195,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-28",
       "last_updated": "2026-12-30",
       "stale": false
-    },
-    {
-      "id": "348370-기타-b45dee7c-20261230",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "LG엔솔·엘앤에프도 적신호…불어난 금융비용에 발목 잡힌 이차전지 - 인베스트조선",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "인베스트조선",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90ZUEzYVZKMGh6Y2pnTlNKbzhqaWFPaVpoNERzOWhuQjJIMFl4ZFNHNXNHeXItbGozcGExY2pDTU9wdmZlamhRRkQxaG5vMjZNOWk3dk1aYTFCMEhzNUlabUt6OGFOUWZzTHE4Szk4VWYzZw?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 22:00:00 GMT"
-        },
-        {
-          "press": "인베스트조선",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM296WmZldS00bm11MGVlSzlVSWljUDI5ZmRFYVBQeV9yZFpFanp5MVhuMHZKc0hGUUtjbDBiYkpNMDdfOTZKbzE4bUEtaTZOYkVDeEZLRkRrU2o5ekN3b1FDWDVjcG1vUk1ZRWtheUsxX2RpNFpRZ000bEI4RHhEN2FyOA?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 22:00:00 GMT"
-        }
-      ],
-      "source_count": 2,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-30",
-      "stale": false
     }
   ],
   "천보": [
@@ -11648,9 +11248,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "국제뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xX1o5RFYwZm5PRll0RkhzNUxCdGFaSkloSDJKRW1MWDVLYzFuQmVhOUFmR0txYmdadUxJbThiRDEyUnhTcDNvazN1WjhmdF8tYVYtWmZ6MC1sa2VqT0NjdVJDcWhROG9Pb2swUl9B?oc=5",
           "pub_date": "Tue, 29 Dec 2026 23:41:21 GMT"
+        },
+        {
+          "press": "청주일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ob0lqZXFZTDdDZ3FLa0I5SFNfZFpZQXU4Y1RlcFRINVhmTmd0WlhxSlFrYlczS0RoUTRiajM5dFU1N1NSX3I5OHB6MEpTVnVzb1NNWWgyaEhtVEpOb1AxZnpJYXBfY1d1ZGc?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 20:00:00 GMT"
         }
       ],
-      "source_count": 8,
+      "source_count": 9,
       "first_seen": "2026-12-30",
       "last_updated": "2027-01-01",
       "stale": false
@@ -13189,25 +12794,25 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "087010-기타-e0d82c48-20261229",
+      "id": "087010-기타-51b239f8-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": false,
+      "is_mere_mention": true,
       "needs_review": false,
-      "headline": "[바이오 마감 브리핑]신약개발주 강세…삼천당제약 20%·펩트론 18%↑ - 메디코파마",
+      "headline": "라파스 2%대 약세 홀로…비만치료제주는 디앤디파마텍·한미약품 오름 - CBC뉴스",
       "source_type": "news",
       "sources": [
         {
-          "press": "메디코파마",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ySFdwWFV5MnZKcWhvbnpSNkVfaWEtSGIwZEwzT2lzOGVTYVgxeld4NjhqaHZUMFZuYXVFb3p1RDdTYUFYU3I4blkzVjRybGlWUElrTW9LZTZCRDl6VGNLQ3RnQUJtV3pOM0lBb2F5Mm5vZw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 07:30:00 GMT"
+          "press": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hc0NhZWR5VVdxYllrLVkwZ0lfYWR2MVlKeGZOQWMwTFNOQ3hDYjJsNnhmMnN4b0xCcHNYSkR0eG5DckEtLTktTy00VUtERlpoOUMtbm1qTnh0VXNyLVhTekF6YXN6UWVh?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 21:55:00 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -13756,6 +13361,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "079550-기타-fc3806d8-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "한국산 ‘전차 킬러’ 들인 필리핀…이번엔 3배나 사려는 이유 [밀리터리+] - 나우뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "나우뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSjV6VUpIWE9kZFdtbE5iMmVTbDMzZzlOY2tIZHIxMlBNTVVtR3VsZk9RQkREa1c3WXAxemd5Q19abHB2bGFrX2Q1bTBzYzV0YlhmY3RIM005WDJ3RWx6U0VRWllxeVBfMHRGRE9XZC0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 08:30:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "079550-기타-d711ec7d-20261228",
       "category": "기타",
       "direction": "중립",
@@ -13779,33 +13406,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 2,
       "first_seen": "2026-12-28",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "079550-기타-8be55533-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "확정",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "source_type": "dart",
-      "sources": [
-        {
-          "press": "DART",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000493",
-          "pub_date": "20261229"
-        },
-        {
-          "press": "DART",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000489",
-          "pub_date": "20261229"
-        }
-      ],
-      "source_count": 2,
-      "first_seen": "2026-12-29",
       "last_updated": "2026-12-31",
       "stale": false
     }
@@ -14381,6 +13981,28 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "HPSP": [
     {
+      "id": "403870-기타-b3684f19-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "반도체 장비주, HPSP·리노공업 오르고 한미반도체·원익IPS 내려 - CBC뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NREZiT0RmMlhfOWF3UmM0UEloRjJiT3BwOE1SSElnc2ZqcUszZXB1N0tTS0pPRXZoa21SV3BDeUtUN1B0bU5UVTg2TjVsTTNySHJZb0o1R3Vvb2E2NUdYTi16dDhnZHNT?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:39:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "403870-자본-d8328858-20261228",
       "category": "자본",
       "direction": "중립",
@@ -14621,28 +14243,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-23",
-      "last_updated": "2026-12-25",
-      "stale": false
-    },
-    {
-      "id": "403870-기타-8f7fac24-20261224",
-      "category": "기타",
-      "direction": "긍정",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "넥스트레이드, 내년 거래 대상 확대…코스피 361·코스닥 269개 - 팍스경제TV",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "팍스경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80UUZXX0RxTlJsLTlVVUVfNGJGMG9PSzk2SzVUakJxX2x5UE44WEVmR0hnM1c5am9XOTBaa1JWMzEydDVqSVpxV3BYcHRyYXFvZWVycGZMamtMSFViV2k0OFp1TWZSdXB1?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 08:13:01 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-24",
       "last_updated": "2026-12-25",
       "stale": false
     }
@@ -15377,6 +14977,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "000660-기타-e6041cce-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[증시 PICK] 삼성전자·SK하이닉스 고점에 산 개미들 어쩌나…본전 찾으려면 각각 106%·160% 올라야 - 데일리25",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 22:13:27 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "000660-기타-eed64be3-20261231",
       "category": "기타",
       "direction": "중립",
@@ -15462,9 +15084,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "Chosunbiz",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
           "pub_date": "Thu, 31 Dec 2026 08:20:00 GMT"
+        },
+        {
+          "press": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZS1CWlpHUnEwTXg0aDJGa29TLWhqS0lKc05CbjIwZC1MLWNHUG9wb19GZXdpdGFuU3p2V281ZXNoT194N0dCcVBsQjdwVUNMdi13S0dvdDQybnfSAWBBVV95cUxOZmRZeUdSdDFoaVRSM1A3dlpGNUYtalVuMDhidHNUbHp0TW1SRkxHdHhkNE5oTmxqeFdvVGcyRUN5aGstOVFKUHpKVldkN0c1MkdIZjNGeEZZalVrSDRWcnM?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 07:44:24 GMT"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -15487,33 +15114,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "000660-기타-2719d81b-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "SK하이닉스, ASML서 9.3조원 규모 DUV 장비 구매 - 아이티데일리",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "아이티데일리",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRXR2TEt3UndLZWRBUDZmQ2MyX2p6TVdhbF9NYTVHQlNpUk1ScDBVdlJHbUxpcGVMQzNqTDNHeHlRQ2owMUk3WmhpelRKd1lpRkllMjBXUlFoMmtENVZKeEs4d1F1M3hm?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 10:21:20 GMT"
-        },
-        {
-          "press": "디일렉",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdF9sbTR3NXRtSGR3Yi1PNUZacE9UbEQtVFROd2NNQTljYU1KdWRyS0dwa1VPNUxfb0pRQlVhaHZCTUVTVzdwa2pWQWdCa3FGZWI5V1Y0dXpTZU9VM3Q0Mnp1SVpFdw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 00:14:13 GMT"
-        }
-      ],
-      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -15565,6 +15165,28 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 2,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "000500-기타-00900473-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사 - 한국경제",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rYmdXUi1xTTc3Mmp3SE9WTmFwM0Z4QmpRQzlyeGo3Y21USmdaRGp5d2R4bXgxN1owS3hVWFdsdk4zMVQtZjZrR2Q1aFhrNUZPRVNYSlhGdHZOUQ?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 21:00:04 GMT"
+        }
+      ],
+      "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -15682,228 +15304,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "000500-기타-33777-20260928",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "가온전선 주가 하락 중 - 아시아뉴스통신",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CcDdTYllxN1d4dXZtYlJ1M1ZQYmloVjN3Z1JUSlU2UHN5N0Q0Y2hMczUtSVF6bjlWWXFSaXNJQktuVW04bzlaRGRUYnIzQU9sZDNhbHZ3R0FxZno3?oc=5",
-          "pub_date": "Mon, 28 Sep 2026 00:28:05 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TRHdjdDhPbHRjNDhuZWhNWllydFBQSi15aDJ2RndzUXRNSFF3cEJKbFBTMDJ6bWd0TFROUFZuNHBPWmVPTEdhdDVZbVFrZGVEQ2c0dy1MdHdZZGNH?oc=5",
-          "pub_date": "Thu, 01 Oct 2026 00:24:56 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaMktWWFBMV1l1TmNmMnBLd1JfbVk0b2pzYS1rMFlBTzJjMDlwdGxUZWx5Tm54Y256Sm1vV0tlamNtLU5ManU2cUdrRzBMMXVaVkVFVEVOenF4ckRDUDl2anI0Yjl6YXZ3NDd1UU9VVUlqLUt6?oc=5",
-          "pub_date": "Tue, 06 Oct 2026 00:33:38 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95c00ydXotTnU4NC1tVzdsXzUwTlZnMzd1RVVIOUg1QUl1SXdIVXNGQkZpSzJJWDN0T0lDU3dhRWxOdjItVmJCSG9zbWRraWk3NE43RFZKclNBYm5KRkotUi0tZXVEellST1JGbUo4X253X3dn?oc=5",
-          "pub_date": "Thu, 08 Oct 2026 00:41:11 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUQmc4bUtObjdVZjV5Qm9kM3BNc1VFNWR2Q0NfY2h1MUF3OHBSYjdyOTBYbHQ5ZlM5aGZjWFpzTzgzVjZsYlRDOGkwUXF2WlRneW1JMHMwVjZQNXlr?oc=5",
-          "pub_date": "Thu, 15 Oct 2026 00:27:17 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxMnhXTkpiekVIQU9MeUpGSXduYkhfcmNxOVpKcnFRLVB0SlNSRXl2U216MDRFNlBGeXdFel9kZG0wdmJCMHZEd1ZuVm1vbUZOZzJoUlVrSVJIZ1FU?oc=5",
-          "pub_date": "Thu, 22 Oct 2026 00:28:17 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtTUJWWWhqMTltclVEb04xSm9fVjJnbUVXY3R6d1U2Z2Z4R0FTUVFscjZ1NGtteVhPeE84dkRmbVhWYk5rRTZLdGFhUVJsRnJ2aXMyNE53ZmdiREc4?oc=5",
-          "pub_date": "Wed, 21 Oct 2026 00:26:45 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3ZkMtcFdicnZmODlIelBEb29NUmx1bGIzTFJJb0wxYnJrSlRmakM1R3R5Nm1zU0ZMSmhBeGVwbElBUlBYX0I4UUxDV1dkeDExLTVzOGVsQkpFalozZkhBMEJpdzUySzJmcXBXVmo1M2RNWWRW?oc=5",
-          "pub_date": "Thu, 22 Oct 2026 00:28:17 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zV3FlckgzLXZvRUVCQzdCNFJjNTNva19XOGNmVS1YNG9CSlNzQlpRYVdPZktIZ1lUdHR3aFJrbzdncUtOVEV2OHhIZHJ5Sng2R3pDYV9KSUhYRXhJ?oc=5",
-          "pub_date": "Mon, 02 Nov 2026 00:38:48 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lSVp4UGU1VC03bW8tdmtuTjl4QW1aNGY5SWRxN3oteGRDUmtwSllzSVVsYW13N0ZkakVXWHFOX0NYR1p5NzdRTExpN2R3Rkk4UktSaENIRHZiVVBJVXJBT1RvQTIyMkw4LWRtMWhUYnNZSUhB?oc=5",
-          "pub_date": "Mon, 02 Nov 2026 00:38:48 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBObVZ6WXlpdm9yWlBiR0laUjVMSlo4ek4yQ1hBREN1ck9id2hUeDdrb1lVTWZWR0Y4dWNmTlRxUFVGd1NOaGh1YXJhb3NTUGlvR3Z5UVFFQkdiUTJX?oc=5",
-          "pub_date": "Tue, 03 Nov 2026 00:27:55 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Gd2J1ajcxd2pvWlZwWnJIT09ac0lrS1F6Vm13ZEEzck1vbVh0dDNaTjJkeUNWdlpPaWlEeVlYQi1xM0lMUmM3WEpEMlZUM0VJek1qN2xyUWhSTFhyTUIyOERSUGxIU3lfa3YzSm9qZC1KSjFp?oc=5",
-          "pub_date": "Tue, 03 Nov 2026 00:27:55 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6cmJ3akhoNlduN254QU5xOFNTZnczQUlfSTVBck10MmxIbjV2dHJsUXdBeDV0SlBKeW05eHZZRnk3ZHdMQWI4YWtRRGg0UVhqWlVYNGFZWFlIdjhBY1lVV1lGcEpvUTVVcEFLRXZOQjg3LXpO?oc=5",
-          "pub_date": "Mon, 09 Nov 2026 00:27:24 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpbUlVMXFsNVhDeTNFYm45bGo3UGYwR1JoRE1XcHB6NjRtMHJmUE5CU25rU3EyMDlIT1FVWHpSRTA5b1lBNExGWnlvYlhjLXhQdTJ6THNRRFUtSjdH?oc=5",
-          "pub_date": "Mon, 16 Nov 2026 00:27:33 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pZ3hocGRldUkzQi12ZGtMT3JFX21meURWOVVHTEI3QXFaT2pwUDRoNUVaMlE3bDMyTy1TX1BGU3VydjFvdkY2VDhzLWYwTGxCWnFZbHRiX1lNUjZTLWR5ajB1Y1ljUzJGNUMtVHhQT1A0Q19L?oc=5",
-          "pub_date": "Mon, 16 Nov 2026 00:27:33 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbzNnUHBQMGo5QlJDZTJweW9uLXRFMEFkNDNnUFRyajE5LUxoMVJUWGQ0S3FqXzBKUFhPQ0htejBlQzNtMlFlRVpLSVFvdlpJOTY3ekFPOVNJVXlQ?oc=5",
-          "pub_date": "Thu, 19 Nov 2026 01:31:24 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XaVRHZlVnV0hUeWUzb194NUpPVVFKOGQ4c2x2bVNXSTdpalpoWHN0aEpmR2RqNDk5dXprUExrbngxZFBEdjJaWERRWm9LNWY1SV9Wd3FOMHV0SVE2?oc=5",
-          "pub_date": "Wed, 18 Nov 2026 00:27:17 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SN1dmT2RRa3pJeUlLVDNpcVNzM2ZkZ08tOU9iWGJKY094NDF1ZWdLT2Y1emV0dUx6eWFVelJxMDlBVkdpQkJmcFZlUElCM0FaTW9GamQ1ZjdhQVQ5S2FSb0tnVWVXa0ZIdWplWTBhQ3h5aWJu?oc=5",
-          "pub_date": "Thu, 19 Nov 2026 01:31:24 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcEhCM3gyYTBhN05nWWpadlFDdVJQczg0a0ktZGlhWmRGNGRPaUtmM04xX1dWcEg0blR4Q2xOZktvYlRZRmt5N0dPbG5uUVhYVjNSZGJFRWdfWmxH?oc=5",
-          "pub_date": "Fri, 20 Nov 2026 00:26:16 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWG9VaWxSMjhiUC1vVEcxUWZvY3llSWRZLW5MWVd2UlBBUm9XcGNFU0lpQ25iVHRYek1qcnpxVkthazNzb1BPQl95NEMtZnhMcDBnQllpWDZVWXB5Z2xZRFBCT2J6WTZrT1ctWHhUaFE1ZTFO?oc=5",
-          "pub_date": "Fri, 20 Nov 2026 00:26:16 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yUG1BTjNfYmEtMnRQNVFnWnVTMzNwd2cxWGk2N1ZzWUg5MmlhZVRITmJZQ0NheHJzb1E4ZHlQZGVpLWg4S3U3QTVWRHRVNjF5UUhpckF2YWlta2N5?oc=5",
-          "pub_date": "Mon, 23 Nov 2026 00:24:15 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jc3lkM3ZXeDR6clU4cGo1ckpSSE1UM1JMdEZGRlEyYzBoaVpCQklJajA1UUs3T01BMzJyR21rNWZzVlZmaFJvNllfWEdZcW1mSmpnWV9KRGE0c0xxU3ZlNFlkczdaNV9aM0I0ZS1ROWxLMUVW?oc=5",
-          "pub_date": "Mon, 23 Nov 2026 00:24:15 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WOFE2Y001NXlndGdvazZ2UHU3SzVMZ05wTUsyd2JlRkxILWtoWXBPbXJNOGRVOWZwWldTLUZfQ2Vla29nY290bENpaVNrVExhUUJxTEtqWi1LeFRNdXp3bFBZclFTeXBRNnhJWkdiTWVpb2pE?oc=5",
-          "pub_date": "Thu, 26 Nov 2026 00:21:52 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSZDZlejIxSDBENmZXaWxaWjdBWkgyVDl0YVlYX1p4V0xyVXdGa0dxRUw4dkZuR2w3VzN3X3dhSC01bzFkdy1KM1Q1REgzNnRMVjUzTG1KVUJqTE9D?oc=5",
-          "pub_date": "Fri, 27 Nov 2026 00:15:26 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vbWtZQURJNzhLS3pWX1BFdUEzbXFXcm5JcWhRNjNxUFJoWHhBems5TVFJbHdVQ0hMVnRjRm5sZDNQMmhxUjhyZkE0RUFmZk5PY2J3VVllcDk1clk5Yjlfa1djRHQxSlRiZDNfalBpb3JWTWht?oc=5",
-          "pub_date": "Fri, 27 Nov 2026 00:15:26 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mbU55ZWdNakU1RnVEWkk2U0Nramd2eGQyV2I4ajBaVDlFWUh3Z1lFRDIxRHRPVThsTU5FNFN5V1I0YmNFczZKbktMYm9FeTJ2WDBDcXBfc1RwZHhB?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 00:17:52 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4S2RBYldURFhfZnlCQXd0LV9Kd01oUWFlWVhqbS0zLUFKVXB2eDh3SDQwOTRiZE9HUjhIR1FPcDFqczcxRE0yMVhNZUFCMHFPVEZJZUhiaEJNWi1B?oc=5",
-          "pub_date": "Thu, 03 Dec 2026 00:26:19 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaenh6M0pPN3VRMEJRQlI2RTFmRUVFZ1RGalV0XzRzb2IxbW5GZ3VCSXVQUHF0THluVTB6OVdMd1R5MlVlREo2elk5Tlktc0FwWFNHX3JlT19vLW5ObjNJV3ZtNFJHa29fSmZGczh0cDlSNmJT?oc=5",
-          "pub_date": "Thu, 03 Dec 2026 00:26:19 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ETms2YnBpNmVoQjFQWDlVanZodThDUVpNR3Q5SGF3RjgtcVFFMHQxbHZHQjF2WWpTc1AtUmw4djctMV83ZG1TZV9SYlZxdjdpdEt3OGJsQWdEMFFDc1M2QTJJNGstQ1A2OXlWLU1fUnpkOXR6?oc=5",
-          "pub_date": "Fri, 04 Dec 2026 00:28:13 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYTdJaXBublRJN3pLN2ZvSzdyX2FiTi1jcXVWOEFZU3VidVJnR201aTZEOEpsSFdSdmJGYXdCcHZhRS1ISktMZFB0ZW9kQjgwNi1TZ18wVFRTdGRRMmVKLW1UMVRJSlVSeE93dG5STl95T2lG?oc=5",
-          "pub_date": "Tue, 08 Dec 2026 00:22:43 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcTNQaFg1TzliWGloZVdKdHc0SXZhcjFSSGlhYmNzRXRwZXN5djBKZ2xRMVhxb0RZX0lCN3dFaHNTNXFVZEdjWjZIZDNZNFB3ZU01SXNGMHo2N3lCd2NBSmZRQmcyNnp4TGF0WHZCWjY5Rl9h?oc=5",
-          "pub_date": "Thu, 10 Dec 2026 00:26:37 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QVHdza0o3T1U3R3piTk1ERE16dlhCS25XNmpWXy12Y0t6cEwzRi0wSW9YX1M1TXNmM1RRSU5TSk1wc0NwaFV0Mkl2LVhjZ3JOWldJY0hQM1oySGxm?oc=5",
-          "pub_date": "Tue, 15 Dec 2026 00:30:11 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9haDBIc2VuVDJRdEZXR1FJQU5malpUdjExWmFxNDdPLURacksxY0duNGRuODVQeHZCSUZmc0lEWk44cms3MmNLRW5nYXVFZkppUUN6WE5xWFVUTFJJZjJRWmszX09YVTFfelpkQ281c054cDJp?oc=5",
-          "pub_date": "Tue, 15 Dec 2026 00:30:11 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDa0FJVVZNX3RMRFhhc290Yk9IREpxSXZ1VHlPd05Pck5YUmNBdDVBOGNWbFNaMnpaUV9ueG8wLXVmaTdpUU9Ca0M2blg2RmhqY01YSl9WaXBGWWF6ZFRIWkJWLXh4N3F3UXdpRklhTUd4SWN3?oc=5",
-          "pub_date": "Wed, 16 Dec 2026 00:26:12 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuYnRmYzhOcEpfeGhPeDFzZzBzOUlWTE1QUG5rc05JdnVYZk1lVDFoTnZuT0wzODViZnBLYlotZndIS1RuRk82NDdYWlVfV2oxSTBNWk5oQlpwWGUt?oc=5",
-          "pub_date": "Fri, 18 Dec 2026 00:22:51 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydzVWQzJETENvUzhIRjZBNlVnRWNUR3BDRnRXcm1TTnVKTW0wb1FQRXVfM3M1NGxNdGlPbkFMVUdsb2xJcjhnRXZWa1pHUUxOeU94RUhBZ1hQd2F6ZVhGNjl6NURpWTE2TlN6aTNqZmMtR1hN?oc=5",
-          "pub_date": "Fri, 18 Dec 2026 00:22:51 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ya0RpbEY5WmhqWDJjZ2gtUVViWENibVdMTEd2TkVyNXlXZXlrZnNHd2pLT2EtQm1mcktwY3RNS09kdHRMeDBWVXY4Y3BwRjdsc01qcGMxd3Y0MFpCaUFtVUpPdkxmRkNLS2VwM2dROEFwWHNp?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 00:16:49 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80TzludUZvTE9Fd3ZTRVhxNkVBZm5lNDV3YUJGdFA1LWs3MHVkbnhiSzNFd1BGUGNHVVBHa1RhZThzSWx0Tmo3VXFsc01rbXVQZzlydWIydFFneHNU?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 00:28:09 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpRDViQjR5ZEhHd3Jsa0dZRzJGcDdNM3lWTC1rY3VjT0I2TnoxZXY1cVZzTmE1V1pQV2Z6OWphN01ZNEJHZW9hbWdWXzFmeHp2aFlHMjdLZG5SNVlVMmx1NVBhUDVVU2UwM0ZUTV9pSzhFamlf?oc=5",
-          "pub_date": "Thu, 24 Dec 2026 00:28:09 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRT3FXSkdpUTFJNzBZMlB2M2JZNlNFdjFEQlRUQ1dVQ3FOc3hHR21KTE9DZkV5VU44UlZTeklEandrMHJiYmdwQ1B3NGpzc09jNjZtU0dUdWlieHVJ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:29:13 GMT"
-        },
-        {
-          "press": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hQ0pHZjFpMVJEVUJWMlNZQU1OWTdZTThPRHdtakVXUksxTDh5TGhzM0xrclI3OGhldUpzWnpYLVNGNks4QVVZemNBTEVjT1JrWjdyeGx6QjN3ampoLURnVEJMMXQwcmdlTWYzbjNOd1Q4VlFC?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:29:13 GMT"
-        }
-      ],
-      "source_count": 41,
-      "first_seen": "2026-09-28",
-      "last_updated": "2026-12-31",
       "stale": false
     }
   ],
@@ -16805,9 +16205,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "호남제일신문",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyUjZ5QmFGdnFGMHF2TkNEeHp2akVOc0s1TzJWQXl2Ri1mU2RlM3hTeC1nNW11czlHVEhpTDNXSXZzSjRMX3FCcUV3U3IwVXRJUnBuT0hfeTRUTDVfWFprRjJBVG93T2s1RXRZ?oc=5",
           "pub_date": "Thu, 31 Dec 2026 08:13:30 GMT"
+        },
+        {
+          "press": "아시아뉴스전북",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrZXlEdTZiSFFudzgtb0JuczN6VFY4NVdFRGFraXM0bDZsSHFCbGU5Y1dkOTR0aXNoenBtZXY5aUhxMGh0d1c2RlVwSl9MdjlONnFZanZCZlRDWDFhYWpaY1NoQk9tQ0tUNWfSAW5BVV95cUxOMXVfNXpfODBpRWhUTFdMc28xZlhMemV1Z1Z3OHVsMEw4V2pWa3daX3VrWENGekVOODYxa3FDcjlpblJuOGJFcFZQd2FMMHlzYUcxeUg2MlR4YUw2Y052ekY3OGR5SnhXTU1Ld2xYZw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 03:19:23 GMT"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -16877,6 +16282,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-28",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "032820-기타-9efbf2c9-20261230",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[기고]글로벌 AI 시대, ‘모두의 AI’가 필요한 이유 - 경향신문",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oVDNWd3YyMlFYVFFDdnZUcWJiR0lTcm0wUUN0NF9nU1ByTmZFRmpUYlBaQTV2ZzZBXzVSVGF5cFRaX0lIeHd0Z25UZzF0aUpYaURrMzVwZHRFZ9IBX0FVX3lxTFAzVVN1Wl9GQms2VlFkdVR1U0p3dHhFQUJaVEJiYWoxbXJER1Z4dXFSX0pDMFozMWpyNC13cXgwZ2w0VFJ1R21fTjA2UkZzbkQxeDkyb2VJbWE0Mm1WN01R?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 11:04:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-30",
       "last_updated": "2027-01-01",
       "stale": false
     },
@@ -17028,28 +16455,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 3,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "032820-기타-9ed15b84-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "배경훈 \"피지컬AI 세계 1강 도전…보안AI 신속 개발\" - 이데일리",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3d6eUlXckZXZHAxeG00TWJkQVVSdTBwdEM4dVREdXJsUEU1Vmo3ZXAwejdvVjhwSWI3TmhHZE5CaHRwQVJjbmpQbkh1QmJ4anhTbl95Q2w2MWxYVUl0b1dNbU14LWw0d21hUFNxa3V4ZE1uOW8tTTZGVWFJTWVDQw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 15:00:04 GMT"
-        }
-      ],
-      "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -17303,9 +16708,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "브런치",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3Z0NycGN0R09DLVZpT0xGV1ZaMnRqYWxKdlhaaGZBNlh2N2poVlpybkNITFh3S0ZWU0JHT3ZjLUpHeERieGc?oc=5",
           "pub_date": "Wed, 30 Dec 2026 19:00:06 GMT"
+        },
+        {
+          "press": "브런치",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BSkxmc1E5NXlYdl9tend2U2JuZWFia0NQY19VZ1E1SkQ1V3duUHhRbGRyTUdJdEpURUJmdlB0ZFlpTlVtZnRkU1RYRnh6dw?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 19:00:06 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -17399,20 +16809,20 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "475400-기타-b2443437-20261231",
+      "id": "475400-기타-4e9a25d4-20261231",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "외국인 비건 고객 항의에 “생선도 동물이었나요”…5성급 경원재 품질 논란 - 녹색경제신문",
+      "headline": "신장암 의심 59세 환자, 구멍 하나 뚫고 살렸다…단일공 로봇 부분절제술 성공 - 녹색경제신문",
       "source_type": "news",
       "sources": [
         {
           "press": "녹색경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoUGZBeXd2WUxzUEw3QTBuR0JrUExjVTBBZEwzVXFXMnRYVWd0ZmtXZzJWa3gwTVpLRWJpcVNLR3N6Z2oyYTc3Wkh6dER1THl6ZjVVM1d0Q0Q1N1U2TE12elBfMGVnNzRl?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:36:18 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tLVhjZW9BZWg3SFFJb3FXbXhFVWZzeDRMcUo3QzhNT05VRklfNHBWNk4wTjlIVFlyOTd3ZWlnRVNueU5PR3VqMFdDSE1ZYjdwTVBCT2N2YlJHaUhVSDdzUEtIc1Axc3g5?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 03:56:11 GMT"
         }
       ],
       "source_count": 1,
@@ -17589,6 +16999,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "098460-기타-e95c3aa4-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "국립목포대 플라즈마분광분석센터, 국제학술대회 ‘ASLIBS 2027’ 유치 - 목포타임즈",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "목포타임즈",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55bTQ3RnpuVzNLWDNlQWgxQzVUQU96UnowRG5HOF90TVFCT3hWQ0p0OXlvYnhsMlZuOGgtNVozdkhyMFVzX0R6amU1TlI5cWxzSXNpOUZBUEltY1lra1ZnTlJNV0VZR3l2?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 07:31:56 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "098460-기타-e6efec59-20261130",
       "category": "기타",
       "direction": "중립",
@@ -17704,28 +17136,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "파이낸스투데이",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BVEVET3lHQ2szSUd5NC1GcUdBc0lUQ1l4Vkw0UnlscWl4cGhSaWhCelVkX2tlVVdzeDktRTFBNEdjMG82bUZKcnY1YlJJSm93TUJHZTU3cFozc1hoZUhOTnRnSGo3WXQtZU9xQQ?oc=5",
           "pub_date": "Tue, 29 Dec 2026 08:01:13 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "098460-기타-7b75c7d4-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "고영홀딩스 등, 임원 RSU 지급에 고영 지분 21.03%로 변동 - 데이터투자",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "데이터투자",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vR1hPUGNNakxrUTh0TTZsNWtxckJkcFJhdTQ2aS1XejFOU0ZTVXlpeFJXWkt4NFB1SGJxSkNYNUp4azVvX3l6WnhsQ05oUHEzQnZCaC0ydXg4d0tFN0l1N0g1ZnFaVjNOeGlhbDQ2V1ltZEE?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 08:24:10 GMT"
         }
       ],
       "source_count": 1,
@@ -18024,9 +17434,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "재경일보",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kaDBnSzYweG40MTJTcjNydFJZaFZVVGEtZEtmd1hlS3Z6QXY1TzdMQXh3aG1ZbUdCVkJoeWlNZmxwTzVsZkJFQXdCUQ?oc=5",
           "pub_date": "Thu, 31 Dec 2026 06:54:51 GMT"
+        },
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGZzBoM3ZHaEVsc0R1emNZc2tMM0lBbEEyYmhXa2l0dUxXbU9NYmRnWXlkZUpEMHdTdHpUYU9WZGJsR3UzeS1wektNVQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 01:29:23 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -18076,6 +17491,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "229640-기타-a360cb23-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[마감분석] LS에코에너지 2.62% 상승 마감 5만8700원 기록 - 재경일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14ZjRVTzNPTlZGTWk1LXVoODFZN1E1U2lpUmZLYXNQU2V6NmxrU0dLQVNmeFlFX3Z4bHZNZEpTWlgzOHN3dE1obFhMTQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:55:06 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "229640-기타-34d3cb1d-20261223",
       "category": "기타",
       "direction": "중립",
@@ -18099,28 +17536,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 2,
       "first_seen": "2026-12-23",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "229640-기타-5232dabb-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "해저케이블 수요 커진다…LS에코에너지·LS마린솔루션 주목 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05ZTk3djZVWFNnQ0NDSEM2WUg1M1ZER0NteUlOaUhnZVNKdnBqRmJJR2RQQTBhUm83aEZCaTlSbFhiNTczUVc3RkRtRVJTQ2J3dG1TMHJYWTJaV3F6eF84d0FlMW0wMVN5Qk5oU0d5c1dsWFU?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 05:30:18 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
       "last_updated": "2026-12-31",
       "stale": false
     }
@@ -19287,6 +18702,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "051600-기타-1cdd9776-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "한전KPS 남제주사업소, 제주 취약계층 아동에 390만원 후원 - 제주교통복지신문",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "제주교통복지신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YVkltWmVJd3UzdDlSTVVuSW5XRmdyQWdrcWdMa0Vra3hUajJRTUhSYjV2clJEUmRXandqMXhQTnZQcGFVcnZhTXZkT1pxcjNJeHV2ZVhmN0JkZWFheVZQMg?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:10:55 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "051600-기타-64f5bfb3-20261231",
       "category": "기타",
       "direction": "중립",
@@ -19420,6 +18857,33 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "051600-기타-3ebcda75-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "허상국 한전KPS 사장, 적재적소 인사 배치로 제2 도약 첫걸음 - 파이낸셜뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDS3E4RFA3WGlXQ2JPMlVMQWpGMVBINkw3bDBlWTdUZEtNSTczdG9vQXlSQmphUXdKTldwQTZrNHJKcTI1d0Jrdy1iTWZGcFJOeGw1Z3NKaVNvZw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:43:31 GMT"
+        },
+        {
+          "press": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81VlFrTjE0YlNHYUpyV29UTS1ZQkRWS09sd1dUNWcyOFNpTTlqcEhzVVktdU50Z0FBM1dKc3Q2ODJEa1paTUMxazhGMU1XRFlYZGZTTVl0M19hQ3hjMEZhYnJJVE43Y0dRN01POWFsWEV4dnZkNDFISA?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:04:44 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "051600-기타-9478dd0f-20261231",
       "category": "기타",
       "direction": "중립",
@@ -19434,50 +18898,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "디스커버리뉴스(DISCOVERYNEWS)",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZzBMUE9JeGxPY3cyNkVUVGIzanhaNzJkcGcwM2d4M1B3SVIwcWRpVzFraEpEZlNJRHpNVFdnZDlQbk5kWXh1TWxmbUxpd1I0eXgxUThoVkxkSm8zQXhoWHhaMzNXWUdNUlhaajg3MTRYQQ?oc=5",
           "pub_date": "Thu, 31 Dec 2026 07:04:47 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "051600-기타-ec0f8ea8-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "한전KPS, '현장통' 전면 배치로 조직 안정…제2 도약 채비 - 데일리안",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "데일리안",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONFBMZXZkODU1RlozYnhkeGplUFh2VnNWdUF1TTNCOHE2RHV6SEJLRkNoTjhNNGVqMU9KcHNvTy1zS002MUJZLVZ2cHM4VG8yMzZOUmFJU2NQOVpMMDZzYzRnQzRzLTl4Wm1MVVJaTWM3Q2FYc3BhVTZCVEpfaGNnU2VBUU5SMlJaWlBOU2YzbURoUThFMEZFazdReW9LQVhTNTVQX3kyODc5MzZ0TGFHRmtxUEZhXzVTMTNDbkd5b1dzbmRwVU5lc1FtY0plWXRJSnh0dGJOTnYxVzg5VmdlbVk5REphelBSOEs1X2tTLUdLb1JJVE9V?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:53:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "051600-기타-90583561-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "[줌인] 한전KPS, 발전정비 사업 외연 넓힌다...허상국의 첫 경영 키워드는 '현장' - 데일리팝",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "데일리팝",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dXF5dUVOUnpVRi11RUdraHZyR25ENGZ1UThGUGlwQ0pYOFNqbDFmUEVJb25HOW9sQ21lNGlkR28wZVY5V3dsMTFERF85MnVBVjdaQmVZWmVXV1JUWEVkdGd1YjBiRVFI?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:20:00 GMT"
         }
       ],
       "source_count": 1,
@@ -19576,6 +18996,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "067390-기타-0daa62cb-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "아스트로젠의 AST-001(스페라젠시럽) - 전자신문",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOZUV1STJFRFdyU2RZVWlTUy1JdTR2OGxpODVrcXR5ZkRsajlTWjJ1WTl3b1FuUklfSFh3YmlmYmtzOHlwMHlhZ2M1MGdBQnRhU1FmYjBqZU5aTXJ5NHdqRW5mZjdULUR2bnFfVjM1a1hzdURVa185N3Q4eFV2VllEWUtuVkN3RzNHWndPNDd1SjJpR2xsSzBlX0pXQmRnZmVFMU9nYjl3ZEN0bXpyVlFjMFFBM2hva1UwazB3REJqSy1uWEJWRTBobXBmOVJucWJGSmM5M3JWbXZFTmt4MDFCRkl3SVJWcTRLMGxkMlFrOHZScU94MC12Y0ZranBWY2JiRlAyUXZLTTRPS0JqbTF6REYzS2kzb0huR1d4QWZjQ1o0a3BJYnpoam5wSXR4VkMwRThiN1JIUGc2MlphLUdoTE9nanB1WTJmMl9fZzJ4RDlKRFR2N0luOVBDWWJLS1U1c2hIUXB2bUdncFI0WVR0b3J6Wm43SUx4VmhiaWtTMXFDZURBRVRUR05hRUl0VXJCcmFUMWlfdFZwZmc2NDdnVVpuV1hyaGNMQ1NrQThJNnVNY0pTM2ZzMTZLaGpRS2JxQ1lqNEdMeUxEdmpzSjB4M0JtNUk0NmdWM2cyQWlrVmwwXzUxMkgwVklGYmxaY1dhek5sc2JJaGMwSlpKbDYwX2J2UzNyZmNGZFlLeHl2SDdVbkxSdHBXNHZ1TnI4ZU92NVRlZkk1UXFYWTgwZUpJdm1mY0JHZUZTRXRZcFVvVGpydUNUaEtkTXF5QmZPMXZyOEN3T2I4RU9nTHBfcDJva0Q4UTJ0YlRmOXI5RVowTUhxUQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 07:54:04 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "067390-기타-4633a2be-20261230",
       "category": "기타",
       "direction": "중립",
@@ -19639,28 +19081,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 1,
       "first_seen": "2026-12-29",
       "last_updated": "2026-12-30",
-      "stale": false
-    },
-    {
-      "id": "067390-기타-08c80303-20261227",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "박진영, 단독 콘서트 'WET' 성료…\"전성기 5년을 여러분께 드리겠다\" - iMBC 연예",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IUG1JbjJ3N2h2dDhmVVVWQmVVVzI4c2pUZndiaXdfSHZfNTl6WVRVLXVrQjZBek4yTWt5NDJweTB2elpzaXlVWXB2TGhGN2VtT1dWRQ?oc=5",
-          "pub_date": "Sun, 27 Dec 2026 11:07:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-27",
-      "last_updated": "2026-12-29",
       "stale": false
     }
   ],
@@ -19961,6 +19381,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "068270-기타-2257b62a-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "셀트리온이 먼저 손잡았던 美 라니, 中 이노벤트와 ‘먹는 항체’ 계약 - 팜이데일리",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "팜이데일리",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRzBJQWg1V1ZZUW9aWHdlTUh6MnVLelhVcWdTcUZQTXhqYTRaZzlTTDBNTHJRaFRGNFMtblk1REpCdnJJLURnS3JObS1Ma1FZcWc5LVhzelBQVjF0cDlDRDdER1RlZEM1NFFrbFoyMGkwX21xUXNaVUJiWUhzN3BicGx0R0U?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 22:00:05 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "068270-기타-d43e1fc1-20261231",
       "category": "기타",
       "direction": "중립",
@@ -19975,6 +19417,50 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "메디코파마",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZT3FzQzdxMlA5LWJTRS15VTloQ3RudzZBdm5KRHhHNW1EMFVwLVFpQ21faG9nVFNZSEduM1Nid3VCLUw1NERJbk5ma2NZTEtUc1hOc21hR3k3bnFmeDVuaVFrbGdlcXUxei1FVWNDNGdtUQ?oc=5",
           "pub_date": "Wed, 30 Dec 2026 22:00:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "068270-기타-7c6836b4-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "삼성·셀트리온 키트루다 시밀러 경쟁…포마이콘, 유럽 21개국 판권 확보 - 메디코파마",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "메디코파마",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41M0JVdk52azNVWEhNbFhjV2xuRHRCUV9uZ1dXejN3RjZLRkFLRGw5RDNROU5TcWFwci1NbUVnY0Z5VVBKZ2dFaUxSUU9pamV1WVgtaUVfQ1hxUDdCTXpsbzV5MHAxUWVLaFItZEhyVHlWdw?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 22:41:31 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "068270-기타-bc4f67c8-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "셀트리온·삼성 아일리아 시밀러 美 출시 앞두고…선발 경쟁약 '비선호' 전환 - 메디코파마",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "메디코파마",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmNVhLMnRobFh3d1ZkTWttM244UUF3b3NpVzhVaWNRTHR5MlhGRG1YWlAtSlcxQ0hzNXA1Qy1kdDRrRFN0Ymg4bXVTR0hZc0w3T1ZLMjIzeENyWG9YOGpxaWR5NUpjVG4tZFMwZWZNdGVFUQ?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 21:50:00 GMT"
         }
       ],
       "source_count": 1,
@@ -20061,127 +19547,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "이투데이",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Gc2hTNURHc1g2azNwaXRZWjZHOVV2QUlJT2R2ZnkybGdTZFFIRHN6RW1jeWhsWlBuSjJJR2JUenYtYm16R2hOTDBkVXhKVnE2aWhWWA?oc=5",
           "pub_date": "Thu, 31 Dec 2026 06:00:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "068270-실적-c984903a-20261231",
-      "category": "실적",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "셀트리온 '스테키마' 자동주사제 국내 허가 … 3분기 누적 매출, 작년 연간 실적 추월 - 뉴데일리 경제",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "뉴데일리 경제",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VTUN5Z0RmNEdKajJNY1ZBZklOM0ZOX1FhVUdGejRkZUt6ZGRjQk14bWd2SVRyR1IwT096RGdEUEhQY0dSWm9vYklLN3RjMzR0YXZ2ZEpzOEkwbjlOUzJ5R19yRDdjSG5VTzdaS0pLeXNWd2V6cVk5Vkk5VdIBgAFBVV95cUxQZ3NITXlrRHBfV1Qta2RSeERqY1ZadVNJUGRZbkpyM2FRODA4VUM5TEVDSmRJeXV6Tm0zbXVlUnozd0ZmcGN5MFhZUE9FNE91Yl9WRWtUUmZ3cHo5OV9RekVoc293OXdmQXRSUVRaOENFWS1sbHRILVAxZE50Z1JtOA?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:40:08 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "068270-바이오-f4571349-20261231",
-      "category": "바이오",
-      "direction": "긍정",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "셀트리온 '스테키마' 자동주사제 국내 허가 - 연합뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OOFlkdVRmdF9RYjRidXg2TGZRYVFCTTBPendYZ0ZUWkc3anZlZXE0a2xiQTBvVW4zS3hYbHlUQUtQaUR3SUxlckcxZVllSzBSdzZ1aUJLODREYXfSAWBBVV95cUxPX2IycmF6aXQ1NjVPd2txNXFkb3oyZmxwZ1lfU3c2Mm8zZTRMS2lUWlZRRm9MRmpGVW45d0NnY2UtMlBnSUJWSUFoYnJWVFRITnBqVjhJWThINTVwYXlGaDg?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:06:27 GMT"
-        },
-        {
-          "press": "비즈워치",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82QWRtb3FjdHR0Ul9KcGEtTkw3dEFIbC1ELWo4WFE2VUlWVDcwWnM5VGlYdFJUUGd1NmNnWVFubTQ2elhjV3hQbUprVDYxUXprUm5MVUd6Tks1elQ2Z1lvMG1ZUGxJbGJUVzNEeDFzRQ?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:30:03 GMT"
-        },
-        {
-          "press": "뉴스투데이",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KSlh2enllek16N09aWjhvN1RfMU4wMXhiY2V6bHFHX0ExLUxMLTdpQjh3RWRxS011d08yTjNCczhJZFVMVUxXd2FZU1ZmdnZ6dzFlVXg4V1NhQWhSb3c?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 07:17:00 GMT"
-        },
-        {
-          "press": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90bnFqTGZyNGYzcGZaRmJmUXZVblUyNUtMbHJodEtCNXhST2lVdnpMSldQekFDUUl0elJyMUVPUENmUEhQUDBQYnhlU1EyTFl3cGlRODQ3eE1Sdw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:25:24 GMT"
-        },
-        {
-          "press": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16VW5vUU9vUGNTTlJ6Yk5fYXZKWm80eGNERW1TdDFKVXFiQ2lfMl9RaWZuNkxpWTI5MHowdU9kN3ZReVNrcE1BcFRZb2p5cmREdnlWOVlqWDFfTGFB?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:53:00 GMT"
-        },
-        {
-          "press": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWV1WFdpUWVWRmdtYk04R1YzU3BBaGNTenM5MmFwbVA3dDhMTjZjOXJTcXRESDkyRlFBamdoRm16aTlyZXVzVUEzMkNIamNHdElzSjl6VEJmd2F6ZXhEOTRDTGk3MllQUlNyT203eXlhRUdQWTVaT0VwTFdKQ01EZnVSQmJMUzjSAZsBQVVfeXFMTWUzRHFUZW50RXZzVUV5M2pmWmUxMGsxNUFvVVh5WWlNUXRRUi1MMHZ6M3FLWTRPMFBZQ1pDbTRqckp4cmFxeDNvR1ZJV1lqdFMzbVV1VVoweHFPNmpBMEcxRWhKWkNXMEZfcXl1V2xEVlZaUEtZWkpsTTkwQ2hRcHhJbU9xMkJydmRCaFVOMUNzbjBQZ2s3a1pVQlk?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:11:00 GMT"
-        },
-        {
-          "press": "파이낸셜신문",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0QUpmSmV5My0temlJdjhzSGhnRlhLQnQ0eXQxQ1VaZnZyYlBCVjY5c2hONG92WUhidTM3eldzQnhad3FTcGVZbEMweFlpN2hEYjR0SWNLNzV1UkpVWm5ZNEhIaUZIQnJpVEhv?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 07:55:49 GMT"
-        },
-        {
-          "press": "바이오타임즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yS09jMWdyWnA2UnctQUcxaXVIdnBiU1Y2VXFMdDlhRGpMOWRCUmJ0WF92U1g1LWduUFhxTjljWUVXbHJIS2dqbHRIREcydnJMQVVoZDM2dDdETlU1WUdPeXFVY1dmbFlUU043MQ?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:23:19 GMT"
-        },
-        {
-          "press": "청년일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wZmNXQTlBU0dBaVk4UndpTkJ1RXkwQ0EtN1hLcUVmdzZYRWlIbEVoSmFHV09qLUwxcGJYdWRFQ0tERDBkLUEtRFRDZE5TdTFDQ19KVzZRbWZ2ZHVEZEZoTmVQMkNnQm8?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:02:49 GMT"
-        },
-        {
-          "press": "조세일보",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlaW83cUZ4NVFkQ09xOU5BYkw4bHB2bW50RW4wNUJMVjhDSC0yRkNpQlg5WlU2cktqYmpmUXkyT1NaWlRxOVNQOEhUUzZvaEtpMEhfOUJYNGw1aEVrRllN?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:40:32 GMT"
-        },
-        {
-          "press": "증권일보",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZlpQbnRuNWhnUk9FaVJyUVpPZzB5MHBQbEFicE1hWFIwVklqV3JCalV2R2NKVWhnNlM0YXF0NFRDU1kwNWFrMDVXV0R4OEx3QmZzY1RHRUdwUUxsZ1NmaQ?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 10:35:24 GMT"
-        },
-        {
-          "press": "PRESS9",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CZk4tbmpFTUNybkZobWszb25GYmU4YkN2RDhZUXlDQlU0bHVCVFdBb245YmVqbnNub1dfTDNSQVpZODdrYUNBSUpjeG8tZGhWV2Z4M0xVTTRqWW1mTnVXTDg2QlBuUQ?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:55:37 GMT"
-        }
-      ],
-      "source_count": 12,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "068270-바이오-6f7bfdf7-20261231",
-      "category": "바이오",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "셀트리온, ‘스테키마’ 환자 투여 편의성 높인 오토인젝터 제형 ’품목허가 획득‘ - 팍스경제TV",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "팍스경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RT1d2b2V1WVpxRllIa09XeDJVOXUtRGpFaVNSc0ZmZ0Rad3g4aU1SQUtjX3duamZQcVBONm9uT3hzbVpOZ1N0WXVodmRUdHVWb283NC1vdHppcjFLbnZVSTByZ01sSVJv?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 12:27:59 GMT"
         }
       ],
       "source_count": 1,
@@ -20627,6 +19992,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "126340-기타-dedcce32-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "‘소부장 으뜸기업’ 7기 20곳 안팎 뽑는다 - 와우테일",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FRHNfWDA5bTR6d0FNQll1TEJJNmVmQTlKYVdyb0JqT1JXWWFUZmppdnpiLWxpSWZ5dS1HUWZVNVRxRXBSQkdPVjRsRG5oOU0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:06:10 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "126340-기타-21dc9796-20261217",
       "category": "기타",
       "direction": "중립",
@@ -20734,28 +20121,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "핀포인트뉴스",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43ZmtkSnAwRnNyWGRYWWdKY1phZGY3c3FYbmVtejdIYVZVSm1KZVRBTW5VdGh2Wk5rcDhzSlRwUDU5bjcydTdUUGVBMmtSdWg1dlhxSUNicGNMX1ZpWmk5aEZvS3lTVUNCSGVxelBmSFI3eHc?oc=5",
           "pub_date": "Tue, 29 Dec 2026 06:53:24 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "126340-기타-bfca9c4c-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "서진시스템 22% 점프에 변압기·배터리까지 들썩… ESS 릴레이 시작 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xYmJEQ2ZkTGZmNUVzNVJQV3FmMlVOcktxRDdCaWpaanNSeVJFa05ua0tEMlhOZm5WekliQ1U1bzgwYmNoMUVkblNIQjBWcm9WaFZwTXA0ZXVVY1puTlpiel9hYXJRaUk1SXBmbGJQMkxERFU?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:01:05 GMT"
         }
       ],
       "source_count": 1,
@@ -20908,47 +20273,47 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "078600-기타-5569dab2-20261229",
+      "id": "078600-기타-d4aaef5e-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": true,
+      "is_mere_mention": false,
       "needs_review": false,
-      "headline": "[코스닥 기관] 알테오젠·에코프로 쓸어 담았다…안랩은 매도 1위 - 핀포인트뉴스",
+      "headline": "매달 커피 한 잔 값의 기적, 대주전자재료 1,050만 원 기부로 피어난 따뜻한 연말 - https://www.2news.co.kr/",
       "source_type": "news",
       "sources": [
         {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TV0xWV2VZejdEQzJKRUJBMDQ2Y3BDV096X3dzM1RSMXE5VnpFeHdtS3BFbUtPZExzMEVwRU5ISlJ4c0RkaGdscjNtUmk4SHBwNkZSbkUwSGJ1dWxEc1l2TXdEZ2ZiVDA4NFFZRkRCNm4wVm8?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 06:55:24 GMT"
+          "press": "https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QaHJuY3JYOFJqaHNUMWVqa2ZlNFd3eDRBTHhnWk1ZU1pnVnFSY1RUdmpLdFRXcmFwS3RxMzRkRi0taVlEdlBpNUFOS1ZtT25qZ1hBZTIwd2hyVE9RbFVySk9BaG1fV1d2?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:32:37 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     },
     {
-      "id": "078600-기타-872915e6-20261230",
+      "id": "078600-기타-e55f1e27-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "삼성SDI 두 자릿수 상승…전고체배터리주 일제히 올라, LG에너지솔루션은 3%대 - CBC뉴스",
+      "headline": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터] - 한국경제",
       "source_type": "news",
       "sources": [
         {
-          "press": "CBC뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSlh5SFVKYVdVaGdwaFV0TWx5VnVjWUpmTmdUc0lzQXA1U09IY0MyZ1R4V21PMFp0SThGRUJONkpvSmdXc2NSRm9vOEo4N29Ub0hJbE1nTjNQd3QyMDl6OGc5YkxZcjBX?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 21:40:00 GMT"
+          "press": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QY21rQ2pMS2RFeXB1NElSM191Y0d2dzIwSzIxUFhCSTQxa0NDclpNNlctRFlpbmdHWlc2cjVDUE5CdnRhaDJiNjIxSzhBaUlSOVo4amRBWXdjdw?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 08:00:02 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -22135,6 +21500,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "389500-기타-d77d39d5-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "농협자산관리 경남지사·합천새남부농협, 농촌마을에 ‘희망동행’ - 인더스트리뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44ZFlxT0Y2SEczMUFhM2ZBRUNnZTZsXzBKcHBzYjZ4R3lhR2o2ZFJ1SG4yV0pISncyX3ZUZHEtX2pRUGtzLVBpNW1NQUYwNUJ2dlpGY2ZSYTg3dTFCZmlWOWwtZmpSaUpPeHRNMENqMDVEQQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 03:44:24 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "389500-기타-effbd83d-20261231",
       "category": "기타",
       "direction": "중립",
@@ -22179,6 +21566,72 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "389500-기타-719c1290-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "안양도시공사, 연말 ‘착한기부’…지역 상생 나눔 실천 - 인더스트리뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMRFlRT0JFWkhsZGZlX3lnUmxmOW12RjlVQVQ1a01kVWFiVml6djhCX0k1bVBDOXRPQkRxcVFhclhWTG9vQ2lDMG45T2F6eTFIQlV5bVFnbTdmWk5rM0M5YUhiemYxM0RlZHNLWVowb3VUQQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 11:03:31 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "389500-기타-d05eccfd-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "HUG, 위반건축물 양성화에 전세보증 문턱 낮춘다 - 인더스트리뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iR2NxeDhZZ042VEt0NWowc0JGZGhHaHRtR1BEenVoenA2Wm1xb201UHhhcDBOSFIwVjVyUkMwNlVYZEdZRUJIQzN0Uk9ZeXhTMm5JRFVtaC03aGg0bF92WlhzQkNRT0JhUjBhYWJYQ2RBdw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 03:46:14 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "389500-기타-78bd787a-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "인천 청소년들, G20 정상회의 유치 ‘글로벌 홍보대사’로 나선다 - 인더스트리뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oU0VsMXlYWG1rR1RzQzl2Um1XdVFwMk9zdlZnb1JZMWZlZl9XenJuTnowcDlxNVJxMW9GSTlqZXFLaVVudkhiRzlxNHpCX3hmYzc1TVp3M2RjUFVyZ0F5U0JKc3hwclB3WUxtVXpJekZ3Zw?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 14:07:50 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "389500-기타-2cb317d2-20261229",
       "category": "기타",
       "direction": "중립",
@@ -22201,94 +21654,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 2,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "389500-기타-86a23c30-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "크래프톤 정글, 2027년 상반기 교육생 모집 시작 - 인더스트리뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "인더스트리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BMUNkTTdZWWFsM1puODM0Znc1dTdyQVNiYkFDU0xYSUR1QXFlTUhjNjNwSmpkdHNoRkxRTmxhMGF0MTBMNnNQUDVTLThrNlY4Qm1jZFVHQWNCZ2Y4bm9kd0w0RFNIRlU5d3VPNHdyNkN4dw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 01:54:38 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "389500-기타-c89153dc-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "삼양그룹, 공동모금회에 연말 성금 3억원 기탁…26년째 희망나눔캠페인 참여 - 인더스트리뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "인더스트리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10QTROb0NiWno0QVlWdF9sSkhpOU8tMVZCd0tqQVo5THhYaXpSdTRGbWJjcS1EdmtSMDk1V2FuRmVDUVpRZFMtZzVibkF0Smg4VUZHQTR1Zl9GOTQ0Ri04NFdPd0lwZXkzem9La2Q1N2ZTZw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:12:07 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "389500-기타-c06c3a96-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "한국앤컴퍼니그룹, 연말 성금 9억원 기탁…24년간 누적 173억원 - 인더스트리뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "인더스트리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pNmQySVRJSFVPNHZkZ2w1cDFNQkljRXNjdVVpNWN4UmNKM0tha25hNHdyNXRZemJvcFZDOFVkQ2stSlRwbDFfMnlvRmN0MjFBYWhJYnJlTnd0NHhuMUpwdWV2RDlFWHJuaGdjTjNwZ256Zw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 05:08:52 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "389500-기타-7569eaae-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "신용보증기금, 대구 취약계층에 연탄 6000장 기부 - 인더스트리뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "인더스트리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBZzhfWkw4cmxWV1JUQkxoZ1NHWU5FcE5RX1VQYTgxSml5Q3JUSVlJVVNZakVIRTJDdTBkdmZCYl9TWTl5R3pXeTJtRWF4RnVlOUJVZmhqeFBGc05ndjB5U190N2FYNXBiTkhjMnkwcUxfUQ?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 06:30:34 GMT"
-        }
-      ],
-      "source_count": 1,
       "first_seen": "2026-12-29",
       "last_updated": "2026-12-31",
       "stale": false
@@ -22974,9 +22339,46 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "부산파이낸셜뉴스",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YTlFHVjFBczZIZGtkRUo1ejVyNUczbzN3NnFMOFBQTWtxWEthR2VoSHE1enpsUWhGQmpWWGd5WDRLU0wxMktjenVRWVZ3OHM2cHVDbjR0dEdUeDg?oc=5",
           "pub_date": "Thu, 31 Dec 2026 11:06:00 GMT"
+        },
+        {
+          "press": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fajlGdTU1TVpLQzdaNzJmMm1OYmcyamlUS1pkVWhFRzhmRmhvYUlQeHVxUktYSXF6ekhiUmVxTHpIQWpsRU5CTDBYaTNjbENMX01QQ3Bubl96emVrcmJjd0hDc1A?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:18:23 GMT"
         }
       ],
-      "source_count": 16,
+      "source_count": 17,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "352820-기타-b6ae801a-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정 - 매일경제 마켓",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pNlVxcUJNVUFYSzRGWjIxUDhaX2tna1BHWkwtdHdkU3U3elNyeGlRcFFKYmtubmJ6aEpIV3ptWlpOQUpwTVd0TWpOTnZOQnpxdGc?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 02:21:15 GMT"
+        },
+        {
+          "press": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YSkFrUEd1djlwem9IaGZVS3dLTzgycWxCa0pISXgybmRtazE4djg2dVlFZzlhUDdBbDBXeWpBaUpKRDhkc2xpX0luREt5enNBZVE?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:25:37 GMT"
+        },
+        {
+          "press": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IT2g0NllZY2YxMDI1RFBMazdNdUlqVklEVUt2T3lISlZ4Y3V0Qy1SVjY0UGkwZXdhSVFrdFdTOVlaR0p2Nm1sS3M2blN1QzV0SkE?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 02:21:15 GMT"
+        }
+      ],
+      "source_count": 3,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -23021,9 +22423,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "연합뉴스",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sSjBpdnVua1ItR3dlNGtSN0dja2hEbjR4MDZQT0pBdG91VlFwRi12a1lfSGpjd1p3RWc4Qk9TWmVDOXhMaE11dW9VVldtQ29nT0tWQkFYdTNrNFNYSGhpY9IBYEFVX3lxTE5sSjBpdnVua1ItR3dlNGtSN0dja2hEbjR4MDZQT0pBdG91VlFwRi12a1lfSGpjd1p3RWc4Qk9TWmVDOXhMaE11dW9VVldtQ29nT0tWQkFYdTNrNFNYSGhpYw?oc=5",
           "pub_date": "Thu, 31 Dec 2026 06:25:37 GMT"
+        },
+        {
+          "press": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTbFhNZEl5T1ppLWllYllxVTlKTFRFM2hib3ZUNDl3M3BiUUtMQ05tVGxhczZ6Ym5YM011RWt4QTRqWThSdVJQSXpJWExsRk9xOXF6bTlVQlowZw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 07:18:16 GMT"
         }
       ],
-      "source_count": 6,
+      "source_count": 7,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -23043,6 +22450,28 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "알티케이뉴스",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSV9wQU15ZHpYdHBHRU1hWlB4Z1Zldkh2MHdwR1ZfVmNqbzJGbUhwRWFuNDVoeng2UkVoQnF1WW1xWjhUX1R1TUlpUWtnSnNfME9BTlc2V0dJOExyVVRQRzhTbDBUUU9UdHpvQQ?oc=5",
           "pub_date": "Thu, 31 Dec 2026 06:36:17 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "352820-기타-eafb55de-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "하이브, ‘백상예술대상’ 가져갈까 - 스포츠경향",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HQlhabUozeHIweDFtUzVWN3F2NGRTaHcydlhYbVNMQWpyZ0V3X1dtYTdwdENnM2RObXpicVJmcFRiamVfUGJTank3UnBGRkM0ck1nWkMxemgyRFE2clHSAWNBVV95cUxNT0cwRTAwcU5iQ050X3pBOWFWNHVYdXMwSGNnSm9iaVczSzdzbDVDTVNac1pYMTZwZzJ2U0o1VlFETm1RcVlvV1k4NWMteXZJbmJjdWZrR1NqNjB1Qm5tSDdWTE0?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 03:18:00 GMT"
         }
       ],
       "source_count": 1,
@@ -23109,50 +22538,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "테넌트뉴스",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44T0JzX1h0eWFnQzM1WGlmUFI3M1NibzA4X1lBaVhfc2tJcHJrVzFPS3Bva2ZoRnByT2RmZHc3d3ZqSHNlWTd1VFBrb2s?oc=5",
           "pub_date": "Thu, 31 Dec 2026 15:07:36 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "352820-기타-bd08c6a2-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "BTS 소속사 하이브, '백상'·'골든디스크' 주관사까지 품나 - 데일리안",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "데일리안",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa0Z2X1JBYUlFQnpBYW0yZnFVdk1QcDFteFZfcVlQQ0FmdkhZVElrTVh2X3J3NnBfOTl3ZktYbXBLVWxrbXFvZGxhVEZMRFVuQTdvbTRYRS1lUkxvVnhDcjkyaUdFeE9CeU5ZbW1wV2E2M1hQWlJQeXh4ZzFDXzVhRk9jdjBmeW5hZHB3TURYQV9vWmJuUnlHbU5jZlhQeHd1UVVRZkw5QjF3b29NYTI4dkMxSHdfeFdHc1lsVXFERHgyeUJPa2QtQXBSTjVwb3pDSEpFLTlpMk55bEUyMk0xeU8wblhpRlItUkUwQzdrRjc5RnFyamJOVHVTRWJpVnhZQVE?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 14:49:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "352820-기타-9025a50b-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "돈 준 곳 묻자 “하이브”···태그PR 창업자, 돌연 증언 스톱 [가요판] - 스포츠경향",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0bGJVS3FDU0t6aHJaNHJ0UFRKV1YtaTJVVnUxdXRwcDlGQVRtUkVITTd4ckNvQlMyQ185anNxY1JyTGt6VEZTUnlXNHBYM3VPaElVNjF3TTYwNjJGUWfSAWNBVV95cUxQTS12VTcySTFYZEtHcGVyNnh2aVBrdi1uaXV3RHRFNE45WHY1N0J2c09YT2VldG1fZzVtQUFCT2luWTc1VkpLa0hOSjhqVk1MdVlXQjNSc2RjTnd2endKM01vSkU?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 07:44:00 GMT"
         }
       ],
       "source_count": 1,
@@ -24150,6 +23535,73 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "넷마블": [
     {
+      "id": "251270-기타-48a58b9d-20261222",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "넷마블 ‘일곱 개의 대죄: Origin’, 30일 대규모 콘텐츠 개편 - 이뉴스투데이",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "이뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vamYtRHQ0dl94T1BvWlIyaDhhYWRjcWFkbVBZVUw1QVlySXowRTdWVkRsd082X2NtSXB4dHZkV3lveUlMOVNwUFZ2dk9UVXByVUhzY0F1ci01SlE4bDNxOTN4YjVhZ2wtUG5SaVZpVVbSAXRBVV95cUxOcFhzdGVGSTFXWUEyZkN0OUJZRm9NYXhSQlFqMFI2YWZGemZmekJPOGl5cHlyeDFmZGduQmNWMTAwRG9yOFBsenl0UlE2UVhiTVlHSE54MXVUbDhuMTRhLUpkVU9tbDlhenRFS20wUUZpbVNBdw?oc=5",
+          "pub_date": "Tue, 22 Dec 2026 07:43:11 GMT"
+        },
+        {
+          "press": "전국뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nazNRQWNjR0lFR2ZnTDdtLXpwYXN4UU5UeUFHV3hWZzFjZEF1Ym53eU5fODlDUFY0MUxjQ1dlanlMcVRBRnVjd2FaZ3RCc05HNi12WnhyWWVKUU9ubTJjcnFMSEJjOUNzcXdRd281NUg?oc=5",
+          "pub_date": "Thu, 24 Dec 2026 05:24:49 GMT"
+        },
+        {
+          "press": "데일리환경",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkMFlyRVRNQUQwZWVSZDFmeWZpZmRPdjl5cW1VWk8xd1E1cWNzZUlvWURwRURVYnlIVllnd3FXa1JGaHE2YllfQ3E1cXM4WkdzOTdsWTVNdUozLXRIRFdJUnUxNA?oc=5",
+          "pub_date": "Thu, 24 Dec 2026 05:20:12 GMT"
+        },
+        {
+          "press": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DbGh3TjNpYnV5MUl4ZUNqMzdxRldmcWd6MDdnZnpGNzVZQ3NDa3BmWFJ3cjBvWGV2TWs1eHNuZzVlOWVzUGpZdmhoSkdkaE1hSkZzSGhYbnZRMWVscDE5WXhpemZCaS0wLVQxQk1n?oc=5",
+          "pub_date": "Thu, 24 Dec 2026 07:07:02 GMT"
+        },
+        {
+          "press": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMWlEN3plYTdNaVdNUzhjMTl5OHRsX25uWnJOTUc5M2tDNnpKdmJ2LS04TGZLRHZTSFZvNjFZakduenFzNjZuY0FMOGxlb2tNdkRnTHNBUW16UjNTMkx4RS0wcHNRWTJKOVAtcUVR?oc=5",
+          "pub_date": "Thu, 24 Dec 2026 03:50:51 GMT"
+        },
+        {
+          "press": "서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mYjRESU45ZXREbnJTRGc1a0hOUXZDTFFEUTZwUWppdDBpZW54eTVkM1VmUGU5eEFVUDdkOTZCTEZTRFNVNFM1WFUxdTBENEhtNjlnQnZydDUyR3R3S3JYLUhtUEs?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:12:58 GMT"
+        },
+        {
+          "press": "더페어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zeXdDY09IYnVwc1BoQkU1Smp6a0wtYm92Zm05RU5XQ1BDSFlwQkNEbUtpeHJjc1k4UWtsaS1lUFZRMkE0WS1lUTFRMmRnVDQwR18tdy1GNjZZQWpPbFkwZnlJZnRWdmtmNWxaU25ocDjSAXRBVV95cUxQVkVITXVnQXlLOFJYNEVWVG9Oa0ZOY0JORmhVU1JKR0ZWc0YtLVVHUC1rYV8tSzlyeEdSYVQ1Q2JMUzM0ajdtdFRhMklRVnFVbFNoYnVhUEQzNE9vd3pyWndpSUVuVzQ5SlRfLS1DOUpnRlU4NQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:09:10 GMT"
+        },
+        {
+          "press": "케이벤치",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54XzJOMlNwaGlxa1BqME15Z0tYTUNjME5zb0pEcjVLLTBEUzUzdGRXQldjVncwTFdLQ0plZHBTZTRRT0FHbDJDbw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:44:18 GMT"
+        },
+        {
+          "press": "시민일보",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CWkRyMXlXNGdjZ0NQTHY3UVNUczRiNXZuYUxxV1JNTGNYU2pOcU9Yb3hueUVmWXV0dGYtTjVmWlRoLTRWbWI1MXR1cTdfeVhGLXh0dzNvNGwwX3F1dEtGdzczLU5oVHRJNC1DTEFCMEcyd9IBbEFVX3lxTE53NzlhaTU3dnA0NXAxcXU2TVUyc1lpeFZsSlA2TV9XMWk0bGJUUTZ4Qjh1NXQ1MGo5QUNvMEs0eXNPQ25VR2R4UFJPSHE1aHN1ZC1Tak1nMDl3UXpWeENYODNHWVdfd3dWTkFrSg?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 12:02:24 GMT"
+        },
+        {
+          "press": "뉴스아이이에스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqZGpSb2gtVXk1b1g0MFJJMUN2U3M3dF9jcmFLNlFsTHlmRDBwZVJ5T01iUEpQUG0yTElRM3FoempDV3NaMXVBVmxzY0lsVzFmN2pVTjlLZk9hb0xOaGN2YnEyb29PczVQR1FNQTlR0gFyQVVfeXFMTkc4T2toUi1IME90Q0Jfa1ZzTU9PeG9GTTZaODNpUGlsbVV3MzZNMWNFbW9jQkNUQTJsWHV1QlctTVpFM0UyLUFxNy1nUWlOSVdBSlFvSnoxX2E3MmpXaWw1SnFQRjV0ajVFdDVoN1RVcnJn?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 15:46:22 GMT"
+        }
+      ],
+      "source_count": 10,
+      "first_seen": "2026-12-22",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "251270-기타-c44fa0de-20261223",
       "category": "기타",
       "direction": "중립",
@@ -24329,28 +23781,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 3,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "251270-기타-63104b7a-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "넷마블, ''어설트 모드' 멜리오다스' 추가…연말연시 대규모 업데이트 - 국제뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "국제뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1raHJzU0hOSlpZQ19kS3lScE5TOUIwUlFNd3JQc0dkYVJLLXhxZDJvTG1ybGRjdlZfZjNYcHJaZ3VnY1FCYmNyUENoMHh1OHphOFE0cWthTkxJZzRBX2E4eUhvczBjNmV0d1JMOW5R?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:21:40 GMT"
-        }
-      ],
-      "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -25271,9 +24701,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "이데일리",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHNmbHQ4UVpuWEpDMHdKdTgwamlCT3JydFl2bVBQcGdaVjRJRkVIQ2FkeDhkOUx5Y1g0V2k4OVEyZGVBVWRqTlBIUHd3UzlMR2xhTWJOOThPaVdJR2wyczVacVNGM0RpLXV2YlcxVTNLTFlEMHVCOGxHSVhTSHQ3ZQ?oc=5",
           "pub_date": "Wed, 30 Dec 2026 09:36:49 GMT"
+        },
+        {
+          "press": "미래경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ydzhnZ0poeEdZc19ISV85bnFydWZ6UGNfTUlQMjdqSFdQbDY5TXJqTTBuUUwtUEF5emMwUVgyQUZ2TldfY1ZNVHF5ZG9rQ0xPcERNYVh6WTBlcndlYXBHTWVWU2I2Y3ZmV3J3cQ?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 10:56:59 GMT"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "first_seen": "2026-12-30",
       "last_updated": "2027-01-01",
       "stale": false
@@ -26063,25 +25498,25 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "462350-기타-ad59d75a-20261229",
+      "id": "462350-기타-e944230d-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "페리지에어로, 한화에어로에 우주 발사체 엔진 공급 - 디일렉",
+      "headline": "공영민 고흥군수, 새해 첫 행보 ‘우주산업 현장’…국가산단 연내 보상 착수 - 지이코노미",
       "source_type": "news",
       "sources": [
         {
-          "press": "디일렉",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ONldMUkEtRVg1OEx3YU1ZUGp2UHlCU09vOHRjTndMZmxlQjBVVjRoOFNLdU5SM1FYd1c0alFjTFFMMlFYd0N2clJuaG9FT28yakVEVHppNFMtNkdXZE1CRTAybTRmQQ?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 05:29:05 GMT"
+          "press": "지이코노미",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FMUJxbnRONXZCZG1tNy14RFVhd1RPRTI0TEYwVkNpLTl0cEFHekswNHRfaUhSZ0c2VUlQcFFZYV9VMWgwT0VfUDN2VXRmX3A0VXZqZ2FrZjFPbkdBUXJrSU92cFQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 07:42:03 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -26123,9 +25558,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "경제타임스",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54eXBvQl9tSGl3RmQzVUphWktfRS1lZWZzcVVxRzFEU2I2VUF3OE5nbVJTR0RtQjZRVFY4RndILVlpZkhoaENpZDd4MUlPcWtVU2xV?oc=5",
           "pub_date": "Thu, 31 Dec 2026 01:16:49 GMT"
+        },
+        {
+          "press": "경제타임스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IOWt5YUhkZmhGSXVhb3FsN1FtczBqRVVZU0hqbnF6NXRNRjJ0blFpMkhkNXVWTUtZNzZmREEwLWt3MmQ2RVRHMTVHTEtBWTRfNUxRejhkSFQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:16:49 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -27168,9 +26608,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "경제타임스",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54eXBvQl9tSGl3RmQzVUphWktfRS1lZWZzcVVxRzFEU2I2VUF3OE5nbVJTR0RtQjZRVFY4RndILVlpZkhoaENpZDd4MUlPcWtVU2xV?oc=5",
           "pub_date": "Thu, 31 Dec 2026 01:16:49 GMT"
+        },
+        {
+          "press": "경제타임스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IOWt5YUhkZmhGSXVhb3FsN1FtczBqRVVZU0hqbnF6NXRNRjJ0blFpMkhkNXVWTUtZNzZmREEwLWt3MmQ2RVRHMTVHTEtBWTRfNUxRejhkSFQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:16:49 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -27784,6 +27229,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "100840-기타-4103e058-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "LG전자, CES서 통합 전장 솔루션 공개...AI로 인포·주행기능 연결 - 뉴스락",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "뉴스락",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jUEo3cWVNVEx5eGN6THhhTDhxME9zaEVWV2hJLXR6RzlRNEt1SGZscmdrTmMxWjdyWmM1Mmhnb2lwb3VNXzBUVl9jeEMtdHIwZThCSE5TR3cwT3ZTRFFoTnd6a3VFZndHV0lzUjh3?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:00:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "100840-기타-98c76d21-20261230",
       "category": "기타",
       "direction": "긍정",
@@ -27876,48 +27343,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 4,
       "first_seen": "2026-12-01",
-      "last_updated": "2026-12-30",
-      "stale": false
-    },
-    {
-      "id": "100840-실적-3de07bbf-20261228",
-      "category": "실적",
-      "direction": "긍정",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "SNT에너지, 1173억원 규모 LNG 복합 발전설비 공급계약 체결 - 디지털투데이",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "디지털투데이",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wX3I2TDhzU3o0V1ZEMF9ieFVhQkJtQ0I2Zzk5RFlPNnR5TFJzaEpGQzlFNHlpRDk0a21Udm5FdXJBYjRueHFrSW5HYXJyVk5xTTlYVzIyaUpEZ0VfWW9KeTRQVFU0VWFUcXV5MFB6TnRwQnhiUE1RSjRTQQ?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 00:02:01 GMT"
-        },
-        {
-          "press": "CBC뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QaE9ENS1pMnF1LUJPT0xxOHByLUYwQXgzTDRMX1R3aGlkT016X2NaUjN5ZUwwRTFfbTZfYnN1SmRSR3h0amRtU0hlQlhWcm1fMlE5U1F1a1ZuMjBHakI5enpUVkx3bGhY?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 00:13:10 GMT"
-        },
-        {
-          "press": "톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94VGNRMmtxQ3JLeGYyMDBxWWp3Ql9BTDVIdHZoZnZmTDdIUFJOcmwwR3pKQWtuY2JKaDFQOTFrWnF5Vjk4TXRnMkFSYzliQmVTVXMyV05KU2ZhSDVWMjV0eHI1SGlkLWVRWnNldG8wcEI1UQ?oc=5",
-          "pub_date": "Sun, 27 Dec 2026 23:56:15 GMT"
-        },
-        {
-          "press": "데이터투자",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XdzFtRzh5U3lVYzFWT2JrbnYyMm1ZY1JjUHdLQ1NYRFZOeGxmdDNhcks0UXNEbks3aGhmQThCeEh3RXlPMllJdXQxU3BhN2Z4bjM4WUdpMGtFbGlMZUtEckp2aDhHR0hxTXU2Q2gtTlhYdw?oc=5",
-          "pub_date": "Sun, 27 Dec 2026 23:53:29 GMT"
-        },
-        {
-          "press": "파이낸스투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UTUJxS1NpYnZjWjZZT0VZYkVsdGhmMWwzeEx2ckx4YTNDdy1ETk42VFd1dktkWFF4Q3UtdUFVTlY2TlNxXzc2blJDWDZDOFItSGdKTFVXcUtWam9Na1ZnS2Q5YjQxd2xTQWpLcw?oc=5",
-          "pub_date": "Sun, 27 Dec 2026 23:56:06 GMT"
-        }
-      ],
-      "source_count": 5,
-      "first_seen": "2026-12-28",
       "last_updated": "2026-12-30",
       "stale": false
     }
@@ -28187,6 +27612,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "372320-기타-935dc095-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[Pharma Report] 국산 CAR-T 치료제 ‘림카토’ 첫 건강보험 적용 환자 투여 外 - 헬스코리아뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "헬스코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QdFhaZDVRZk1IWG9YMmgzc243ZDFJNElBWDJVcW1BNFFrUUtYTUR0aTROa18xTi1xeHJMTkJfX2ZidFRETGFkTnBtV2huVkJHZnVxSDdWVGsteXNiTXNsM25Kanc3ejg?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:49:22 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "372320-기타-748b0ea0-20270101",
       "category": "기타",
       "direction": "중립",
@@ -28231,132 +27678,25 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "372320-실적-28e3c1af-20261230",
-      "category": "실적",
-      "direction": "중립",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "큐로셀 림카토, 건강보험 급여 후 첫 상업 환자 투여 - 약사공론",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "약사공론",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NMjExQXhhTVVabnhDUV9LWWxuQ29uY25fdGJVVWQxOHM0V25GMnE3VnBIcnV2X1J2VnpWNTduYTJEX2FxbjRpUDUzYmZWRGJHYUtKZHJfTndyYjZWaXJOODBSWk1vTFhVbzNhRg?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 03:23:40 GMT"
-        },
-        {
-          "press": "데일리메디",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ad1dPV3kxcVhINGhBWkw4TDJJaHNrczhsR0VXT3R4YzVXX2VWWTk0OEZZMmtUVnRKRVJtckFGVWVXbVZEbzRYeVUwV3JoMG8wbkp0WHlVTFZhOE9ieFp6RzRQRlJQSUls?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 04:06:00 GMT"
-        },
-        {
-          "press": "메디포뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uVDQwUTF1QlJYb2pmTFhoOVJzUFg1ZDZLVmFSNE92YVV4ZnBMSmdIbkhtVkVWRndtam5RTGVVdkU4cWZvZTJpRmFsdk5Da1o3Tm95X2w2RVVtdE4wV2l2LTYxWHg?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 01:13:29 GMT"
-        },
-        {
-          "press": "메디컬투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UOG04N1o2Mlpmelp4NUZOUm5yUjBlLU9lalE3Wmh5Ylg4VGloN01RUmI2bGE4QkxMbWxpcEtkV3RRb2J5OFgtOTEwd3lQZG5JWHBQdUV6RF9GUEFqT2oxZjB2WEtDVWpybXlHTg?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 01:07:00 GMT"
-        },
-        {
-          "press": "www.ebn.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyZUxJTlJ4WnM3YWpxTk5QZ2FpYnphUV9iX0ZYY295dEVMOTZIWHhoa0VRdUxRNE1uc25EOUNnclJwNmFvX0NUTEZTRU5td3hrUzFIRzh0Q09LTmNaakU1SG5TTXlQQmZh?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 02:16:16 GMT"
-        },
-        {
-          "press": "뉴스토마토",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vYjZTNHlORzR3b0xVU0JaY19jRkM3cnVHQXpseEFUUFItdDZHcEo3YjNFLVBVaWNxWFdfVkU4R3RxdWIwcnpwYklMbGNOVTlvQkxpT3VqSndSLUxaRkEyTg?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 01:06:22 GMT"
-        },
-        {
-          "press": "중소기업신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYWGZ6SVZfdjlncTlYWWdTT0czN0hMOTFyTFlpbjBZQkRyVk4wT0gwVGhjV2FOWnRNVjhPeGh5ZzdQN2cwOTJMTWtYWGRVbWpPUlRTSzNFX3l0bUs1T3lVczg0X3RhekRfWjloNg?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 04:27:15 GMT"
-        },
-        {
-          "press": "비즈월드",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aaXJzbGctTzB5eVhrMVIxX01hVXdpbTVlUmRTbmg5ZlYyTEoteXhqcnoyLThFSUNHQ25pZG1WOWpwWkg1SmhMOVV4clZGWmtEYjlSNkJZdUFYdXdBbFp1OUp1OGtsYVJ6YzEw?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 02:48:00 GMT"
-        },
-        {
-          "press": "아주경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tdnFtT3JKcWt1aHlTY05keGk4Qzg2UldQdmtuYS15aTdhb2hHV1V2OG12LVNSUHpvcE1VM092SFFjNmVaNkNIUi1fRmtNcmhIS1AyLWl0OEZOUQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 04:28:06 GMT"
-        },
-        {
-          "press": "FETV",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MUHhtb3NQTTBJOGhzMmVwalcxMjFtMjBpYkYzdnIzRHNkT0J1NFgteE5pWFVjZGZiN2VvUGFFM2xEdTZPeGdzZTkxM1pTTTNyQk04a3hrWTJoRWRMSjlmZWo1Wk9abWUz?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:08:13 GMT"
-        },
-        {
-          "press": "PRESS9",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TR2hmTkRDZEdISlp3Rk5YajhXVTQ5bno3Vmw3Vzh5blRBbG9mLWVHV2tLd192bDlIbFN6MGFnOUJIQXktN2xSYnNIOGdhNHVIdVYzTi1xTTY5ZWpIXzFPUEFuN3o2dw?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:09:31 GMT"
-        },
-        {
-          "press": "한국아이닷컴",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTR0R6NlJmeGhxalNWN0g0dFMtQUI5VTZ3LXdNa2FlanNnZThuWHh0MHpkam5ZdnIxc2FXcEtQUm0wenZwbGo5TXVfLWF3MlpJcldkNDlQOXpLYVRHeTlvUTB4cDRBYjNOQzhmWDkxY9IBb0FVX3lxTFBTR0R6NlJmeGhxalNWN0g0dFMtQUI5VTZ3LXdNa2FlanNnZThuWHh0MHpkam5ZdnIxc2FXcEtQUm0wenZwbGo5TXVfLWF3MlpJcldkNDlQOXpLYVRHeTlvUTB4cDRBYjNOQzhmWDkxYw?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 03:08:43 GMT"
-        },
-        {
-          "press": "비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MTENhY3FQZE5nb2ZiTmk3N1BLdk9DZ2poSnNScC1aT3htZnZVQ1hHUlhyUzdKVm8xOGlWYXVxY3pLQmp4eGt4Z0hHdFBKbC1vR2F4RzZpTE9FMEVqWWxGTFQ1SllkNndtdnVVaE1QUmdwczRhdnFyMVV5SWg?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:27:27 GMT"
-        },
-        {
-          "press": "아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yODZudHF5aVh2eDAyMGVLbTlhQ0tfQ3FHVUhoaFJLYUFMU0xZdlBJRGVaSzhibEJDVnJRQUlxVTBINmRTUTlZQzlqdnFFNDlHMDRXR0dwZWVUVi1TTHJVcQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:15:00 GMT"
-        },
-        {
-          "press": "이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52Q3FPeURfeTJaTEkyUTRvTWgzOUYzaFQzeEZwSkhHV3ktU2lqblZmNUNSUEU2eDVtbDV1ekRjYlNrekJZTloxRmpHUzdDM1BfcTVLWQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 05:41:00 GMT"
-        },
-        {
-          "press": "중소기업신문",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWVZUOVQzZjB3b1ZjWE9qQk81Q2NfTU05OTNRcEJRS3lOXzVYT0pJWllVVnZET3ZlX1FPUHVsMEhXRjUxX0FZdERhbThGVjZEQU0xdUhVV3h1RnczTjdIMElYRDYzUzIxOFhmbWt3?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 04:27:15 GMT"
-        },
-        {
-          "press": "마이데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kTWtJNkw3TkROeVIyRmlVUGo2VkdxeVJrYnZjMlFZNWt1bm4wMlZraGRtdVNnN2NiZGU3Q3NFV29hREVMMUFmTTBfMEdCQ0ZVSmtaaGVDN2hHRzk2V0hWNnRmSGk5QQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 08:48:39 GMT"
-        },
-        {
-          "press": "포인트데일리",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSl9RYXVlQWtydmlOYkdsM3UtRkRJSXBzaVFabjNjaGtfVFJoV0tSTUQ0MHVKdnRzY0tJMWRTNVFTMG0xbkVXM2diR1ZBN2k4ZnYxTWExQ0dyeXljb3VlT0ptWDBuZ0doLV8wQUdTUnPSAXRBVV95cUxOQ2JhVmFFbE5PT2xfMld4YUJjM2tHYWNFM3ROVDBDRlF3M2hSV3lJWEhGMEhWa0lJcVoyMks2SF8xUEhIVTl0b2hoWkN4WTJHSk0wUXVaWDFoa1Ixel9wMW56NUc0cEN2bEpMdi1XTTZ5UWdpag?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 07:26:29 GMT"
-        }
-      ],
-      "source_count": 18,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "372320-기타-8258f995-20261230",
+      "id": "372320-기타-633c3bc1-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": false,
       "needs_review": false,
-      "headline": "큐로셀, '림카토' 상업 투여 개시…실사용 데이터 확보 논의 - 팜뉴스",
+      "headline": "\"건강보험 마지막 퍼즐 맞췄다\" 큐로셀 '림카토' 혈액학 권위지 Blood 게재 - 약업닷컴",
       "source_type": "news",
       "sources": [
         {
-          "press": "팜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4eEdEdDNCbmFfVG9XaXFfNWYySjZXb0hrNTRhb2toNmM0c3FBX1VHLWtsd3lxS0gxX3lXSVVEc25USkxFX3JIald2MHBpcEc4SFRYWEQ2N3k4T1AxZEVhLW4tWGxMS24xODc0aA?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:23:00 GMT"
+          "press": "약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNnI0OUZNWW15T2hOSUN1cHRGYUpFd2dSSTNEVHZ0QmpiT09RMGRBZ1JaM2hLeXVDSVFuejlMd2dMU05weFFBS1Vsb2RLLVRCOXlDLS02X0lZQXc4ZXZ1NVBFNWd4a2xYZ2xnd3lSSHREY09vZnFCc2Iyc3lOZnVGRVQzX2tuQkNZai1NSF9JUFRXOXhzV1REakx3R0RMMXBQallWaVQzTXBkNTU3Mk9GSFpYWS0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 04:08:28 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -28804,38 +28144,23 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "090430-기타-80f56b89-20261231",
+      "id": "090430-기타-00c64f3e-20261231",
       "category": "기타",
       "direction": "중립",
-      "confidence": "교차검증",
+      "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": false,
+      "is_mere_mention": true,
       "needs_review": false,
-      "headline": "아모레퍼시픽 라네즈, 새해 맞이 크림 스킨 캠페인 전개 - 신아일보",
+      "headline": "아모레 라네즈, K운세×뷰티 접목 ‘크림스킨’ 띄운다 - ER 이코노믹리뷰",
       "source_type": "news",
       "sources": [
         {
-          "press": "신아일보",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KUHAyWkg3NmFXejFtZTFYMG1mbS1zMjhrSGpYT1hRS1VXQnJHcHdqUjZqcTBXY1ZuY1NPQ3V5RE9NX2xQODJoNTRzQTdHTlgxMXBmLVpHamVERUV1b0liU2VGYXpxY1VONEhTaG4tRE0?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:08:05 GMT"
-        },
-        {
-          "press": "글로벌뉴스통신GNA",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTDQ2NGpuYWROWjU4T0lLSXVWYWstMzJ4UFZvRXVxQ0t2OTVUb09fckJ2U25NOGxwOFR5LUJ0V1hCZGd1TmZPNk0tMzdhRkhBVlRLb0hhTEU5NUd4bU9FWm5Jc19jZzhjN2IxaXZKNWp0S0Zw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 07:18:32 GMT"
-        },
-        {
-          "press": "데일리e뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CcXRUR0d4ZFJDeThPNTVnenZJZXg2QzBOUUhxbUNmQU81ZHZqcDZtTnYxb0ZBQjVmUEJhTmtLbFhCMjFEel9oUEJtNTlfS1RBZnBMczEyVlRCS2FIR05ZajFneFZtaTZWcWR3bmZxOA?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:07:00 GMT"
-        },
-        {
-          "press": "일요주간",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IME9NZTdMZGxUTFdBUGRxMUlyb3ZOcV9mZ0R1LWFPT3M4YWE1X09zX1g5SnRRNEFiWVZBRWVHYktmOUwwRlA1YlBDRU9SbndfS2ZHeTJGTWVCZjJsTThmVk03YllMTG5fNTBoaGtrcFYtRldtQ2pvNNIBckFVX3lxTFBYT2J3aGdPWTNXSUs3Mk53QVZ0ejVkZUFXLW13TlloaVN4VEFGdWp0Sm1GTDBEV0JFNm1ZaWN6My10VUhjT3U3dUpLWm9CUUxhLUNMcTFqakdYNnVfb25IcXBleGZud2x5djF4bWl1UjMxdw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:48:28 GMT"
+          "press": "ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95YnZLbGFfcDl6aU45UlpmUFU0R1ZWNFMtUVFqT2JZVkRzQ1BzclN2MXk1MGpfNXBtcGNfLUllUnVSTmtoVURyMVpURDc4eVpXazlpamRzOENyQWFfazlnbkl6X1AxWU1Pc2hIMg?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 00:26:58 GMT"
         }
       ],
-      "source_count": 4,
+      "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -28861,6 +28186,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "054450-기타-dedcce32-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "‘소부장 으뜸기업’ 7기 20곳 안팎 뽑는다 - 와우테일",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FRHNfWDA5bTR6d0FNQll1TEJJNmVmQTlKYVdyb0JqT1JXWWFUZmppdnpiLWxpSWZ5dS1HUWZVNVRxRXBSQkdPVjRsRG5oOU0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:06:10 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
       "last_updated": "2027-01-01",
       "stale": false
     },
@@ -28994,28 +28341,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 1,
       "first_seen": "2026-12-24",
       "last_updated": "2026-12-25",
-      "stale": false
-    },
-    {
-      "id": "054450-기타-c7c4119c-20261221",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "업데이트 한 번에 성능이 바뀐다…자율주행 테마, 구독료 모델에 꽂힌 시장 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hcVVMSUh5YkQzXzZFMGtjaTducXRMU1MwQWxHYzJleWJ3RlF4bC1WLU5aZnBtY1RROURUXzZLTmtqTk1VV0hoN3lEMG9pZC13czZIYWZETzhZSThsSGNYUTRUd2s1TXlLSXcyanVJMERPUEnSAXdBVV95cUxNTXhTOWs5dTRrMGtsUlN4SHVZMTFhdXdVQkFCeXkybmIyWFR5dFhBRHN3RFlVRFNVczd4cjJGYWY2eW1GMUtCak5pNlpVQi0yRHpmdXlXMExKcm1DM0tDQWlwZEtWZ2Rvdm1OZVBleGtlY2d4R3lpdw?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 06:13:01 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-21",
-      "last_updated": "2026-12-23",
       "stale": false
     }
   ],
@@ -29490,9 +28815,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "데일리인베스트",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3OERtWkhfQkx2aGd3T2ZkX1VXVnJlQmlxZTFiYXJtemFjakVMNktCM1JsVElYLVVhRDliaElwUUlsalBQZzVWejQySUlud1ZjZHZGNzhTanRzNktjRWZhSXFtY3lWbGVRMEFsa9IBb0FVX3lxTE93STg4Yl8xSFR0RkNRb19sZUl1ZE5ablhwazZ4REpXRGRSYzlJYjVYSXFqeEJuSFpxaEZVWE9hRl9vWkRKNm1sYkhUTWJxT3VJWllGeDBlZ2NHMkw5MUw4M1FSQTQ0aWZ0cjNTRzgyOA?oc=5",
           "pub_date": "Thu, 31 Dec 2026 04:20:44 GMT"
+        },
+        {
+          "press": "데일리인베스트",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15b3FrT05MLUtlX012eGM0aE9VNDNaZG5KaGg0RmtPSVFpeVRBcEx5TGtBdU8zMUlmT3lNVjc0Z1dVa0pZYWJnblkzaVdNRVRZblZOVkVxOFlFNlNGRm1McHNZSW1HejBkaDNr0gFvQVVfeXFMT3dJODhiXzFIVHRGQ1FvX2xlSXVkTlpuWHBrNnhESldEZFJjOUliNVhJcWp4Qm5IWnFoRlVYT2FGX29aREo2bWxiSFRNYnFPdUlaWUZ4MGVnY0cyTDkxTDgzUVJBNDRpZnRyM1NHODI4?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 04:20:44 GMT"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -30191,6 +29521,38 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "010120-기타-a4bf1037-20261229",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[특징주] LS ELECTRIC 장중 3%대 상승세 15만9000원 기록 - 재경일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xMEJ3WHR4bHJ5OFNQNzRpSlhWZkoyM09jY1hMYmNEN1E0V1hOWUcxMDFRUGhzRXBOM1ZKUjNmZ0tGZGYwamxPRTA4aw?oc=5",
+          "pub_date": "Tue, 29 Dec 2026 05:23:05 GMT"
+        },
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ZGFJU05tTVpncWNKS0VQRjE4QTkzUGM0UHhPV1hvYm16QTMyQlRNUlljM3pWR1FfMFJXUjFwY2p4LXcwWVlRQ1RaWQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:29:56 GMT"
+        },
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wLVA1TEk0WTVNbGdObjllNE1vTF94TEo5NmM0aTg4UkVXLTd5dVVkUDBtdGNXeWtON3MzOGxLMkFPOVpNaXRYSWJMaw?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 01:30:32 GMT"
+        }
+      ],
+      "source_count": 3,
+      "first_seen": "2026-12-29",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "010120-기타-09d7e0bd-20261230",
       "category": "기타",
       "direction": "중립",
@@ -30321,31 +29683,31 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
-    },
+    }
+  ],
+  "ISC": [
     {
-      "id": "010120-기타-00f63ac5-20261231",
+      "id": "095340-기타-0ced0c3e-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "올해 증시 막 내렸다…개미가 가장 많이 사고 판 종목은? - 데일리안",
+      "headline": "[오늘의 IR] 제일기획ㆍ아이티센글로벌ㆍ피엔티 등 - 서플 뉴스",
       "source_type": "news",
       "sources": [
         {
-          "press": "데일리안",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZXIxVVhXMm44RGdYVmRjc3FPREtfS0t6NUw1b01fSGQwb1BnTmpoQ0VnR3lQbGlfbUVLVUtKcm5vSjloUDlhOVROUF9zNXZmNVQzbXBCOWtuZS1XRm5uWVIyVTBaMEZrN1d0TGdjYXQ3ZWlBSTBjeUNubEl2NWpwNjhwcVNEWFh5aVYwMjZjQkRaSktsVTJwRzRjY2NZaVNpWi1WOTdsZzBxb0cyZ2hZUXp2Vjh2N1k1LW92b1NaVHBiWkstY3R6UERmcmRXZnpmdXFrNU14amxtd3JITkhwbEVxZ1B2RTZIUWlpcmFMUjlNS2ZPLXVBVWRjb0oxZ3hMUy1sZGZlbkNPbTFl?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 22:10:00 GMT"
+          "press": "서플 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wOTRvd0s1a0JGTWVKTHRyZFJHcTdrOVFWelpxMDdQalRyVTJLUV8wb3lTZFZidTRLZ3dRcWE2MEZhRjU1OHN2aGFQRnlpd1d0Z3g2QU1lM1czcW80?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:00:02 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-31",
+      "first_seen": "2027-01-01",
       "last_updated": "2027-01-01",
       "stale": false
-    }
-  ],
-  "ISC": [
+    },
     {
       "id": "095340-기타-d8fb5959-20261230",
       "category": "기타",
@@ -30507,28 +29869,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-26",
-      "last_updated": "2026-12-28",
-      "stale": false
-    },
-    {
-      "id": "095340-리스크-0393813b-20261227",
-      "category": "리스크",
-      "direction": "부정",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "\"산업변화를 진단하고 현장의 혁신을 이끈다\" 산업별 인적자원개발위원회, 제5기 도약 다짐 - 서울Pn",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWtTZHVYQ1JiTHppcmVVQVFCcXRCdVZ0SWJXT2stM0tzYldORU9vejg1TktLZWZaTW9HS191UFdSZW9RU1A3MTdjS3FYSUtTdkE2MFQ4UjBOSmxmNHdOenNqb2RudXZCYVlLdWlkZzU5eDI3SHpMdFJydmlXaFR0alJn?oc=5",
-          "pub_date": "Sat, 26 Dec 2026 07:58:27 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-27",
       "last_updated": "2026-12-28",
       "stale": false
     }
@@ -31291,9 +30631,54 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "글로벌경제신문",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUWZqQXBDc2RFRWNKbGJPcDYwTXl1NGFHaThkaW5YY1hLak5XSXJDMi00bU1yWjVrZzNLZllqb2dCVlFPd3NLVmRxZWE1WXpUdllqSDNBVmRhQkVlcGJXZktZSktpVjRFbTNlZtIBcEFVX3lxTFBIUWxxa1JDSUhHLV84cjRrUUxWTVF6eXE2UGl3S0tURldOekhYR2FTaEgwU2tRaGppZV96ODJxNkJ3ejh5WlEtMVNpbGVuNi1hNW8wYm1PZkhXTmRkdmk5a0tIZThRV0kxZHYzb1kwVG0?oc=5",
           "pub_date": "Thu, 31 Dec 2026 08:17:39 GMT"
+        },
+        {
+          "press": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TR3NBRU1MdVhBLWlnSGpjbDA3M0lMRm8zcVo1ZnFTWHU0OWtMLVBuT09kYjBiVklhelBZZ1JhTFFEa3czS2lQZnFydTR5ckZHd2JKRG1DVkROUQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:11:21 GMT"
+        },
+        {
+          "press": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWlZhSzVuTHBBLU40VWthZTNsWlc4WXpUNEJoV05qbmdCTl9KYm5tMy1HeFpLQTBJRjVJUkFZcEgtSTJXenVQQ1diY3B5dw?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 04:28:41 GMT"
+        },
+        {
+          "press": "S저널",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MVEdZM2dFeHotR1R5RTRRMkFZMHhkLW5PWjB3SzN5d2pTXzZWRkhVcWE2WE9acTR1bjJNVG5QcTQtbUhOMy13Tmk1LS15OUlkczlTczhoRFhIS2MtTzR0QjB1OUgzcU5aMlZ4Zk9n?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 13:59:45 GMT"
+        },
+        {
+          "press": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREM4LXplR29pV1ItLTkyWFpSUVhDMGFFSzBidGN5NUpUdmE4UDVDNHNkbTRfOXEwRzZKcWtFc0tEQWFNZ2lUNkZzSTlaeWVjU3dPRTFScmU5NlRTdWVNa3JpSFpIcHBlQ3plQm9ITUxYYVFPeXNfLU1SZks0Z0tGYw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:53:58 GMT"
+        },
+        {
+          "press": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oMG0tNklxbFJ3T2loZ19oT1RDaEJTbV9hWWJCWDFnRWF4VGhWTUxUZzk0Zko4YzFfb0ZnT3ViTGZxM0FCMmp1anRhV0k3Uk5oU0JSWjVtLWVVR0RG?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 02:18:00 GMT"
+        },
+        {
+          "press": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnNE1iM1hiVnQ5WV9RaUNNTEdkXzhrLUF2TVB4YXRMVUJ4OERhTnlXZkVZQ3p2eFliRnJsT1RBSGd2bHhQakhVQkV2c3U?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:10:17 GMT"
+        },
+        {
+          "press": "서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DUmZoUTg0b05MbDBqM3NHMFdYNTV4WlFkbHkzQW9VUXNqQzkta3VOeDY0cjcxUUExcHZUSHZfakFWNWtkcW1Sc2lUeE1ZSVhpVEhWejI5RFlBTC1qV0wtdG9lOHk?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:06:28 GMT"
+        },
+        {
+          "press": "뉴스포스트",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKMWxxbU9vNF82NDNEVV8xUlZjcUh0WVhQN05DSXRXR3dIb0IyUWdCeXNCaFNkeVBnQy11ZjFnZGdSMjExVXNrQzBOa3JlSFFWQktPXzVBYjE2dDBWVm1yUDdha2J2a2dDcmc?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:45:02 GMT"
+        },
+        {
+          "press": "백세시대",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RaVp1U3MtSzBpaTdUZG5NLTk1X3FVeTQ3SU1SaFV3dEFDN3RCSXVONW9ISlZSUzZwOWJmVW1DNXhZaDEtMVFMRUdKOUVCNWZBV29xdU1KcEVEb2VyajRVeHNMdFgwRzdBUjEw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 05:30:49 GMT"
         }
       ],
-      "source_count": 2,
+      "source_count": 11,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -31414,9 +30799,36 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "팝콘뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jenVCUFotMEdDQTAtcjNDaU84QkRhRkE3MUlvcnJJR3F0YWpneVgwVmo3QXJUcUlWaEJJaGw4b1k5VXNiaEdRdTBaRVVTOW11eGxGVG9scnpQaVlXMWtiUHdOU0VhR2pBaUJXWU9B0gFyQVVfeXFMTlRYZUJWbXlKb3Y2dE5zdTN5VFBndDA2NmpOUl93ZGc3bE1BTDQta0h1eDdtcDZfb3kxMk9QOEN2ajdTYlFBaTJFdXVxT29WZHJfQ0xVcUMtMnZlaUZMem9iSUFtZHhNUWZSNjVnQkczZVFB?oc=5",
           "pub_date": "Thu, 31 Dec 2026 07:22:26 GMT"
+        },
+        {
+          "press": "더구루",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVjFMLW1sMVlkYlk2Z1FhUWwzMUs1OF96dUhvTndpR0Y5b2hVNVcwaHZuNDhuYVFFT2tRd1RxYWtkeXBxaEdTZ2JHZW1IMEZCNjF5Z1VBZ1l0dkpkNmc?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 00:44:50 GMT"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "078340-기타-248d3380-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "벤처협회 지원받던 컴투스 송병준 의장, 협회장 돼 후배 창업가 양성 - 대한경제",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "대한경제",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ockM5SWNwVmhKaTJMWm96U2w4cHppdTd5N1owaTdMcmQ3TVpHY0kwZFF1MnNmb0RLak5rdElROVYyX29TN2kxNXpOeDlxLVgzdFpUbGRtQU5TOUlKSnVRVkNGRVZxZ2J0XzhqaGFHTEc3aDFK?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:53:41 GMT"
+        }
+      ],
+      "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -31498,28 +30910,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "테크수다",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ndEVyU19JbVVJaThpWlJjUGZteXVYM0h5U2Z0bG9OaVZJd3FDMEtpby1XY0t0Tjh1dnowNUVKVDRpZGo1c1FtR1Q1SFdPTGR3NVVYUWZocl9PTi1BUUw2dkxjTUVpbXhXWTRjME5qaTdWMFRkUEHSAXtBVV95cUxOWXZqQ0FNeFd1T2JIemtoRWNOdVZReUhNOUJMc1ZOT0tPbmZsS2JncnJjUXQ2OURSb0dmbUpXU3h6M2xDU3pDN3lfZkltT2luU3lXSnBnZzNSSGdKTF9wLTNFbWpjWHpWWEdhZkxJSjd0cUQxQ25PZ0hNY00?oc=5",
           "pub_date": "Thu, 31 Dec 2026 09:05:28 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "078340-기타-83359eac-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "컴투스, 서울대 창업 발표회 후원…송병준 의장이 엘에스랩스에 대상 수여 - 데일리팝",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "데일리팝",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhMzlmQ2d3RURybWtmS3hmLTJWaHNMbmszbG45bV9UTGdKd2daUzZJREd2VVEzOWJRTlFKc1pFX3ZTZEhXb2RLY3J1YU1Lc0JQdUZPQTE5YmpMUDE2ZHdlVmxrcEVRemVv?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 08:10:00 GMT"
         }
       ],
       "source_count": 1,
@@ -31923,6 +31313,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "455900-기타-b9bf9c62-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "레인보우로보틱스 주가 55% 상승…대기업 로봇 공개 기대 - 재경일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYWFHWnkzdTUxMDNGN1ZtdGYxZ1pJYV9LcjFCMDZUS1lKTUFNS3QxNUZrVkIxcUtuODYybnNWdWJIczFaZ0hMQWVaNA?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 01:22:52 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "455900-기타-6cdb7b4e-20261228",
       "category": "기타",
       "direction": "중립",
@@ -31982,28 +31394,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 4,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "455900-기타-13c9a532-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[연말특집] 로봇신문이 선정한 ‘2026년 국내 10대 로봇뉴스’ - 로봇신문",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "로봇신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yc285RWNOV2FsQWxxeG5hczR1dGpUc3JvQUNxVlNmdmF1bGtCc2h4X3RCZkFRazhjLWtUZHVOY3lHTWFPd29wYlhUaldheFFNb0F4ZE1zeWM4SU9fUDNXY19FNFVrVmFfRUdVZQ?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 15:17:08 GMT"
-        }
-      ],
-      "source_count": 1,
       "first_seen": "2026-12-29",
       "last_updated": "2026-12-31",
       "stale": false
@@ -32497,6 +31887,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "084370-기타-dedcce32-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "‘소부장 으뜸기업’ 7기 20곳 안팎 뽑는다 - 와우테일",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FRHNfWDA5bTR6d0FNQll1TEJJNmVmQTlKYVdyb0JqT1JXWWFUZmppdnpiLWxpSWZ5dS1HUWZVNVRxRXBSQkdPVjRsRG5oOU0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:06:10 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "084370-기타-0718eb40-20261229",
       "category": "기타",
       "direction": "중립",
@@ -32538,28 +31950,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 1,
       "first_seen": "2026-12-30",
       "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "084370-기타-4a8ee4a4-20261228",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[코스닥 기관] 로보티즈·레인보우로보틱스 폭풍 매수…로봇주에 베팅 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zeVlsWjhSUDB1OEktU0ZnSEFxcm54N01XLVpfZTNwaWJuNEw3UWxfVmlaZ2JvYkpIdnFHeVJ0UjFXajMxMFNSUGRHLTQ4U0ZyVVdxXzZGemUzOHBHRURLelBHUmcwSkI2ZDBwLTJ6SmNhY0E?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 07:06:18 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-28",
-      "last_updated": "2026-12-30",
       "stale": false
     }
   ],
@@ -32627,6 +32017,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "005290-기타-df59a156-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수 - 디일렉",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "디일렉",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkVqdGI0akhSRWVzaU5SVldjWVdvUEduaEhkUUJ5Z05YWkJZaVA0WWVCSWt1OE13bnlFMFF0UzVHVWxLdENuT1NKOUxYUGZYUEpaTE82Nk93T3hzV2txRmFUcXZ6QQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 07:26:49 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
       "last_updated": "2027-01-01",
       "stale": false
     },
@@ -32711,28 +32123,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "핀포인트뉴스",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50RmtncFBnRzAtQm1YQVZzR0JCVEJjT0NLZVh3aHlObGYzbndrN0p6YmlFbWpKSkRNYVNFaFdFaWJqQmRBa2diYV8wU204QmNsb1o0cERVdWRXbWo5cHF6b2FwTEpvTFN6N0Z0Q0FqeEFERnPSAXdBVV95cUxOUk85NmtvdUU1ZFZab2szMW5UUGI4aXNpY1gyMnVPOFpHNjN1THhrNUdSTVE4azVpM0JTbW1EeGJxcmJINjdnNzhjX1NrRzdONmlLdVdJLUVzYzFMZElwVUFvV3NkV0pVSFJzd0xlOERYSFBtVUNHVQ?oc=5",
           "pub_date": "Mon, 21 Dec 2026 06:18:45 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-21",
-      "last_updated": "2026-12-23",
-      "stale": false
-    },
-    {
-      "id": "005290-기타-ddf996a3-20261221",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "뉴욕증시 산타랠리 이어졌다…국내 반도체·전력기기주에 온기 퍼지나 - 핀포인트뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SUXJJR3lGNlJrUUUtZEFkdGZGZGVEaTdDRE9DNjV1SC1PLU4zNjJONlJNN0JCZ3pfcERvUTFmVDlscXJNdmhIWnRydGlxaE9ORGJvUmhBRTdVTEd2WEtXb3gwdkduaGc3MUQzaTNUTVFMSGvSAXdBVV95cUxPckhUeUhGT2ZBeTZRMFJXS1JXMEZycVZBU1dYdlg2dU5vSU80eG5PM0VBb0hnV2JlLXl1UW5rcmdNMVJkT2JNVndTM2RwUlBiNEp5VHllZjZ0VXp5TW53d1p0VUNYcElNTDRHR0ZDZ1F4cTd4bGV4Yw?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 21:25:15 GMT"
         }
       ],
       "source_count": 1,
@@ -34342,6 +33732,33 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "지니언스": [
     {
+      "id": "263860-기타-754b06ac-20261224",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[마감분석] 지니언스, 특별한 공시 없이 13.98% 급등 마감 - 재경일보",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tZUxMRXI2SHR0ekZOWXYtNW44Rnc3N1pqcmVKT1NXbHc4NThLZS1yQWZFUjBUdjUzS0NlQ0RUNF9UTERKTEg5TF9acw?oc=5",
+          "pub_date": "Thu, 24 Dec 2026 06:48:19 GMT"
+        },
+        {
+          "press": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40d2xDdWZUUUxUREZOTzZ3Ni1BWXRjbk50M0RjS1lDQzRqTFJxNWJHajhUNEFuZ3Y1RVhjeHI2VG4xV1AyR19TeFN1aw?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:48:39 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-24",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "263860-기타-52fc8b74-20261230",
       "category": "기타",
       "direction": "중립",
@@ -34488,28 +33905,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "데이터투자",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHUnYtSDVqanR6TzdZWlBTOW5LSnItM1lBT0tZeFR1LUI1MTBBMTJnR09rWVFlYkMyVHptSGlhV3ZZTVpSWVBKdlY2N1pqQ1Fid3ZQcHhrYjRIQmxrQWo1U3kxVk85czZReWl3SG51V3p0Q00?oc=5",
           "pub_date": "Wed, 30 Dec 2026 08:09:58 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "263860-기타-274ffddf-20261230",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "[마감분석] 지니언스, 전 거래일 대비 17.94% 상승 마감 - 재경일보",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbjBkazNuVlQ4MzgyNC1CLUxNQzBuM3VnYjlvcmQ5Wm1UWTA3NUVJVnc2d3JHTm9CTWtUb1Zua2lhalcyNzZmMDRRdw?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 06:49:18 GMT"
         }
       ],
       "source_count": 1,
@@ -35074,7 +34469,7 @@ export const issuesByStock: Record<string, Issue[]> = {
       "id": "451760-기타-77f24c17-20261231",
       "category": "기타",
       "direction": "중립",
-      "confidence": "미확인",
+      "confidence": "교차검증",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
@@ -35085,9 +34480,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "연합뉴스",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83SDdNdjY1T1ZrOUpGOGZnYkR5SVVyUHBER1NLTXduWVV1SVRvd3dGakJTUnBRVVlFYjFWM3QwbThUcldnLUcxSFVCejhDVVFKQThLYkdlLVY1SzQ?oc=5",
           "pub_date": "Thu, 31 Dec 2026 05:44:03 GMT"
+        },
+        {
+          "press": "국제일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05NkJ0UnZucVpSZjdhRzhqN2ZwaUU1aG5OSnFWbzRRSi1zVl9IQXFZSUg5U0xBTXoyNzRINzNjc0pxaUV0YXJxMnhYUlVqNXhoalF3X18taUdESklMSXhacGx4VkpzQzQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 10:12:59 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -35096,7 +34496,7 @@ export const issuesByStock: Record<string, Issue[]> = {
       "id": "451760-기타-3650139b-20261231",
       "category": "기타",
       "direction": "중립",
-      "confidence": "미확인",
+      "confidence": "교차검증",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
@@ -35107,32 +34507,37 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "뉴시스",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xNlhtOXhkS3phOGVHZUZKQ1dhTGQ1Ny1qTUg1Z3hnMFdxSkZ5SFBnaVFOUDM1SFZ2MERwYmFIa3p3UFVwdk12TTc5cWRfU0s5UnRncUdGRkVPS1Y3NkJEdnMwQ002VVprUmVRa1J1MU42R0daeTBFWtIBeEFVX3lxTE9xNlhtOXhkS3phOGVHZUZKQ1dhTGQ1Ny1qTUg1Z3hnMFdxSkZ5SFBnaVFOUDM1SFZ2MERwYmFIa3p3UFVwdk12TTc5cWRfU0s5UnRncUdGRkVPS1Y3NkJEdnMwQ002VVprUmVRa1J1MU42R0daeTBFWg?oc=5",
           "pub_date": "Thu, 31 Dec 2026 07:46:34 GMT"
+        },
+        {
+          "press": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tdVd3LTZZN3BIMVJtXzAzSEd5OXZjMmIyaFlmSENoczVnckJYN20yUUVwTXNkYTcxOV9rbHpHQkVkbWh4cmFVVUpVbFN2WFl1X20tRnRucC1XN1hC?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:04:00 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
     },
     {
-      "id": "451760-기타-63832497-20270101",
+      "id": "451760-기타-701972eb-20261231",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": false,
+      "is_mere_mention": true,
       "needs_review": false,
-      "headline": "컨텍, 쎄트렉아이에 49억 규모 안테나 공급·설치 - FA저널",
+      "headline": "SH, '2026 스마트 건설기술 경진대회' 9개 팀 선정… 현장 실증·실무 연계 - 서울뉴스통신",
       "source_type": "news",
       "sources": [
         {
-          "press": "FA저널",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4VnU5TG9weFFKdElicFFyUGNlZ0NTbHo3ZG9JN3R5eUQ4RE5TRnZ1UVZzclU5WnJwTjh4RC0wVnE2RnJsOWN2NkxXUTJraFhsTFVsb1lIVjBsYTh6a0JwODVUNlNQRUpNdEdn?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 22:57:38 GMT"
+          "press": "서울뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OSW9LVXBxMFdIYkNRLTRLSG9weHNmaEttZF93dFJwY09OTFdUZGNYalQ4ZXFXRWkzdTVUb0pZNzNDekVWeXVSa1l1OE5BTXoxanVzaG1YeGViTTlBaU5pbkdUejA4R29LSTFB?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 07:52:38 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2027-01-01",
+      "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
     }
@@ -35317,194 +34722,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 1,
       "first_seen": "2026-12-24",
       "last_updated": "2026-12-26",
-      "stale": false
-    }
-  ],
-  "제닉": [
-    {
-      "id": "123330-기타-cd7d97a8-20261221",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "디유 하이제닉 위생 빨대 텀블러, 베이지, 750ml, 2개입, 1개 - toss.im",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCUXNvbmNMNm5pTlBpdzQxRjRfWG5rMzFvT3F0NHVvQXJHcld3QlQ2cXlrOGpQdzhvdjlHNVBsM3E?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 04:48:39 GMT"
-        },
-        {
-          "press": "toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TbjlXa3Vmdk45blgydm5jeVp3QjZhR2FqbFJJMVkwS3RQcUVPZ1JqODhKUVo2WEpTQlJWVm5NYTI?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 10:27:59 GMT"
-        },
-        {
-          "press": "toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE45b2NlZ05NWVFtUHcwZW54TzBwLVo5ZzZmWWJMNTE2NXIzeUtFazBmWFVQN0pNek5iNVZNN3BuOXM?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 22:39:39 GMT"
-        }
-      ],
-      "source_count": 3,
-      "first_seen": "2026-12-21",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-88ecff95-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "'궁중한복 美 선발제전 2026' 포토제닉 이찬영-한류상 김희서-K스타상 김세은 [포토] - bnt뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kVVloVkRVZTc4Y0RsbklOOHdnQVpUSTY4ZWtJSUVheTFDZ3FOLUw4X2g1ZmJMZFVRU09iUDIwM1N4VkFsWG1VaTFXY3J3MWRTOC1uS2Q2V1h4eHVsamNwN05ZMm4?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:12:15 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-873424ea-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW - 판다랭크",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "판다랭크",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjaU5scEN0RG5NZnU2dThpa3VnWHNHcE5LdFhEM0RZVm8wUzFxQjJIT2Q0LVlYdnNsWGNFZWJoeUVWUDlWX2hz?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 07:51:50 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-66bc5e92-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "포항 구룡포 과메기 꽁치 손질 해초 야채세트 - 판다랭크",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "판다랭크",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yR20xUkp2MTExQ1BycjJCQndvRmNBenRsVUNzRXZBSkVJWEZ2MzdmOEpjZ3kxVXlkTTlvdUt2amhad3BjMXVR?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 17:35:59 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-ab20c945-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[무조건출발보장] [게릴라특가] 시드니 일주 6일 (전일정4성/수하물23KG) - 판다랭크",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "판다랭크",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82SUk2WHpwOENvN3JWOEUxcU80LTF5akhaNmVaYllqSFRmZGFEWjZxckpwNXNiLUZDQmp0RDBYT1FpQ1pvWVlV?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 06:42:04 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-18e7dcfc-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "싱글즈, 퇴근 후 직장인 위한 뷰티 프로그램 네번째 ‘오피스 클리닉’ 진행 - 패션비즈",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "패션비즈",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxWkFNaXk5OEFYYVZNY01yRkpzYnZud0F5Sk4wQXprU19ZTGNkdUhOblNEQjRnMVl2OGZTSThUUE9QeWFDSUZqczlCWU53WmdR?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:14:27 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-e8091f9b-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "바노바기, '2026 대한민국 브랜드파워대상' 4년 연속 수상 - 머니투데이",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11LWxWNHBxVmxkd200ODJGOE1NbUExanZXQTFIM1RfTk9JS0I3cGpUTGxvWXlJYy1yazhyOXFDdF9Sa3NSUDl4dWM3Y0FIV2hpa1M1a1djbGV1X3hCTlBVbERMMUNlUjhmdm8zRtIBckFVX3lxTE9kcTBzOHQwalJhWnhBamZLc2w4emdSeko2LXp3NlZYSUt3MVNLNGJRV0cyY3Q4dlZUUmtMT25aNmt5UWFiZVFRNTE3Yi1zUWZScVRFa0hXMkhMQkxac0tfaWFmNVdrZnlRVEl6TUExWHA2QQ?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 08:30:49 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "123330-기타-64ced776-20261230",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "올리비아 뉴욕 4종 100% 실크 까레 스카프 - 판다랭크",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "판다랭크",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KdGlpcEdhbGlJT2Rldzd5SHNLZ3hvRTFZaFdXYU5hSzNYUW5DaUtFQVMtaDdzWUo0ZGRUdXVXQ2ItOXpMcnJ3?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:56:06 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
       "stale": false
     }
   ],
@@ -35759,6 +34976,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "222800-기타-4c22f53f-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "[속보] 심텍, 1054억원 규모 신규시설투자 결정…자기자본 대비 18.3% - CBC뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vWkdqT2pVQmNNajVNdHdhQ05OMGFlamJGaWtEOWs3clpBVDBVVjJOTDhRdU5adkxOeHZSMUlhMDFleWJNdzI4M2xYUjFjN3lBNWdjTXFrQTB6SVFMTlJFRUlyUQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 04:53:38 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "222800-기타-2079cade-20270101",
       "category": "기타",
       "direction": "중립",
@@ -35799,28 +35038,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "222800-기타-4c22f53f-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "[속보] 심텍, 1054억원 규모 신규시설투자 결정…자기자본 대비 18.3% - CBC뉴스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "CBC뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vWkdqT2pVQmNNajVNdHdhQ05OMGFlamJGaWtEOWs3clpBVDBVVjJOTDhRdU5adkxOeHZSMUlhMDFleWJNdzI4M2xYUjFjN3lBNWdjTXFrQTB6SVFMTlJFRUlyUQ?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:53:38 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
       "last_updated": "2026-12-31",
       "stale": false
     },
@@ -35972,7 +35189,7 @@ export const issuesByStock: Record<string, Issue[]> = {
       "id": "365340-기타-664a75e2-20270101",
       "category": "기타",
       "direction": "중립",
-      "confidence": "미확인",
+      "confidence": "교차검증",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
@@ -35983,6 +35200,33 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "도민연합뉴스",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByQ2dNNHlMakVsYkQyYkpKcGtKSU9BdWMtNy10N2pPWXpRck5zSmVaUU5hdC00NjJ2NERIaHlKZ3ZvaDBTVXNTaUJ5WWZfSE5DTEFkMjUwWnhMTl9LQno1RDllN3hOZ0pQOFE?oc=5",
           "pub_date": "Fri, 01 Jan 2027 00:53:17 GMT"
+        },
+        {
+          "press": "무진장뉴스i",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sMEtYR1ViVzg1NTBFNmxzYjhqbkUxd21Kd2tlczRCSmxnT19oNzhYZWViNGdmWXBUd29KN0lYcE5naWNxV2NXVFpxZFBla0V1NUp0LVhHekpzUkla?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:44:17 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "365340-기타-f172faf4-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "이원택 도지사 군산 민생현장서 새해 '첫발' - 전북제일신문",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "전북제일신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uNjR5WGJPY0RXdjd0cVRaZk5fWlZxZ3lwOUpXVXJIaUhwQWNBblNDM0txWkNBZ1lMcU9pZFhEVWpVbWZ2cnhtcGluUW1zWnF4Q1JVcmFhcm1SeUNHVnFVOE1xQ1FkNVp0cFE?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 08:55:54 GMT"
         }
       ],
       "source_count": 1,
@@ -35991,69 +35235,47 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "365340-기타-2d501d03-20261229",
+      "id": "365340-기타-0def665c-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "천보가 쏘아 올린 신호탄…폐배터리 재활용까지 번진 리튬 반격 - 핀포인트뉴스",
+      "headline": "이원택 전북지사, 정미년 첫 행보는 '민생·미래산업·도민 안전' 현장으로 - 프레시안",
       "source_type": "news",
       "sources": [
         {
-          "press": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VNks5QU15czFrNVJTdk0taU9aSE5VZ2FqRnF2OFJCRXhxRGNEZ1RlZjdoQ0wzOGFBb2dBMFg3VmEtZGdOWXpmMkRDd3hGcXpUSzBUYVNWNTNKV2hLT2N1NUd1RjFwRlpNYzRxckdldG1INTQ?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 06:16:42 GMT"
+          "press": "프레시안",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YVlMRWg3b05HaUhzY2RUcEcxajAxUi1TaUxsZklzVUk2V09TR3htalROeGtCOUQtMHFVRmlEY1Z3ZU1TLTJIVHVWdU9QaER4ZUZXSHNES3VONjc0Zklxek9DSFlZRk1KQ1VN?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:45:00 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     },
     {
-      "id": "365340-기타-cb2783e3-20261230",
+      "id": "365340-기타-5b640c01-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "이상민 행안부장관, 지역기업 지원을 위한 현장 행보 - 서울Pn",
+      "headline": "이원택 전북지사, 새해 첫날 민생현장으로…경제·산업·안전 챙겨 - 투데이안",
       "source_type": "news",
       "sources": [
         {
-          "press": "서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZTlReEVLLXdyejRFSDBkZ1VtMUkxVVZFR0x1azdkZEZpUWV3bWJTeUhfRWo5SlFmMUM0WGlsTk9xdDlpVUdHcjh5a29ZLWdOcmJVeUFSUDNZakdBaWRNSTdqOE5sZVZnbmJfZTQydmlMeTU0aWtGN0ZLa2VaYTFhMjAyMk4?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 06:15:47 GMT"
+          "press": "투데이안",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95amtBR1E2RVBvcm1sakZqbTFjdnV3ZWlLanNwZGJ5OXhUOUFwSHNMV1NiUkFnbXhUT09ZekNiZHB1cHRHODFPTHQybjRoWkgtOWpjRnZKNEsySndBdF9tbGRmajNkVW5q?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 08:30:49 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "365340-리스크-db530b3b-20261230",
-      "category": "리스크",
-      "direction": "부정",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "[단독]성일하이텍 헝가리 법인, 7.8억 포린트 벌금 취소 소송…공시엔 '제재 없음' - 더트래커",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "더트래커",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41N2F3bHdhUndCSkJwSFZqOUQ2bjhPQThSXzF4akVobXlvQ3NidEgzX1I5VkNpRnFNXzM5Y0xVTFZaazhIdURXSUp0eUFudzlySVlZbHJNNnc?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 00:40:17 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-30",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -36242,6 +35464,33 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "안랩": [
     {
+      "id": "053800-기타-e661b127-20261229",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "안랩, 세밑 노린 피싱 공격 주의 당부 - 데이터넷",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "데이터넷",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NREJGcF9VRVdSWksyUFo5U1hwOHhYNEpjSnp0RndVeDRmVGE4MG13VWo2NUo2cDB3ekJ5bzgxaHE1WENSbk43NFB5TkZLUm1aSGxzMnJkOXlyb0hNdF92OVJweG9SX2pzYUhTaQ?oc=5",
+          "pub_date": "Tue, 29 Dec 2026 01:12:46 GMT"
+        },
+        {
+          "press": "BI KOREA",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44aHRJWE1RUnJad2luTlFoRjlVV0RnMmlxQWZ0cFlDeTNTVEMtVFFFTWRtR0p3dkl1aHFXRUVYTk4wMFdfck10c1J2YnFnUnYyX3VMQzQwTVhVdkN4RFpfMGd3TkFWdw?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 01:23:16 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-29",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "053800-기타-37eca9c1-20261230",
       "category": "기타",
       "direction": "긍정",
@@ -36383,6 +35632,33 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "053800-기타-b1b3b656-20261230",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "안랩, 피지컬 AI 보안 시장 정조준…로봇 주행 경로 조작 막는다 - 뉴시스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85YWE2eUpwUkJRYWJUNlB6RmRQMk5JRU9YZWJUOFEtbFRENlRJX1VRLVJOdkRkSFJfWEQ5MUhPWm9kSVZwN1J3X0M5cHJFVE0wdUdRMmJQWFlNQzQzbmdJdFQ3eTNEelhEWkpsMEptVy0wenM0c3JzV9IBeEFVX3lxTE85YWE2eUpwUkJRYWJUNlB6RmRQMk5JRU9YZWJUOFEtbFRENlRJX1VRLVJOdkRkSFJfWEQ5MUhPWm9kSVZwN1J3X0M5cHJFVE0wdUdRMmJQWFlNQzQzbmdJdFQ3eTNEelhEWkpsMEptVy0wenM0c3JzVw?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 02:08:47 GMT"
+        },
+        {
+          "press": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HVXhveGhsU21kTmRYU29PQ015TVliTUdhVWplb1N2S2tyNDhCMUZMeTNNZHA0Yk1DdVozSzBLWTRSaUkxdk55WVh4VFpBazhMWlIyblJJYjlwemJiTWxsbE5XNVB1eDdxc2VB?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 07:45:00 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-30",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "053800-기타-c6f2029f-20261230",
       "category": "기타",
       "direction": "중립",
@@ -36505,50 +35781,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       ],
       "source_count": 1,
       "first_seen": "2026-12-30",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "053800-기타-d79a7915-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "올해 수익률 왕좌, 6배 뛴 대한광통신…안철수 '안랩'도 537%↑ - 뉴시스",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zSUNYMHFFVWNpOEREMnozOExETEl3Y292Qm5Fd2hWWW5qUm1XbGY3UkMyQkxHTDhOQWRCXzFLSWJ5UG1uQjRaVlROdjNVb3VJc1NEX04yQUNUVldmd0VBatIBeEFVX3lxTE9BbVV6UWwzZWtsT0g4ZW5IRkx1ZmhuaVR3U0ZwT1RRZ2hOZ05yNUhlVTRSYk1neGduenZ6SWxldHR6Mjd6SWJjRktuZ05nOEN2R2p5V2pkTjB3ZVk0QVo1SDBVU0s1aG5qU0ozOEdwSXFISG5GMmJqSQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 22:00:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "053800-기타-9d4d8edd-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "주가 6배 '껑충' 안랩, 강석균의 다음 승부수 'AI 보안' - 스마트비즈",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "스마트비즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOE54NXFMX3FwSFRSemgtRjRZZ3RIYWhGdlpROVNFQTk1UEc1V0JDTlptSTh1Q1c0TFhSWWVuWGM1QldMLVJSek1JVGJnZE5vbjVIMVZCVHpwNFRsRDFFc1ZQY3ZzT2RXNEZMag?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:02:51 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
     }
@@ -37207,6 +36439,50 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "003160-기타-ad9455d5-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "DIY 옷수선 메탈 스냅 똑딱이 단추, 10mm, 블랙, 12P, 1세트 - toss.im",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84bXZKOEtUbXFmc3BjdEtvdWFrczVkNExIOW1TZTVOdU1sMkNfZkVLZUt1S3BfOXFhVWVkaFI3WDI?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 16:14:12 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "003160-기타-0ced0c3e-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[오늘의 IR] 제일기획ㆍ아이티센글로벌ㆍ피엔티 등 - 서플 뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "서플 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wOTRvd0s1a0JGTWVKTHRyZFJHcTdrOVFWelpxMDdQalRyVTJLUV8wb3lTZFZidTRLZ3dRcWE2MEZhRjU1OHN2aGFQRnlpd1d0Z3g2QU1lM1czcW80?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:00:02 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "003160-기타-bcf60a41-20261221",
       "category": "기타",
       "direction": "중립",
@@ -37258,50 +36534,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 2,
       "first_seen": "2026-12-21",
       "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "003160-기타-33930625-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "디아이, 종속사 241억 원 반도체 검사장비 공급… SK하이닉스 충칭과 계약 - 파이낸스투데이",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "파이낸스투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Q1BLRTlWTHpITWNyVllXZDJmZXotbUxZYVQxbVZDcXZDU2tzVkROUUFaN1Y2QzQ5M3o2bjE0R0cwT2hMd2M1MWJNeHprMnlBd3RCTldrM2dhVTVzSUNYU1c5T1JodmNiNnRzVA?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:34:59 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "003160-수주-08316988-20261228",
-      "category": "수주",
-      "direction": "긍정",
-      "confidence": "확정",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": true,
-      "headline": "단일판매ㆍ공급계약체결(자율공시)              ",
-      "source_type": "dart",
-      "sources": [
-        {
-          "press": "DART",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800116",
-          "pub_date": "20261228"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-28",
-      "last_updated": "2026-12-30",
       "stale": false
     }
   ],
@@ -37678,6 +36910,33 @@ export const issuesByStock: Record<string, Issue[]> = {
   ],
   "한국콜마": [
     {
+      "id": "161890-기타-b0c27534-20261224",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "콜마그룹, 한국콜마 박상용·HK이노엔 송근석 사장 발탁 - 뉴스통",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "뉴스통",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1p1dnhNcWFocUtDRFlfaUdET0JqWTFtakhDY3F5R29uMEUzY2o3RExkYlRwMFp6MWV6ZEJkMFN3aEVkY3pES3RtNURTWURDc0RINkRDdlgyX2Qtd2NPdDhnakxEQndnMmV0TlJiWW9xSWlRXzUtLW9vY0dTbm1pSUVJaFUwcjcweUVsWFA5ZFc5eDMxSkdRMlhpTk5pVnl4T3ZtMF9LWXJBM1VxZ1JCekRLNER4QQ?oc=5",
+          "pub_date": "Wed, 23 Dec 2026 16:40:34 GMT"
+        },
+        {
+          "press": "약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2VOZ2tMblRLMHdNcGhqT0MyaUJZRno5RzJCWGJJNUxhd0pCVXBjR1BJeFg0MjlGSjZQc3NIN3NMLVo4emdDdXNLNnBYZG5qUEV6YkJIMk9SVmozeFEtemFab2ZiTlI2ZGpFa1RzSFRlcU4teUxmMnhNZmU4TWpnZlJycDdlZmpOY1E0T21JMUJYcS1qd3JjZG0zblh4SWFMWmZybk5tc0ZjVUQ2N2FKankwR0s?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 02:37:30 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-24",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "161890-기타-23649149-20261230",
       "category": "기타",
       "direction": "중립",
@@ -37830,31 +37089,224 @@ export const issuesByStock: Record<string, Issue[]> = {
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
-    },
+    }
+  ],
+  "제닉": [
     {
-      "id": "161890-기타-2bf0bfc5-20261231",
+      "id": "123330-기타-cd7d97a8-20261221",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": true,
+      "is_mere_mention": false,
       "needs_review": false,
-      "headline": "콜마홀딩스 자회사 정리…자본잠식 플래닛147 떼어냈다 - 파이낸셜포스트",
+      "headline": "디유 하이제닉 위생 빨대 텀블러, 베이지, 750ml, 2개입, 1개 - toss.im",
       "source_type": "news",
       "sources": [
         {
-          "press": "파이낸셜포스트",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rVVd0MVU2UjIyRWlKQUo1YlJMbTNVQXAxbnh2cV9pVkxtVTJ2bUIyU2lkQmNSc21iVmNZRGVnajFKMHBXeHZWellJZTR2YVBQaVYtcG01MmNqc2VXQ3NwTnZOLVlTLUxwRlM1ZjBlOGZKbUM1?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 04:58:00 GMT"
+          "press": "toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCUXNvbmNMNm5pTlBpdzQxRjRfWG5rMzFvT3F0NHVvQXJHcld3QlQ2cXlrOGpQdzhvdjlHNVBsM3E?oc=5",
+          "pub_date": "Mon, 21 Dec 2026 04:48:39 GMT"
+        },
+        {
+          "press": "toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TbjlXa3Vmdk45blgydm5jeVp3QjZhR2FqbFJJMVkwS3RQcUVPZ1JqODhKUVo2WEpTQlJWVm5NYTI?oc=5",
+          "pub_date": "Mon, 21 Dec 2026 10:27:59 GMT"
+        },
+        {
+          "press": "toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE45b2NlZ05NWVFtUHcwZW54TzBwLVo5ZzZmWWJMNTE2NXIzeUtFazBmWFVQN0pNek5iNVZNN3BuOXM?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 22:39:39 GMT"
+        }
+      ],
+      "source_count": 3,
+      "first_seen": "2026-12-21",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "123330-기타-88ecff95-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "'궁중한복 美 선발제전 2026' 포토제닉 이찬영-한류상 김희서-K스타상 김세은 [포토] - bnt뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kVVloVkRVZTc4Y0RsbklOOHdnQVpUSTY4ZWtJSUVheTFDZ3FOLUw4X2g1ZmJMZFVRU09iUDIwM1N4VkFsWG1VaTFXY3J3MWRTOC1uS2Q2V1h4eHVsamNwN05ZMm4?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:12:15 GMT"
         }
       ],
       "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
+    },
+    {
+      "id": "123330-기타-873424ea-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW - 판다랭크",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjaU5scEN0RG5NZnU2dThpa3VnWHNHcE5LdFhEM0RZVm8wUzFxQjJIT2Q0LVlYdnNsWGNFZWJoeUVWUDlWX2hz?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 07:51:50 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "123330-기타-66bc5e92-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "포항 구룡포 과메기 꽁치 손질 해초 야채세트 - 판다랭크",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yR20xUkp2MTExQ1BycjJCQndvRmNBenRsVUNzRXZBSkVJWEZ2MzdmOEpjZ3kxVXlkTTlvdUt2amhad3BjMXVR?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 17:35:59 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "123330-기타-ab20c945-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[무조건출발보장] [게릴라특가] 시드니 일주 6일 (전일정4성/수하물23KG) - 판다랭크",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82SUk2WHpwOENvN3JWOEUxcU80LTF5akhaNmVaYllqSFRmZGFEWjZxckpwNXNiLUZDQmp0RDBYT1FpQ1pvWVlV?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 06:42:04 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "123330-기타-f6189e43-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[ALLDOCUBE] 올도큐브 iPlay60 PadPro 태블릿 그레이, 128GB, 4G(LTE)+WiFi - 판다랭크",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KcVNrWi1oY2Y2NzFkbGwwQ0tOcXd6dERHc0xyaW16YlhoRFRXeHh0T0pVcmdaWXQ5OUFVNUlHU3N4NkNBZEtj?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 18:49:55 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "123330-기타-e42108f0-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "시리어스펫 슬개골 따땃망토 앞다리 뒷다리 탈구 찜질 근적외선 다리 무릎 보호대 보조기 - 판다랭크",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aR0VGX0t1enNEOVp4VDhEdVNXZkRGVkVrMzFsbk8wMGx6c0sycDdac1l2UE1lQVpsb0ZhTkxyeEJfOG5ad2I0?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 13:39:04 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "123330-기타-01928853-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "테팔 휴대용 무선 미니 블렌더 라이트믹스 유칼립툽스, 네스트 BL1C0430 텀블러믹서기 - 판다랭크",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyOWtzR2k2ak0xZE9Cb2txRXFBbVFNRTJ4SXotVW5ud1pTb3BRYTY5MExxSVZ5Sm44N09SMXFENTBueDBwYjBn?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 17:46:30 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
     }
   ],
   "HK이노엔": [
+    {
+      "id": "195940-기타-b0c27534-20261225",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "교차검증",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "콜마그룹, 한국콜마 박상용·HK이노엔 송근석 사장 발탁 - 뉴스통",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "뉴스통",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1p1dnhNcWFocUtDRFlfaUdET0JqWTFtakhDY3F5R29uMEUzY2o3RExkYlRwMFp6MWV6ZEJkMFN3aEVkY3pES3RtNURTWURDc0RINkRDdlgyX2Qtd2NPdDhnakxEQndnMmV0TlJiWW9xSWlRXzUtLW9vY0dTbm1pSUVJaFUwcjcweUVsWFA5ZFc5eDMxSkdRMlhpTk5pVnl4T3ZtMF9LWXJBM1VxZ1JCekRLNER4QQ?oc=5",
+          "pub_date": "Wed, 23 Dec 2026 16:40:34 GMT"
+        },
+        {
+          "press": "약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2VOZ2tMblRLMHdNcGhqT0MyaUJZRno5RzJCWGJJNUxhd0pCVXBjR1BJeFg0MjlGSjZQc3NIN3NMLVo4emdDdXNLNnBYZG5qUEV6YkJIMk9SVmozeFEtemFab2ZiTlI2ZGpFa1RzSFRlcU4teUxmMnhNZmU4TWpnZlJycDdlZmpOY1E0T21JMUJYcS1qd3JjZG0zblh4SWFMWmZybk5tc0ZjVUQ2N2FKankwR0s?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 02:37:30 GMT"
+        }
+      ],
+      "source_count": 2,
+      "first_seen": "2026-12-25",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
     {
       "id": "195940-기타-9eecf643-20261229",
       "category": "기타",
@@ -38012,28 +37464,6 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "아이뉴스24",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBERGYxc1VtTE8wZDFGNkZOdEVoUXBhUVRyaElYcEVUSFF3akhBRjVoaEZ0d0xUcmdBY3NqcUdOd2hTZEVJMVFnYQ?oc=5",
           "pub_date": "Wed, 30 Dec 2026 21:00:00 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "195940-기타-d10dde89-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": false,
-      "needs_review": false,
-      "headline": "송근석 HK이노엔 대표, ‘케이캡 홀로서기’ 도전…국내 1위 지킨다 - 인사이트코리아",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "인사이트코리아",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBTEdYd25wNUFaWVBiSEhnN3VVYnp6T0pVUzkwVmJKR1hoakZOeE9BMTFpUFM3QVRjbG1EaHRnLTY3Y0E1Tk9JOHpQQWVGNFdaNlczZ3pHY0NMWXFENzJ1WDZPNVlWYTRtYmM5b0FHY0JuS1XSAXdBVV95cUxOUWJqR2tkdFNQU0F2eEJOc2kzMTVRQk1IWGkyNUEyWEF3VGllV0ljRXNfeENPenJ6SVFPZmZSaHlzMnMzdTlBQjNkZ212S2c0dzhyVmNWbmxlZlRxNHFsY1VYaUVSU0p2TW14Ri1Ldkp1ekRQVUFHbw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 03:57:38 GMT"
         }
       ],
       "source_count": 1,
@@ -38442,6 +37872,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "131970-기타-da19001c-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\" - 뉴스핌",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QUZqZUVhWTJneUliZ0haVFlWbXpIRlpEN3pXNVdWQm0xTDAtZXRCSnVoWkY1OVdKbndqYTZON1VrM0VNN3ZqVGZBdUFIanh5ZTR5OXVzTkxPNFVN?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:34:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "131970-기타-99b11574-20261229",
       "category": "기타",
       "direction": "중립",
@@ -38483,28 +37935,6 @@ export const issuesByStock: Record<string, Issue[]> = {
       "source_count": 1,
       "first_seen": "2026-12-31",
       "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "131970-기타-062fcb5d-20261228",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "[포토] 동양·ABL생명, 통합 앞두고 함께 연탄 배달 봉사 - FETV",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "FETV",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fNmpDZ2pWamNhcDFMZlgwNTVRTnUxaWdxM0VEVUhFQ1hKMTEyVlUydzJxOXVLcE80WGVyejZ3VUg2V0M1c3VRS1lfM3ZmVnZVcFVtLUlMdUtiZ09ybjVpTU0zbFQ0SE5P?oc=5",
-          "pub_date": "Mon, 28 Dec 2026 00:15:17 GMT"
-        }
-      ],
-      "source_count": 1,
-      "first_seen": "2026-12-28",
-      "last_updated": "2026-12-30",
       "stale": false
     }
   ],
@@ -38664,30 +38094,25 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "014680-기타-2f7b9bec-20261229",
+      "id": "014680-기타-dedcce32-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "양띠 재계 거물들 줄줄이 환갑…주식 1조원 쌓은 부자 1위 누구? - 매일경제",
+      "headline": "‘소부장 으뜸기업’ 7기 20곳 안팎 뽑는다 - 와우테일",
       "source_type": "news",
       "sources": [
         {
-          "press": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LRUVsNURMSDcta1dRalZmMzVaNm55cVNHMmhSUmRGRVd0LW5sZnI4VmxraERDbEg5Tk1qYmFmcWxIME5ESXFXTjJ1SHRHOGNyYTZ4UGJn?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:04:51 GMT"
-        },
-        {
-          "press": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xc1Y5S29KWC1YbklmN2lkazNvTkR5WnZ3V05WX283MWRtMFZvR29jN0R3REVFTHhJcTk2dkNWX05wR1FtWlE?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:04:51 GMT"
+          "press": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FRHNfWDA5bTR6d0FNQll1TEJJNmVmQTlKYVdyb0JqT1JXWWFUZmppdnpiLWxpSWZ5dS1HUWZVNVRxRXBSQkdPVjRsRG5oOU0?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 05:06:10 GMT"
         }
       ],
-      "source_count": 2,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -39689,9 +39114,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "디지털데일리",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iTnNjVzZfU1dGVVRVaERkdllOTWNSdnFkNTJfcVlVTnRjM09qMEZGYlRPRDJsN25zRVlyc2hrQmJIQWNvX2JhdDVaOE0yVkFqMUhObUZqV0F5TnIyZUpxZmxB?oc=5",
           "pub_date": "Thu, 31 Dec 2026 21:00:00 GMT"
+        },
+        {
+          "press": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBycDAxQ1JNUkF5Y25RUHd0dnFKVWo0NnhEOUtwNVctYmdNQmhHN2ZXemZ4SFI1UTRDLWtoOFh0UG5vcFRYX3FUY1JWbmRRdEI4WXdOaFk3eFJlcDU2MzZLTlpFbEI?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 21:00:00 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -39899,9 +39329,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "국제뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXOTIxSEpuWk9rWnN4NjJVYkVXRDNnNHJqYjdXOGcwa2VaZmRCLXBjUTE4SW5Nd3RPajZEOEtINWp4aVpwWHFTdXl5SE0yU0R5VUd1WXA2RnVYYWRKTC1aYjQxdVh2QlVRR2Q0V1NR?oc=5",
           "pub_date": "Thu, 31 Dec 2026 08:43:11 GMT"
+        },
+        {
+          "press": "뉴스미터",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsSlhneG01ZDN6NW5qN0llS1ZDaERBc2phYWRBQ00ySnk2NGVEaWt6RjJ5RjhmcVN2WmMtQ1JNd2VPNzJLNm8zZ3JhUlRqS0hy?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 16:58:17 GMT"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -40810,6 +40245,28 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
+      "id": "326030-기타-7eb522d6-20261231",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "[결산] 뇌전증약 3개 성분 급여 진입…시장 넓힌 세 갈래 길 - 메디파나뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "메디파나뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hcnhwS1FNZk81ZERCeEwyeE1nN0p5amJtUzdNZTltT0tOVnJXOUQ1bXA5d0s3bXZPYUhCdXFhNjVMYTJkczlRbWtQS0d0TDBYS0FKU3EtT1FOY00tSFVvRzFsQWxnQkRvNFRn?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 21:02:00 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
       "id": "326030-기타-a99324e9-20261231",
       "category": "기타",
       "direction": "중립",
@@ -40827,33 +40284,6 @@ export const issuesByStock: Record<string, Issue[]> = {
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-31",
-      "last_updated": "2027-01-01",
-      "stale": false
-    },
-    {
-      "id": "326030-기타-e41adfa2-20261231",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "5조원 돌파·신약 확보·공장 가동…K-바이오 5개사, 올해 약속 대부분 지켰다 - 헤럴드경제",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Bd191cENjUEVMU3FqeDg4eGJKZktHSVlaQzh4YVFIMFRKbWZaTDFNT094M1g4VW1LVkU3NFpGeV9LdkxDamRUektnN2VhMEF2QzR6UGw3Zw?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:26:53 GMT"
-        },
-        {
-          "press": "헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11ZUhMbVhTZ0lSclZJSkt4WFR0Ry1rRVB4TEtQUzFoY19KVFVobnNCbGFtUUhFQ1RNWlFOYUk0Q3ZxOXBjQ2IwZjQ2dXR3azFnWmswaDZB?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:26:53 GMT"
-        }
-      ],
-      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false
@@ -41091,7 +40521,7 @@ export const issuesByStock: Record<string, Issue[]> = {
       "id": "182360-기타-4d1b2fb4-20270101",
       "category": "기타",
       "direction": "중립",
-      "confidence": "미확인",
+      "confidence": "교차검증",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
@@ -41102,9 +40532,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "CBC뉴스",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXcDY5Zm9CUHRNeDQ0dzAyRlFzNnVoRllpeTRvVzdsNTI0N1RJRGRIeVhaVVFTdkxhdGRSMllEa1hweXRzQWhrdndGVjRXVHZKaWpISlJDM09QYWcyQUg5TnloOXNDTlR6?oc=5",
           "pub_date": "Fri, 01 Jan 2027 01:13:39 GMT"
+        },
+        {
+          "press": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxaGtHX1pHQW9Sck42ZEpfbUxpS2tSRTVsSnA4alBSUDZpY0JyOUFNbWVacjF3OEk1Z0ZHcExEUktHeTZWQmlldENKRGpzTE5qVVctNGZR?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 02:45:02 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2027-01-01",
       "last_updated": "2027-01-01",
       "stale": false
@@ -41132,106 +40567,96 @@ export const issuesByStock: Record<string, Issue[]> = {
       "stale": false
     },
     {
-      "id": "182360-기타-acf66f9c-20261229",
+      "id": "182360-기타-08b9926a-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "미확인",
       "status": "일반",
-      "is_mere_mention": true,
+      "is_mere_mention": false,
       "needs_review": false,
-      "headline": "라잇썸, 첫 日 쇼케이스 전석 매진…\"도전하길 잘했다\" - 마이데일리",
+      "headline": "큐브엔터 아티스트들, 2027년 새해 인사…새로운 도약 예고 - 국제뉴스",
       "source_type": "news",
       "sources": [
         {
-          "press": "마이데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wemJieVBVQ255SGh0V25BOW96ODZobVhOUFVlTE5lSkJDMDVfcklTSS1xQms4OXowWUJCSlo5WGx1UjVhMlRFbDh4MkJHdko0MkpEVzdnUDlWb2tlUmE4YUN4YnJSZw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:18:54 GMT"
-        },
-        {
-          "press": "마이데일리",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UMGFlT2hPLUpBa1Y1dmFvSEkxdWFyWUc3QldlRUNTU1hWeWZRVWNBQ2Q5N0NTaE5KdTUyb0FTNldHeUlIT0tnbnpMR0hidUZXTFA3cWZKRjV3dVVQalZpcg?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:18:54 GMT"
-        }
-      ],
-      "source_count": 2,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "182360-기타-3ce88949-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "교차검증",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "라잇썸, 전석 매진 日 데뷔 첫 쇼케 \"팬들 없었다면 불가능\" - JTBC",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55U1I5M2VodXF6aFRZektTQlJpS21IYUV3NlFoaU50MXFtQnJleWllTnU0QjYzdzZKdEQtVlBPS1YzaDN1QzB0aDZFUHFyUTJOVVFoMw?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 02:40:00 GMT"
-        },
-        {
-          "press": "스포탈코리아",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzE1MnVjZ0htNTdhXzkyd0ZjaVp0YmM1a3RibTl6bHZNeFBMNEJ3TldCd19jUUFtMFpjQmFCQU5zSEdYSl9ISlpIelEzZ1ZrMGZtSXRHVXNiNERnTmMwTDVDcktXTmZ3c2pIYnRPRkk3NkU2WkVTc01UbWJTSTVXS0RB?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 07:00:40 GMT"
-        }
-      ],
-      "source_count": 2,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
-      "stale": false
-    },
-    {
-      "id": "182360-기타-dcc95758-20261229",
-      "category": "기타",
-      "direction": "중립",
-      "confidence": "미확인",
-      "status": "일반",
-      "is_mere_mention": true,
-      "needs_review": false,
-      "headline": "신원, 3년 만의 펜타곤 완전체 컴백부터 '타짜4' 출연까지…새로운 도약의 한 해 - entersia.net",
-      "source_type": "news",
-      "sources": [
-        {
-          "press": "entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBieFdUUUpVeXA2d2dmaHdnOXZwMmVZT2t4YmR3a2JjUFE2aUo0amtmSlBpQTl6RUI3TXRWdVFJb1I2Vk1UV0xFc2RySzJFdDZQT1I4?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 08:45:13 GMT"
+          "press": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZbGZnNXlJVkxFQm54YnF2dndJcnFvYVBkNzBQWVA2WjdldjBpQzZTYVhCM1ZFZHJsVEItaGM4R2RINTZDWDNMUHU4QWJXdGNaM2xQQ0d5ZHRZZkhOMnVXVlBCSVdwZnoxdEZ6T2tn?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 08:26:56 GMT"
         }
       ],
       "source_count": 1,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     },
     {
-      "id": "182360-기타-cf4f2f26-20261229",
+      "id": "182360-기타-6effc301-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": false,
+      "needs_review": false,
+      "headline": "큐브엔터테인먼트 아티스트들, 2027년 정미년 새해 인사 전해 - CBC뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iVnBTb3RaVTQ1cFg3dzBuTTB1SXg4STFSTF9TLWpJdEhvbWJ4b1dOemwwVXZqZmRuVzNNdzZKRlpRMDJhcmEycFZobXlVX3FJaGt3ZzE2bzQwblRKNWRuMnVZQWNCVk1a?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 07:57:20 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "182360-기타-9d50a953-20270101",
       "category": "기타",
       "direction": "중립",
       "confidence": "교차검증",
       "status": "일반",
       "is_mere_mention": true,
       "needs_review": false,
-      "headline": "나우즈 진혁, 1월 3일 데뷔 첫 농구 시투…\"승리 요정 되겠다\" - 조이뉴스24",
+      "headline": "아이들·라잇썸·나우즈, 정미년 릴레이 새해 인사 - 톱스타뉴스",
       "source_type": "news",
       "sources": [
         {
-          "press": "조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Rb0YyOE9IbHo1aDA1cmpvdFZfTmp0eVN0SjZXMVp5cFdjVVdKaHFUTExkUW8wRDBLZmUxNHNHVnVaMW1mN09JZXdFeW5mekE?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 05:23:55 GMT"
+          "press": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43eFlDbXJlT3V0Z0RIcDg4QTNxUFY5eEg4Qm1yY1dwR3FmN0lpa2laUTNPelE2NENBRy1UaGFxUnY1eGJZeEkwUlB6SFFfM2xjNTdUaFplTlNteGtQMmRUWXR5VkxkUFMzUDVtc25jckFMQQ?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:35:36 GMT"
         },
         {
-          "press": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxdmZGN3pVT2U2aTVfc1RLM1hIUXVTVHVja1A5eVNySVo2X2xybDlLYkVFOWlWdzRLTUN6d1l3SzlVRWhVUFlILXU1VVI5M1g5Q0JHLUUxeEdCU3d4YS0tYXg1bHg?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 05:05:58 GMT"
+          "press": "파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wY2RLSmRseldvNFlrN2tmQTVnODdoTWZxVEdKYnhoY0ZTOEI4Z1JodVVtRWlGS04yU0JWanZBUGJTUkpPek5vQW1lSU1ZRlVwdjhTRFk2dXkzSWJpeXJpb21Ccy1Za3VPcF9MSzZPQzhhcTk5?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 04:00:00 GMT"
         }
       ],
       "source_count": 2,
-      "first_seen": "2026-12-29",
-      "last_updated": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "stale": false
+    },
+    {
+      "id": "182360-기타-6f7448a5-20270101",
+      "category": "기타",
+      "direction": "중립",
+      "confidence": "미확인",
+      "status": "일반",
+      "is_mere_mention": true,
+      "needs_review": false,
+      "headline": "우기, 6만 관객 만난 스물일곱을 4부작 다큐로…'스물일곱의 너에게' 1월 15일 첫 공개 - 케이트렌디뉴스",
+      "source_type": "news",
+      "sources": [
+        {
+          "press": "케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBVkxZdEJwWVk5NEZ2TFVud2FieXRpUDVDWXhGRGRXNlZ2QlhoSHI5aE9DWl9JT0xjZWh1b0pKRGVmb0hoU29wcGItaG4wblZ1Zk8tbndKRXhvOTZ2c0RlTWhPaGpIZjNtSWoxZjhqRmU?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 03:41:44 GMT"
+        }
+      ],
+      "source_count": 1,
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "stale": false
     }
   ],
@@ -41369,9 +40794,14 @@ export const issuesByStock: Record<string, Issue[]> = {
           "press": "데이터뉴스",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBacVBYVTFyZzBfSm5KQU9nOGFYbVlueTdTQ01UTmlpMk56ZWtYanhIN2hGRjdJQV9YNGdTV0JsZGtLNHR4QXMzS0VmVzZUQWh6djBzWW5ZSmNEMUlTa2pv?oc=5",
           "pub_date": "Wed, 30 Dec 2026 23:40:32 GMT"
+        },
+        {
+          "press": "데이터뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Wb1RVM3A5ZEFWUjFxWElZN2RmSXZSWUQzOTVkUllzLVNaT1hudUZZN0lyX2hVNlhZQW93dDUzU3RBMUpFbFRlYmNPOE9MQ0hJdWljTnN3Z05jMUducTlBRQ?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 23:40:32 GMT"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "first_seen": "2026-12-31",
       "last_updated": "2027-01-01",
       "stale": false

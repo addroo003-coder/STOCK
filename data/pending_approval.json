@@ -2761,40 +2761,6 @@
     "stale": false
   },
   {
-    "company": "엔켐",
-    "stock_code": "348370",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "부정",
-    "confidence": "교차검증",
-    "is_mere_mention": false,
-    "headline": "엔켐, 담보권 실행으로 중앙첨단소재 지분 14.40%로 축소 - 데이터투자",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "데이터투자",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00RzNhWmoteUhGVmduLXRIa0dRRDRFbldrM3VyNGVlNUM1N1FLaUQwSlBYNFJNSHl5b0g5LS1IdnFXanE1YXZSVDRfSU91bnlJZ2gtVzZ4RXNSLVBjVkNVd2hXdnAxNEkwTk9hbzdDZlFRSVU?oc=5",
-        "pub_date": "Mon, 07 Dec 2026 04:12:34 GMT"
-      },
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LNHJUQ1dKaE4yOG1YUkYxWjlQdEpISFpZY0VQcDNraWJnUDhwcktjNzNFQXJLQmFFQWRJVnRPOE1oRHU0XzhkTUdxU1dOY3h0VXljRGdaQVZaSXZxaE81TnVVUHpfb1J3MjU3YQ?oc=5",
-        "pub_date": "Mon, 14 Dec 2026 02:39:19 GMT"
-      },
-      {
-        "press": "데이터투자",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wTXpTdFpIOWR4SjNJemhJeHFkOTdiZFFjLVFtSFRaRUdlb1VwSGZrSGlxVDJRdXQ2aWVoSzlhbmRrZXYxcUxBd2NVVkdzRkswWmNoUUZmNGZ1UXNZeWJwNnNKbVlqSlJ5dXZzVThGaUJtYm8?oc=5",
-        "pub_date": "Mon, 14 Dec 2026 04:13:16 GMT"
-      }
-    ],
-    "source_count": 3,
-    "id": "348370-기타-6010867d-20261208",
-    "first_seen": "2026-12-08",
-    "last_updated": "2026-12-15",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "샘씨엔에스",
     "stock_code": "252990",
     "sector": "AI 반도체",
@@ -14161,9 +14127,14 @@
         "press": "데이터투자",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkR21HU3UyQUhaYVNJeG1xbFZxQmpFV01xVnpZQmdLOC1pR2U4R1R4U2poTkl1a0lkMXpEWG9IR3lnS29wdzh3R084dmFWMU93Sk84eFQ0YXRmN3MwcXpJc09qZ0lvc1F3V1E2Ty0tbGE2QQ?oc=5",
         "pub_date": "Wed, 30 Dec 2026 08:22:30 GMT"
+      },
+      {
+        "press": "FA저널",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LQkkzSlFvUTBUdVJBUTBoRjdCYXFvSEllQXBteEllWjBzNnRYV3pFQVdzbTBCQ2tRYkU5OXo1aUpIS2J2ZTk5amFDd3lJUDg5N2MzRGlEemFKQy1iZ29HQjNpYzRtVldDM3VZ?oc=5",
+        "pub_date": "Thu, 31 Dec 2026 22:47:41 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "267260-기타-07f74a65-20261230",
     "first_seen": "2026-12-30",
     "last_updated": "2027-01-01",
@@ -16119,9 +16090,14 @@
         "press": "Chosunbiz",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
         "pub_date": "Thu, 31 Dec 2026 08:20:00 GMT"
+      },
+      {
+        "press": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZS1CWlpHUnEwTXg0aDJGa29TLWhqS0lKc05CbjIwZC1MLWNHUG9wb19GZXdpdGFuU3p2V281ZXNoT194N0dCcVBsQjdwVUNMdi13S0dvdDQybnfSAWBBVV95cUxOZmRZeUdSdDFoaVRSM1A3dlpGNUYtalVuMDhidHNUbHp0TW1SRkxHdHhkNE5oTmxqeFdvVGcyRUN5aGstOVFKUHpKVldkN0c1MkdIZjNGeEZZalVrSDRWcnM?oc=5",
+        "pub_date": "Thu, 31 Dec 2026 07:44:24 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "000660-기타-6b0cca85-20261231",
     "first_seen": "2026-12-31",
     "last_updated": "2027-01-01",
@@ -16270,9 +16246,14 @@
         "press": "PRESS9",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CZk4tbmpFTUNybkZobWszb25GYmU4YkN2RDhZUXlDQlU0bHVCVFdBb245YmVqbnNub1dfTDNSQVpZODdrYUNBSUpjeG8tZGhWV2Z4M0xVTTRqWW1mTnVXTDg2QlBuUQ?oc=5",
         "pub_date": "Thu, 31 Dec 2026 04:55:37 GMT"
+      },
+      {
+        "press": "메디파나뉴스",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZQnUzOE9jMWlVMjh5dlJsTFF0Z0M3b1hiM0NheXVsM0tHdzdiWmxfbDN3ajNTbjJTdGItMlNyb1B5ZTBGa3d0aFJGOG5BSUxpTVd3QXZNRUhDb1M3QXk2Y2JnZmEtUHBMMXJV?oc=5",
+        "pub_date": "Thu, 31 Dec 2026 06:53:09 GMT"
       }
     ],
-    "source_count": 12,
+    "source_count": 13,
     "id": "068270-바이오-f4571349-20261231",
     "first_seen": "2026-12-31",
     "last_updated": "2027-01-01",
@@ -16400,7 +16381,7 @@
     "source_count": 1,
     "id": "263860-실적-89d3a2eb-20261231",
     "first_seen": "2026-12-31",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "status": "일반",
     "stale": false
   },
@@ -16495,6 +16476,102 @@
     ],
     "source_count": 1,
     "id": "096770-기타-f3b6206e-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨 - 매일일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "매일일보",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ET1FlN2JEbUZXNUZsZExlVTBQb0g4T3FocFhuS29Od2xnbVhIaXZ5MnpUSDMwTVUwLWJtYVQ3ZU5ScjVkcjJaN2VVLVRRZGVlN0pTU0h6Rm14VXQzMmszTHVuRXI?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 06:18:10 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-53e37b8b-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤 - 한국경제",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVk5aVGpwdmxKamJWZ3R6cUtPUUtVdjQ1aEpsVjRuVEktR0NVVjNxVnVfbHFXUVhlczBkdUFjdHhkTlVmOXB5QUFqWUxIdmd5MDE2RlZBTUYwQQ?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 05:28:14 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-d3f395bb-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차선용 SK하이닉스 개발총괄 사장, 조용범 기획예산처 차관) - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi8gxBVV95cUxPMWxienhSSVVPRDB6eWR5WXdMbW5vQS03YnhGS19jRzFBeV8xRjJEXzMzQWN3REl6RkNqS0NtVG1uUzlzbm9BajJMMGZpMndhMk1hYlRTVXFVU2tmdlpPNXpGbWtJY18wOXhGWWxfNTVGTksyR1pSYUprVC1YXzZuaDNEZUY5bUZwcV9pd1RBZ3Rpd0JRWDBZcUxJMXhUaUYzNWJjcEk0Wm9nR2ZqU3NpZndtcVZNLUcxNDFraHUxcUxraUZPRllZdFlKQmpaT1RVNTBpMkFBOGFKUk1pMWFHczEwMERpWGk5TC1yTnBCU1YxQjVLdlNRLTZGLUhkdHZrcVdYM0xxUWtQTk5NNlZUNVRhTUtRc2lhUHE5QlBqMGlMOG5PcXBhb0dFMXU3SDgzZFJHQ295RFc5R09XWmVNUjhkUWdfN21jU2E3elBkNkFMdERXSVJiLUR6cVdkT3ZIUVlUWTZJQTk1dVFFQVNtdzBoQVhaQ1FSZF9XcG1pUHBTX0JCRzBhNURTWGR4ZmdoeWlqQzVIbFhod0diVVNJMGhuOHNCZXZiQTRvazNSRXhwZXdqNFlmTEMxOXRfd25zekVZUHVHeExZOFYwS2c5UWlJTVVoSG9QZGl4ZkozYXhkZ3dYb3h1clBBbDlYUFNLbUZjWV8xT0FqRFUxS2dXNm4yOERVUTZqOHhpR1NrbXFoU1U5ZWd2QllyOU5yT1VYSWZaNExud2V4MHh0M2ZibE1hamJVVTZnNTFsWmFWel9QZW8wUGtISjZ0Y2Y3WmFmZndnWHVTc1Rqem5Uazd5aktnS3Y0aU5fbW9EWEVIRnpEM25zMVg3TVZHMFgyNEpxTXBrZkRKYkVYVndFenl3NnIydm9RSW0tTTVHVmdrVVlEZklNLVJ0RVdkV1l4d2VKUktDQlZNTzZtSlM4dnFhaks5NlpjdFVaWFRhLXU1N1hFOU5XUXZ0YmlublN3X1BDMEZRZElTa0draWZycDBqQjlXYXZhZmQ3eUEyU2VIZHo1a185MTFkNU9RYmdrVWxLMXBEa00zSjkxZnlyQmFtNU9nYWQwWEo4R0ExRkJGc2xwa3pRQmdIWF9acWtNQm5GOTlTMGtyby04YmZRcS1qWDNsRnM3Q0I2NUxNM1J2SEROS2RPYkVXMzA5cG1VTWVoR2NEQkcxcWsxUnkzXzFvMlVvYkpiTk9EaEY1VjFCZVlHSzE0Z3VHSEttUlMxUTZKVVRPTVc5bjlFUnRGRy12UjFDcE1iRHZraGgxcFNFTEMwMDF0V3pYWE5SenNSQ2w5RllCaWVVRjY1Ty1FYjhic01IenQxYU5fN1VVVG5jbUozUTlmeFJYbzYtbUxnVEZKN0Vzc2dkX19YUm9jRFVqLXA1a3ZIMFlTdjE3al8zdGRSc3dzSEg4MGVCaWpERDczaS1NQWNvWU8xN3VUUV9aTDEtbnd6Wi1ucWppSkdVczZ4R3lBczFVMkFxMVlWa1B3dkVOSEdRMDBiNGdjcGw1N2E2dWVka3hIZFV5NFZRdUNhX1h6R3RadlZkTmNTUXNYczYwc25UeW5XaC1ueDRuX1NmX3JPemNWaU1wSnBKMmp2SkRpVEQ0d0dWUC00aVR1TnIyV3VHTW4xZEhuNnk5N3RzeDRKeDQwYXoxQ0oybGVRU1VQUmgzMEI0c0gwUlRTUURzMEVLNk1QU1puc21hRjVHRDM3UkpGZ0dqS3FndjFpTG5SbFhZRDVmT1FJMlNBc0k3b0RlVVJhVFg1V2VUWTdWUmZnUmt6cmFQMTRtN2ZrbGxSRWREZF9yTG9xSUFSLW9vcjdUQnU3YlJiejYwc25DTnFxcktmZVJBZFBDSzhmUm1yZUc2S2FyejVmcTNoMndCMnhWZ3FrTHhtbEdBWUx5ZWNLN19LeGVBelYwdkNSNHFqMUpycTNuOW9MV3o1RjZzS3dSSEFQTzRGQ3NoMUNnSGY0X1A0cS1xR1l5SGZsV0NBUkZuZTV5dzZFVExwN19taFMxRkJaNkh1dnNHWnUwY0JQUDBtT01iTDB2ZjR2cEhHaDZ3ZlhLTDJ6VzVxRHh5TGwzNFM0NkNiSzVXOW9ncGpmclZ5X0tmeTVSNUh3UWNpT010ZGlmTDB3V1JoNUpwbHhfdFpxd3VJUkJLN3M1WWdteTRNZWtQSVhNZGs2NzdqQTI3NVAxbjUyUF8xMmc?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 05:06:27 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-54902d4e-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "셀트리온",
+    "stock_code": "068270",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "셀트리온 짐펜트라,역대 최대 분기 처방량...미국 마케팅 전략 효과 본격화 - 약업닷컴",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaTlmUTZjZGNZVlhQNk51NHhFZmFSZThEbHlOY004UVRQNVlKV0ppbjEtOUQxOEhPLUFkaVZCZmhIZ1o0RTlEcjlFeFpWLTlKSFNZV3NyODNKU1lvWVpFbldUVWt5WkJHVHpUUjRZRmRienpYUm5UclNxX0p4R2dGa0FDQm9YYVpTa21uODlYNzdnYzk4MDBCTktGMF9YNVdWQTFGOE95UXpMSkJJVjczV3RqUzU0X1FTeER2YW5VQ0o3U1d6?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 04:45:05 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "068270-기타-a3ad9257-20270101",
     "first_seen": "2027-01-01",
     "last_updated": "2027-01-01",
     "status": "일반",
