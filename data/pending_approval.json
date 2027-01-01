@@ -4318,30 +4318,6 @@
     "stale": false
   },
   {
-    "company": "인텔리안테크",
-    "stock_code": "189300",
-    "sector": "우주항공&통신장비",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "[모닝 리포트] \"인텔리안테크, 위성통신 시장 확대 직접 수혜\" - 뉴스핌",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HZ0o0ZFZsZGJyUXdXNXl5YWFhODJrM25KVmdrdkVWdkkxMXVabk9RSllIaExwQ2ZIdk8wbXJsQUEyYjZEVUJkT2ZFRnZCT2NWUUcwRGhMV0lNMmtI?oc=5",
-        "pub_date": "Mon, 21 Dec 2026 23:17:00 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "189300-기타-0d0cf6b5-20261221",
-    "first_seen": "2026-12-21",
-    "last_updated": "2026-12-23",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "천보",
     "stock_code": "278280",
     "sector": "이차전지·ESS",
@@ -15597,7 +15573,7 @@
     "source_count": 1,
     "id": "012450-기타-909041e7-20261231",
     "first_seen": "2026-12-31",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "status": "일반",
     "stale": false
   },
@@ -15786,7 +15762,7 @@
     "source_count": 2,
     "id": "006400-기타-dc642d81-20261231",
     "first_seen": "2026-12-31",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "status": "일반",
     "stale": false
   },
@@ -16572,6 +16548,102 @@
     ],
     "source_count": 1,
     "id": "068270-기타-a3ad9257-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈 - 더구루",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "더구루",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 15:00:51 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-기타-235fe73b-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "로보티즈",
+    "stock_code": "108490",
+    "sector": "피지컬 AI·로봇",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "로보티즈, CES서 휴머노이드 공개…생산 확대가 실적 변수 - 재경일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13NDBXellpRG5aeUlyemp2aWNhcTlGTm5ZOHJqcjF3XzlGMHJRSjQ4c3ZjVFRGQmU2MWktV28zVTZYWWhON053TXp0Yw?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 02:51:37 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "108490-실적-9a94919d-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "유한양행",
+    "stock_code": "000100",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "참케어, 유한양행서 10억원 투자 유치…디지털 헬스케어 협력 확대 - 약업닷컴",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDlxMEZucGRaYXRIVEN6VzZWcVJjazBsd1JiWlV4UlBUczBHaTNUMC04dnBOUFRZMmx6MXF6MGphandlbEdPeFdTWnNCaWpkRFJLRTBfWElIY2RDMm5tV2E0QUFVT2lUZjUyV2RNZWswcTZPVVhLazBTd19qbXEteGE0dmJ0YlM3bHhxbkFmU1g3cWQtWDZfN1RudUhUWThucjN6a3FpOFdnWXJ1M0g5MTlxcWQ5UFAzbmxZampldGJ2QQ?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 07:33:55 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000100-기타-31d04467-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "안랩",
+    "stock_code": "053800",
+    "sector": "보안·소프트웨어",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "안랩, 엔드포인트 보안 평가 등재…공시 확대에 관심 - 재경일보",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PTUJuNHdZWXhyMWZyZ2JVbHlCX1E0RVlvTzVhUHVRQUh5VTFoMFhneGM5LTk3ZkZGYlVZa0MwMmdqTVlQUEdQbXo4OA?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 00:43:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "053800-기타-56e1645d-20270101",
     "first_seen": "2027-01-01",
     "last_updated": "2027-01-01",
     "status": "일반",
