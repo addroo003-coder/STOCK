@@ -4016,30 +4016,6 @@
     "stale": false
   },
   {
-    "company": "SKC",
-    "stock_code": "011790",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "[심층분석] SKC, 결식우려아동 지원에 임직원 참여 확대…ESG 경영의 사회적 책임 이행 시험대 - 뉴스밸류",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "뉴스밸류",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxeldxVFFNR3JtS2dBRjRGbmdsbFdQQnMtR1J3TlhieDVLV1hyYlJjUGtzZkZJcVByUjVKM0dWemJhUnpMTE1oV1YwTjdrb2NvSTE0ei1sU0ZGVzRHQm5FS0I0Vy1BLXI5MEE?oc=5",
-        "pub_date": "Fri, 18 Dec 2026 00:15:00 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "011790-기타-fea2822a-20261218",
-    "first_seen": "2026-12-18",
-    "last_updated": "2026-12-19",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "휴젤",
     "stock_code": "145020",
     "sector": "바이오",
@@ -16227,9 +16203,14 @@
         "press": "메디파나뉴스",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZQnUzOE9jMWlVMjh5dlJsTFF0Z0M3b1hiM0NheXVsM0tHdzdiWmxfbDN3ajNTbjJTdGItMlNyb1B5ZTBGa3d0aFJGOG5BSUxpTVd3QXZNRUhDb1M3QXk2Y2JnZmEtUHBMMXJV?oc=5",
         "pub_date": "Thu, 31 Dec 2026 06:53:09 GMT"
+      },
+      {
+        "press": "AP신문",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EYlNOc1RjbjZ6c09WVU1td0ZZeV8wcUl0aWpHc3hURVJfc2p4ekhaaWZEWHc5a19JLVRyVklGT3BpZU1VcnVvYmlVRmJ2OHpGWE5fMDNCRk9RVjdnV2J5ekJyWDh3eE0t0gFsQVVfeXFMTVc3SHN2NUc1eFREZmkxanc0QWJsZlk3OVZ1Qzl6b0NSeWlrZDMxTTUxMXhtYTA2dE93MV9mNmJZcjlyTWhLU0FQRGpkejNSeUtqQ1JJWDJBbFFaVjJ0X0JFM2tLeWNfZUVMOVFI?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 04:27:13 GMT"
       }
     ],
-    "source_count": 13,
+    "source_count": 14,
     "id": "068270-바이오-f4571349-20261231",
     "first_seen": "2026-12-31",
     "last_updated": "2027-01-01",
@@ -16644,6 +16625,54 @@
     ],
     "source_count": 1,
     "id": "053800-기타-56e1645d-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "레인보우로보틱스",
+    "stock_code": "277810",
+    "sector": "피지컬 AI·로봇",
+    "category": "정책",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "외국기업 최초로 美 안보 규제 넘은 레인보우로보틱스… 휴머노이드 공급 확대 ‘기대감’ - Chosunbiz",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2FQRG9RT0tpd3VlSENGWkJFSlprQThwR3VfM1VqRnVwdFhmMTV2UVJkR1l2RW9qTkZfQ2RWSTV1VTB2elNKNVZJUEtHNEtsUEp4bXRWWnE0c3Znb21xNllxTi1kTUU4WkRZRi02NGFYdTdiRk82SWpvcnNWV3ZOMlpJb3o?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 21:00:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "277810-정책-77669d7b-20270101",
+    "first_seen": "2027-01-01",
+    "last_updated": "2027-01-01",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK바이오팜",
+    "stock_code": "326030",
+    "sector": "바이오",
+    "category": "기술",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK바이오팜, '엑스코프리' 제네릭 개발사와 美 특허소송 합의 - 메디칼타임즈",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "메디칼타임즈",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11MjczYnd3MFlDc1hvMzBReEp5VlZxeGVLYzNpSG5TTW02azNCSUFpZ29QRUpjUDI2QTdzTUlkTU1tOFpta1lGRDRfTkt3NUtIYklWZU5XOXZ4UER5ZUxpWTVIYnFvX2pOTnpLbg?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 13:09:47 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "326030-기술-7e95afee-20270101",
     "first_seen": "2027-01-01",
     "last_updated": "2027-01-01",
     "status": "일반",
