@@ -9891,12 +9891,17 @@
         "press": "데일리환경",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYlZnZGthVFFhODNWTkZtaElRZWo4bm94bnFYdjRpNVZQWHJSRlJpbUo1R1ZpQVZxcXdpejk1bllZRlRpWFd2bHZJQUhpS2lzQXB5VENUV01oSXlZZG5YTjFfcw?oc=5",
         "pub_date": "Tue, 29 Dec 2026 01:35:24 GMT"
+      },
+      {
+        "press": "워크투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WZm8tRThXVzRKYnJCVEoyc2c2Y3oycGZxQzlod2Vad1NXUlZGeWRhOVhMaHF1el9nMUV1SkRiMG9oMEVxUkdNRW1hX0tXLXpRUEdWSnA5VWRjYlN6VnZQTXJLNnYwbDhDYlRBSQ?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 03:14:00 GMT"
       }
     ],
-    "source_count": 14,
+    "source_count": 15,
     "id": "078340-기타-4ec2257a-20261229",
     "first_seen": "2026-12-29",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "status": "일반",
     "stale": false
   },
@@ -15141,12 +15146,17 @@
         "press": "약업닷컴",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkREWUtmN2ZORGRvSzhORzViSFdGR2Zlbkpsd3FvYW1DOHJrNXZYcGcyZlZWNGZhcnlDUDVkZ0RtMmtmRExURGp1Zld4WnQ0cmctbnMzb1ZZUFZPam8ycHBWM2JkaE5ZTThsNDFGMklieU5zS29GdkQyZzQtcFlLUlFWSXdzVzB6d3Y0UXhwamhjLTJMZGxOdTRvS0Qydw?oc=5",
         "pub_date": "Wed, 30 Dec 2026 00:24:12 GMT"
+      },
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTVuNGRydUFkOXdFT3VCVExvVFFIdVN0NEdwTkRXNWZpeERDendfcjB6akVKOW0zNXZ1SmJKVm9oVThKek4xZXRHWHpWa2ZMT1VCVzF2YW45ZVFkMzZwMk5PcG5ZMzg2SUJwakR0WUhfMlZWZW5SZEdyMG5QR3NXbTNuci14c0VzWUtvem9UbWV4ajVIOGdwZklwZDR5LUE?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 06:36:46 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "241710-기타-f88d082f-20261231",
     "first_seen": "2026-12-31",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "status": "일반",
     "stale": false
   },
@@ -15362,7 +15372,7 @@
     "source_count": 1,
     "id": "068270-기타-a3ad9257-20270101",
     "first_seen": "2027-01-01",
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "status": "일반",
     "stale": false
   },
@@ -15482,9 +15492,14 @@
         "press": "Chosunbiz",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2FQRG9RT0tpd3VlSENGWkJFSlprQThwR3VfM1VqRnVwdFhmMTV2UVJkR1l2RW9qTkZfQ2RWSTV1VTB2elNKNVZJUEtHNEtsUEp4bXRWWnE0c3Znb21xNllxTi1kTUU4WkRZRi02NGFYdTdiRk82SWpvcnNWV3ZOMlpJb3o?oc=5",
         "pub_date": "Fri, 01 Jan 2027 21:00:00 GMT"
+      },
+      {
+        "press": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2FQRG9RT0tpd3VlSENGWkJFSlprQThwR3VfM1VqRnVwdFhmMTV2UVJkR1l2RW9qTkZfQ2RWSTV1VTB2elNKNVZJUEtHNEtsUEp4bXRWWnE0c3Znb21xNllxTi1kTUU4WkRZRi02NGFYdTdiRk82SWpvcnNWV3ZOMlpJb3rSAZgBQVVfeXFMT25FWVk2RjU0cDFCdS1ubkFWWXR2QzBjbDBnVzZoSlRTTl9LZFJLaDFla0xxU2xJU0FHVnlVd0lGa3FPYzV6SkdaZmNQNEN4di1HSkhtMFB5NkI3UTBuRk1EQlA3YWg5OHVWT0cwcFBLdmpzMVpCUGs5NHdPQklXQk5YZEpXZ2JSRjFfR2lPRU9rVzJYOXVFRWo?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 21:05:04 GMT"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "id": "277810-정책-77669d7b-20270101",
     "first_seen": "2027-01-01",
     "last_updated": "2027-01-02",
@@ -15511,7 +15526,7 @@
     "source_count": 1,
     "id": "326030-기술-7e95afee-20270101",
     "first_seen": "2027-01-01",
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "status": "일반",
     "stale": false
   },
@@ -15534,6 +15549,198 @@
     ],
     "source_count": 1,
     "id": "053800-기타-ac4b1b1a-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 美 전기레인지 화재 소송 새 국면…유타법원, 재판 절차 중지 - KPI뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "KPI뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uWGNlY3NZV0tSRGkwcDVhQmpuQ1ZVR0VpY0ZkcnRpM3k1eHFqWGp5V0FodkpQN0JuLUdlTTBOVTV1N3FOVTAycWwtaTlmVVBOMjdN0gFTQVVfeXFMTm5YY2Vjc1lXS1JEaTBwNWFCam5DVlVHRWljRmRydGkzeTV4cWpYanlXQWh2SlA3Qm4tR2VNME5VNXU3cU5VMDJxbC1pOWZVUE4yN00?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 23:33:28 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-리스크-6e1427a0-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성전자",
+    "stock_code": "005930",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성전자 미니 LED TV 집단소송…뉴욕까지 번졌다 - 자본시장뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "자본시장뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQTS1fS3o0RTJ2bTdHb215SnN6Tm55NWIzZzhfWF8wZG1KS0MyUDhnNE9lcnlNSFBUT25NWlkyMmJSSEhfbTlQWGRCR0ZtTEJlWkp0VEwzTjV4Nk1CRFViTlU2alRjZVpQ?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 02:30:00 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "005930-리스크-8e69f7a1-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "ISC",
+    "stock_code": "095340",
+    "sector": "AI 반도체",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "기계ISC가 지역인적자원개발위원회(RSC)와 협업 세미나를 개최했다. KTC 제공 - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxNT2g1aUtiUHlSZjZ1dE5neEk1WHBOMGlzTmtoM0VRaEZqMGZ3bzdWeWpjaDlCcUxidUppUWxGM1RWeVRkYk5udUlqa3NTWkFXUjYtVEpQMG5peXdjUXNJd0VWOWNHM0cyTTNKOExJbkJEd0QtXzBYQ2pTMWZXZjljWnRKOG1vLVZGQW5hRGZiQ2phLVJ0dWxzS2YxdnRGLTAzTDFkUW53Y3NEZ2ZhbXY2bnpGVkhkOVhLMFBiLXRBakI3R05iaGV2REkwMlYyYlBqd0VIX3RORXVtWjFRRVc4dHN2RmNmMV9nTjdFbzJZdDJZa1NkLXc5bVJFbXVBTGtMX3dGRmtJdWtGNDBWMzV4cGt2SUV0ODJVelVNOGtHa2EwQnp1MDludUZxbXB0emE0LUg4VEUzQkdJX21wZ2VPeVJqNmtJTVlxeFlTZVVYRmYzTnB0T3JIR21nbmY2eElBbVQxVHpSaDFReXVUSV9neU1mY2dYbUJLRUx5WV93ZTJpMVFka1BsWGJDTjFaRFJVU0UtcGI2TWM3bi1LN0dNQXFfTnpicWVhbkl1N2dTNVB2OUlKb3dzVnZITzIxXzBjM1d6TDI2Q1NsdlN3VzV6cnFuSUFfUFJxaWRrS3RZdFlvYWt1VVF6MDNxNW42V0NORjZoU0lQbW5PSHlmaTBwdVRQeEJsekRhY0pCOVNOLXhqSjktNlhKaDBXZUJNeU5EZW9HQXJSNWFncFd2SWpJRmltZW5JZVFKakp5YVRJN2NHblpoM1JENDh0N2hqMWVGeE45UVR3S3JRTG1VaWJCUG1vX0NabmJmZlk1d2FxYm94Ukh5UUVqUEQwNVB5WnY3Nmh1Wm9ETmV5c2JmSjRzYlFkS3FPVU1MWXMzWElUdllQMGxBNWwwSzBQMGVRR2dINGZCcTc3MFpZTTF2VF84UUlPMTRxSjQ2SGR5cWYtd3NIU3NxSU5iYmFJc1FEcnluNXc1ejNfdWhkZVRDamtmWC1kei05MmF1T2c3c0tacE9jdVlwMWwyX2VGMUdEeF9ielNnSU9BaHJGcjN0TDZOTldGVXMtMEg3em9vLWFVV2VWYk11MFltR0J2WUFrYTU2OEdjdklCVzNVSDMxQXhyS1p6bENsUQ?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 23:50:28 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "095340-리스크-65da7670-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "우리기술",
+    "stock_code": "032820",
+    "sector": "원전·SMR",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "바이낸스 신규 토큰 시장 확대…우리기술투자·한화투자증권에 시선 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uTHZSbTlBSDF6UDItXzdZMlBFU1g0Rno0bHBLWE43dVZJcW9vbjF6Snp3Ykx4bW1WeDI0bjhMSXFxc3ZxSFNqU1Jzd3BEWTdnaWpyOGtJUlZ5UjZ6TTlhMVNHaFBxcExyNzFMRUl2MGF3X0k?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 23:37:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "032820-기타-0d45f12d-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "휴젤",
+    "stock_code": "145020",
+    "sector": "바이오",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "휴젤 사업 인프라 투자 확대 그래픽 이미지. - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxQbVBUVWFuQTVlbTZsd3FsYVVmVWJsc3J1eEh1d3N1QzJYeVk4ZG9kZG1uMzduUC1mRlJ5aVUzdFRTcEpxeDJEWk1GZzRQa1A0bTdaMzNmUC1nOUZ5Y2V0QW5XU2g0bGJGdzBxbnIzQmRZd1dwUlhmOXZ6WmNuR2ZkNktDbGZTRU84NElJaVVUZ3RmVlRmOVlJTko2WEtURmVTc0VyVEtvSEwzMWlIbm9YMlUxdWhVZVFXTk5NN25kZ3AtWWlLb2VtYnNVSVl3WnlHclAwZkZ1c1BrTHdPSFJYUDlQaTZENzlFemd1eDlZUjJ0TEVvekp2b3FzQUd5QU1TeVZvSWVpbnVOdkVmZnlPZ2FQY25FVUw5QkIxMFpUMDhBVVZyNVhxek5TU1dqckZISnhIMXJuTHd5alpXOFNIVFc4SzVKbUxpUFcwM3gyTi1yQVJqWGhnckN2bERXcV9IYjM1R2ktRDFtYm9JamdBNF8zS05WdmRyZXRXX2RvSHQ5eXNNOE0tR2RoeEdJeUQxTVJfMktQZ2ZndTJGUkxEMW9yblFXdlhhMk1zWlZPMjMzWGFOQ2xIYkNWSzNoY1NzamtqVW5BOTdNWGNkQ2J1MUplWmdDc1l1UHFIYlVfVzJDMHgtQ1dEN3lJTER5VlhOSERiZXNJT3JxYU1LdmpiQ212dG5NYVJZcGdLUncyOExDd0o1RnJrYWNSRndzbjFvV2FvRnFxblRwOGY4UUNYOEZWUXhHSDREY0tkMmJWRnQxUUZGVFlidWpyT3JEMXhIVTVPYmlVcVQxZFlVYno3dDdhWjZ3MHYyd2NCeUVnejFZY0FhRjY0QzA4ekVaRlRTa1R3ZzNkU2dRdkViTEtCeUk5eWdqc0lfeWV4dW5vMjZmR25Wa1lWc1hWbDQzRkZxTVhxYUR6UERxUG1lN21QeQ?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 06:09:34 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "145020-기타-e0b4c181-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "삼성SDI",
+    "stock_code": "006400",
+    "sector": "이차전지·ESS",
+    "category": "리스크",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "삼성SDI, 1분기 영업손실 1556억…적자지속 - TradingView",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWnoxOENqWm9rMGxtUHZkVE5GeUdqaV9WMkpBQU9BclBqbVZweG14NkRqb1B6eFZUZWZTUW91enNjaG1aS092VkZoS054d2M4NWhpN0VfR0Z1ZVVOX3ZENUw0bWR5Vy1n?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 04:19:08 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "006400-리스크-9f756633-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "한국콜마",
+    "stock_code": "161890",
+    "sector": "화장품·엔터",
+    "category": "실적",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "한국콜마, 2Q 사상 최대…연매출 3조원 돌파 가능성 - 약업닷컴",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "약업닷컴",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDJJaHE0T1Q3RG5Uekp5QTdxV1JBMzA2TW9sUi1EdmJRdWdpc1FpRTE5cjljYlM2LVA3QVdGYmRHaXYxTG1adXRiUWZ4dWtMR2ZyNm5mNVN3ZjVralNDYVYwVzhFeGpkdkV0aDlzbkpwS0FBME4wSVlGVFg0LVVYMThQRWhfN1VPNE5MY1dTWjFseTFRVUhGNEVJc0o4UWZPOVI3Y3FBT3dzaXhkQ2hSSElEOFJzNzJfZXB2QmlHV2RBbFRyVFE?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 08:34:22 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "161890-실적-ddcbb030-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "스피어",
+    "stock_code": "347700",
+    "sector": "우주항공&통신장비",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[블로고스피어] 점점 치열해지는 스마트 생태계 구축 경쟁 - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNOXF2SzNPNFBwTzRlWVF3YnZTaFhQR0pDLThQVG5MYllRMEFtR29IRFN6ZENuc1FKZkItZmMwbnJ4TW5PNUhuZ2VKUmlhcWwyWlZxV2tRSFZXR3g2eF9sMTh3WGFhLTFuSURsRjJrWTdza05sMDgwV2x1QnhQblpmR0E1SE5CdFYtNzA4d1BMbGo0WWItdDF6T0N2QlRxQmpsNEx3UV94U2laZWdUb2lTQWtsSjduSVhTNENJNUZ0U2c1R3dnckZfZVpnblJNRk9tbUNRU3BJcWRieXVQMjVmR0RHTWJzQm9vdjhaLWNYNl9pVHhPMkVqMFl4ZUZDZXk1Z0ZHbW0zLXJTSml0Q1FzYXlnZ3ZfVWhPdkRmZzFjTlZ4YnRUYzZMTXB0bkxPTFNSUlZpblZfc2U3ZnFtNF8yUTRaZnREckItRE9qUk85Q1FuaFB1VFhKeW05YlVXOVhmZjBIbURUYVFzQjNpNGk1MnNBT2lZYUdvMFYtRTVfUVdfQlFIeVhST0ZXMWV0Z0t5TVJSN1I0RTQ3aXQ0VzAtWmxuVU4yLVhudWNId1NYaTNBZ01MQVNMMDNQNjQwenoxOG5wUHhmd190aV9WQmJ1X3QyUmtsbFp4SVB3SjdDZnpuRHNfVVFGeHFtdnBpakZJTXVzQWJRT0tzR3BmcEJhMVNiUGY1bWVuRi1YdXNhY3V0VW5ZQ0dkcVVjU25SajJvM05RVE9MZThZem0xOS1kcFd5MEFZbFdGNU1ldWd3dDl6aEw5Yk84aGI5endwaG5Cb1BWdFJ0bnRkWWMyYm8zUDBzdnR4STNuRlNqTmxwYURMMHB0bWoxT2NiTEFCMmZKNHExVFVUNGo4NXZ5VW4tclVwZW5wQXhvUFhJNDdzM1Y5QkdjUjdtV1Y1U25nSjNXZjM0c3dUd0J5YVdZVnljMWJfc2JTWTZPV1VBb1VISW9PX204REZ4WUJaT1IyUHlfd1M2eHc3U2M5RkVITHBBdGRicVhydmRGX3pRejlNN2dReEVxR244?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 13:04:19 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "347700-기타-4d2fc6fa-20270102",
     "first_seen": "2027-01-02",
     "last_updated": "2027-01-02",
     "status": "일반",
