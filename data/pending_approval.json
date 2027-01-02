@@ -4318,30 +4318,6 @@
     "stale": false
   },
   {
-    "company": "천보",
-    "stock_code": "278280",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "긍정",
-    "confidence": "미확인",
-    "is_mere_mention": false,
-    "headline": "이상율 등, 천보 의결권 지분 46.93%에서 50.78%로 확대 - 데이터투자",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "데이터투자",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzaVJ5cUtLc2M2aTRudkN0NlFOSmYwamNldFNERHEtZmhMZjh0VU1WcGV4UGxzckp5VExZVmpOZVM2amp4MENJbXlIbENITEVyaEZIN0JhRDBUdXEzcjF6ekFPVFY1U3VYY3VqOWROYzItVEU?oc=5",
-        "pub_date": "Tue, 22 Dec 2026 02:11:28 GMT"
-      }
-    ],
-    "source_count": 1,
-    "id": "278280-기타-f9aced7a-20261222",
-    "first_seen": "2026-12-22",
-    "last_updated": "2026-12-23",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "SNT에너지",
     "stock_code": "100840",
     "sector": "전기·전력",
@@ -13745,9 +13721,14 @@
         "press": "다나와 자동차",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1cjVXS2g1aktUQTJoNGphMVJ6U1hOaEQ4dDFpTjR1ZFJ3TEEtU255bmZZRjkwMjNMSmlGWFJyRnlPS196UWtFVG9qRHpyeHVZNmdCQXpRWURaeXdfc0E?oc=5",
         "pub_date": "Thu, 31 Dec 2026 03:55:10 GMT"
+      },
+      {
+        "press": "다나와 자동차",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GUUdfeUZKaTNZRkNGSXJZaUhlaWJ3QlpPYWhudUdBdkRHWGVBYjBJdF9vY291MWZFZmtDLUZnaW5Dd2NlclZQaE5HM0xrSFpSWDAweHNsYUEyYVhHQnpsUW9qVzdMMXBkREE?oc=5",
+        "pub_date": "Fri, 01 Jan 2027 12:01:35 GMT"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "id": "373220-기타-23343ebe-20261230",
     "first_seen": "2026-12-30",
     "last_updated": "2027-01-02",
@@ -15741,6 +15722,78 @@
     ],
     "source_count": 1,
     "id": "347700-기타-4d2fc6fa-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "SK하이닉스",
+    "stock_code": "000660",
+    "sector": "AI 반도체",
+    "category": "기타",
+    "direction": "부정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "[오늘의 키워드] 미국·이스라엘 이란 공습 재개…SK하이닉스 AI 전략·전기차 세제 혜택 축소 - 강릉뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "강릉뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03cXVDdmpHalZKNXFwRjdISk01RnNhVk9FQS1HVjhIZmJBR280aXJWTTJQamU1aUxvRExmenp5U3dUSmYyb3N1NkIyYlVINEVNM3FXbExsZkktWlR1MXJIa3FqeVFTUWg2cGN6V2ZWQQ?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 10:48:36 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "000660-기타-088cd70a-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "효성중공업",
+    "stock_code": "298040",
+    "sector": "전기·전력",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "SK에코플랜트와 효성중공업이 'AI 데이터센터 차세대 전력 인프라 기술 협력을 위한 업무협약'을 체결했다. (왼쪽부터) 연규찬 효성중공업 그리드솔루션 총괄사업 담당 협약 전무, 김대성 SK에코플랜트 E&T센터장. SK에코플랜트 제공 - 전자신문",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMihw5BVV95cUxOUVFVZGJ0Ym5BQkdQNG5wcFg3RzNNN2VabHYycmFydkFnR3VIWUpUUmR4ZUFZd3FCeUVGUHZoZWhhQV9FSk5uX1lTRlRvVTJSOVYtSkVlUjR6TWpoQlZKb2haak15YnE2NEtBQVJVSGI4a1RTeEhHdUhZTmtXTTVjclB4dDRFbmVXTDA0bXFHU21ya3dZbXZ5ODFFNGRHQlRCWGdNazgzMkdFYkszd3BDLUZ3eUZFUEEwMXA2bldJNHNrNGh0ckdWVkgxa19iTEI0elBMSXdOTG1pc0hRQ2dzVGhYVk9faXBkQVBlbTBCRHg0ZEhYc2l1bU9MQlZjaWk5QzJGdDBYcHJRc0NDVkNZWGxzVkRQNGhqaXdYSk5NNHZFN3FwaElnRExhWFZrLTZuc2VPQk5ib1Z3dUhpVDlScWtuQ1hWN2pSLXFQZ1lscktEXzRKTHNrNlJaVWdVUzk1S1hzSHNYNU1XVjFNczRQUlAxUEVZZFpreGYzMXZ4ejBPM0xJV1E0TTVtVUo5ODNMcVItNWxMemtNLVlQVTdsSENNVlJLSVFDNkJpYnRWTDUzc3ZqbmllUXdRUmFpa204XzZvRFppak1GbGVxMUFBeUxic25VS09SZjdYUUgwT1JsVXkyTl94MDJSMUNpV0NsUUtKXzBqT05nWXdLRm1FeVhMMVdNR3RxaXl3TXhKVDBVV3RNRXR0MmNlS0lmYlhTeGNvN1Fzdm1PN25uaGx3Q0x6ODZxZW5FVS1ZVG1sQ1V4Y1IwOGl3VEFBSThHdmhyQkpQX1BRMG1TUEE0MHVqQUFSVWVUbmxxOEVhS2Q2X2ZpSnRjZVJRUll4aG1GTFVUQUZNa0hyb0xoNGRjWTRNSXdTWjdxNUU0VkF6YmF5N25MRGY4QTF1aTdLRWVDTXZnMzZydC1abmlsZnNiU05kcHVlN1MyWmFvS0lIa2R5d0pOTjhSeHllcmxuYm9WWEhrTWZZN1AtMEhqLTRHOHAzQk5FT0FFOG9aczhUOS0tdS04ci01UUVQeDdiMThWcDBydFhTX21LamgtaUpGOUdKWTMtZXV0UUV1NzBEMDhwckZjdElhOTFqMWFpUG9JVGtxUW5hX2dWaGRfbWJTWTRXMllfU1V1M2N5enJORGVFRW44dmdxd1o1ZFhqNmZYai1JMU96M1Noc01kNnJFOEt1Vkh6ZFlQeWZPV2tMeGF5cVFmZ2cwYjNHYjRYY3BTX0pvaVhOTktGT3BPV3BnMUk5Y1ZIMkVQSWVQTTVBR3g4d2pzNEcydm9iWFpDLXFPMVhhbnhpRW5GWUxKcHpOWHhLZ25FNE14NkNSZmN6bUQ4d0xLS0pvb09Fckt2OG44SVVEWW1FTXY2ZzZtVG5tUXVOVXE1ZDBiNkJzR1dKVWdQY2VjZkd5MTlHOHJJYnBhNzlnajI3OWF2RjdnajdKaHIyQjBFYV9FX3VsN3BVSzVGdXFNejl1ZmhTLUp4MXZGSGw0eE05MlJ6bzlkTmdoWUR4bmliZUZSTzBRcmZoT1NiUGw2U0ZVdTZLX3oweE9WdnNCRXhPTTF4WmVEc2dBdFNHazVsZlZKSEtxdGxOajlMd2xPRlE1bl9GYU1nWC13VzJ6eHF6ajNvdFl2Qm11T1NsQnZPVlkyUjNwZ0g0dm8ySDRYN2REdFA5dXpyQlFSVzQxTXZWRlA5NFhMU1VLcjl0dHRKX2xweWpjTTg2SEd2a1d2bTNIR2QwdTJLNk03aFJNbEg4aEoxcWEyMzNWX0Q1RENhSEQzdDVabW82VS1aeGt2ZVlGd1AyaElUZ05HVFZQM0xhWlB4VEF3NnpROVRkQnczU2NZWElpTF9ON3lRSE55U0VuRHAzREF6eGpXSXZ6SS1QaVpROEdZZkpOcG1vejNXQ2hlZjF5RE1neUhzU245UUFnb0xKUG9JOV9UVG1UUDZ6MlpyanpBSTNGa3gxNzVyQko2UWdDWG9PQ3Z5YTRhQVhUU19Fd2FDY3plTFk3OVZSdTU2NjhaMWQxREdUb2hvUkxIOTRlWEVkam1kOXVhYlZ1U3pWNjZzM21FcTB4ZkxXSlNtSDA0MEl3NVNyeDUwMElDc1ZTTFJGUjF1amJINVVOeHdDWmVReGJxbzhCeS0xVjlDSnRXRzBROGR3M2lpelBWTlJvSVJSV3BxSHhtajdtZVNPYzdmcTNBb0VRTVdqenRNdUFVc2JLTEpnSzA3SmpuVFBBeGRWNFpoRVJ0SXJKemUwd3pTQnhzcXRiclZaM0RHZUxpWDZ5UlNORVVmam1Oa3FSZGpkd2sycjUxWFdINE5qR1RCR1ZKQkJiYS1Tb3FLaXNHR2pLdkRZWlVpUVFURDh3cnVEb1ZLaW0wR0lxbWhSZmpTMl82SXM0ZGQzc3Q1TQ?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 09:05:36 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "298040-기타-341b0cd8-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "서진시스템",
+    "stock_code": "178320",
+    "sector": "이차전지·ESS",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "AI 데이터센터·전력 인프라 투자 확대…서진시스템 기회 잡나 - 핀포인트뉴스",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYYXdVUGM2S1pGYW5ERHNMbFJyazJrMEFVdjF3TlRDNXlsSlRXWkxiUTBKRUFUUlVaMFlJQkdsYk9qX2s2U1dPY0tGdy1INVVoQW5OamZUTHZ0Z2lSUDMxMUI3S0FXal9WU1NVSncxVnFXMzA?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 07:47:41 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "178320-기타-ff6c28f8-20270102",
     "first_seen": "2027-01-02",
     "last_updated": "2027-01-02",
     "status": "일반",
