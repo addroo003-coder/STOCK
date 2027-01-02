@@ -2604,45 +2604,6 @@
     "stale": false
   },
   {
-    "company": "엔켐",
-    "stock_code": "348370",
-    "sector": "이차전지·ESS",
-    "category": "기타",
-    "direction": "부정",
-    "confidence": "교차검증",
-    "is_mere_mention": false,
-    "headline": "엔켐, 와이어트그룹 보유비율 7.54%로 정정…직전 보고서보다 2.04% 감소 - 파이낸스투데이",
-    "source_type": "news",
-    "sources": [
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xLVZaRTl1b0lSbzNOYVRjSjhINk11ZU9wQllaSy1FT1FpajRTQ1BwTWFnV1Z5TE1GQ3h2YVRpamQweWJ4WmxuUHhRNng3aGwwejdTY0VvYXR2aGptXzNoU0Rld3QtVnEwekVIYg?oc=5",
-        "pub_date": "Fri, 04 Dec 2026 02:59:24 GMT"
-      },
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6Tk95bnJYcGF5eDg2RWt5WW0tc2ItMmtaVUpwanR0NWsyVldhT0xSQVpJNzJlQU85Y3pFTUNzaVlhZmVHVWlSeV9URkN6bXF0c2I1bmdkV0NXRHNaZ0VZZE5wTVF0dllHRDd3Tg?oc=5",
-        "pub_date": "Fri, 04 Dec 2026 07:22:31 GMT"
-      },
-      {
-        "press": "데이터투자",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54cnFuWFFrXzhUSHRQaS1nY01VeGRwdEd6VUQwNWw2RVVnNkJkS081NjE5S2hxczlrTGx3dDNCOXBFbDl6TmtkcmRzN050M1kxcm5YbWUwNXFyMFBpUnpVMWFoekJCcFdLdVVkN1lUT3lacDA?oc=5",
-        "pub_date": "Fri, 04 Dec 2026 07:28:24 GMT"
-      },
-      {
-        "press": "파이낸스투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZzRaT1R3cGpMVk9lS0hXMHZFM1JVLVlGM1VvdG9EVUxBZWtDRXFUMV9UZjM2RDlyUzQ0ekU0b0o2b29PdmZrU0RoNFFTYW4yYVZGZHFyUE1kenQtQ2NMcU1yU0xwT3VjTTd4Xw?oc=5",
-        "pub_date": "Mon, 14 Dec 2026 04:36:58 GMT"
-      }
-    ],
-    "source_count": 4,
-    "id": "348370-기타-0599b00c-20261204",
-    "first_seen": "2026-12-04",
-    "last_updated": "2026-12-15",
-    "status": "일반",
-    "stale": false
-  },
-  {
     "company": "LS ELECTRIC",
     "stock_code": "010120",
     "sector": "전기·전력",
@@ -15794,6 +15755,30 @@
     ],
     "source_count": 1,
     "id": "178320-기타-ff6c28f8-20270102",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "status": "일반",
+    "stale": false
+  },
+  {
+    "company": "컴투스",
+    "stock_code": "078340",
+    "sector": "화장품·엔터",
+    "category": "기타",
+    "direction": "긍정",
+    "confidence": "미확인",
+    "is_mere_mention": false,
+    "headline": "길드원 최대 60명 총출동! 컴투스 제우스: 오만의 신, 길드 콘텐츠 성물 방어전 업데이트 : 전체뉴스 - 헝그리앱",
+    "source_type": "news",
+    "sources": [
+      {
+        "press": "헝그리앱",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZzFEbHVoTDdUcW1HMDdVVWtKZnFxSVBmN2RvakQ5QmdRT0U3YXk3N2loZlVUbUhfTU5XV1MzMGlnOVVGZktxT3VDNC1PMk5HVk1HM3BFLVN2blZ6OUZqVFVjSFFZT3ZBSHkzVGo1bEpiS2xT?oc=5",
+        "pub_date": "Sat, 02 Jan 2027 17:19:13 GMT"
+      }
+    ],
+    "source_count": 1,
+    "id": "078340-기타-d55f0517-20270102",
     "first_seen": "2027-01-02",
     "last_updated": "2027-01-02",
     "status": "일반",
